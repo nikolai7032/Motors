@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Электронный балласт на IR2153</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+#pins th:first-child{width:12%}
+#pins th:nth-child(2){width:19%}
+#limits th:first-child{width:41%}
+#limits td:not(:first-child){font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:24%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+#bom th[scope=row]{width:22%;text-align:left}#bom th,#bom td{overflow-wrap:anywhere}#bom td[colspan]{text-align:left}#steps th:first-child{width:10%}#steps th:nth-child(3){width:24%}figure{margin:0}@media(max-width:600px){#steps th:first-child{width:11%}#steps th:nth-child(3){width:28%}}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}figcaption{font-size:14px;margin-top:8px}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Электронный балласт на IR2153</h1>
+<p>Полумост с автогенератором: выводы, частота и параметры</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#about">Назначение</a><a href="#pins">Выводы</a><a href="#freq">Частота</a><a href="#limits">Параметры</a><a href="#work">Работа в балласте</a><a href="#sources">Документация</a></div>
+<section id="about"><h2>Назначение</h2>
+<p>IR2153 — драйвер полумоста на 600 В со встроенным автогенератором. Частота задаётся резистором RT и конденсатором CT и в работе остаётся постоянной, заполнение — 50 %.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="pins"><h2>Выводы</h2>
+<table><thead><tr><th scope="col">№</th><th scope="col">Вывод</th><th scope="col">Назначение</th></tr></thead><tbody>
+<tr><td>1</td><td>VCC</td><td>Питание микросхемы; внутри стабилитрон 15,6 В</td></tr>
+<tr><td>2</td><td>RT</td><td>Времязадающий резистор</td></tr>
+<tr><td>3</td><td>CT</td><td>Времязадающий конденсатор; вход выключения</td></tr>
+<tr><td>4</td><td>COM</td><td>Общий провод</td></tr>
+<tr><td>5</td><td>LO</td><td>Затвор нижнего транзистора</td></tr>
+<tr><td>6</td><td>VS</td><td>Средняя точка полумоста</td></tr>
+<tr><td>7</td><td>HO</td><td>Затвор верхнего транзистора</td></tr>
+<tr><td>8</td><td>VB</td><td>Плавающее питание верхнего плеча</td></tr>
+</tbody></table>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="freq"><h2>Частота</h2>
+<p><b>f = 1 / (1,4 · (RT + 75 Ом) · CT)</b></p><p>Расчёт по формуле:</p><table><thead><tr><th scope="col">RT</th><th scope="col">CT 470 пФ</th><th scope="col">CT 1 нФ</th><th scope="col">CT 2,2 нФ</th></tr></thead><tbody>
+<tr><td>10 кОм</td><td>151 кГц</td><td>71 кГц</td><td>32 кГц</td></tr>
+<tr><td>15 кОм</td><td>101 кГц</td><td>47 кГц</td><td>22 кГц</td></tr>
+<tr><td>22 кОм</td><td>69 кГц</td><td>32 кГц</td><td>15 кГц</td></tr>
+<tr><td>33 кОм</td><td>46 кГц</td><td>22 кГц</td><td>10 кГц</td></tr>
+<tr><td>47 кОм</td><td>32 кГц</td><td>15 кГц</td><td>7 кГц</td></tr>
+</tbody></table><p>Наименьшие значения по паспорту: RT — 10 кОм, CT — 330 пФ. Действительная частота отличается от расчётной на несколько процентов.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="limits"><h2>Параметры</h2>
+<table><thead><tr><th scope="col">Параметр</th><th scope="col">Значение (типовое)</th></tr></thead><tbody>
+<tr><td>Включение / выключение по VCC</td><td>9,0 В / 8,0 В</td></tr>
+<tr><td>Напряжение стабилитрона VCC</td><td>15,6 В</td></tr>
+<tr><td>Мёртвое время</td><td>1,2 мкс</td></tr>
+<tr><td>Порог выключения по CT</td><td>около 2,1 В</td></tr>
+<tr><td>Напряжение средней точки VS</td><td>до 600 В</td></tr>
+</tbody></table>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="work"><h2>Работа в балласте</h2>
+<p>Полумост питает последовательный контур: дроссель, лампа и конденсатор параллельно лампе. До зажигания лампа не проводит, контур настроен близко к резонансу и на конденсаторе возникает напряжение зажигания. После зажигания ток лампы ограничивает дроссель.</p>
+<p>У IR2153 нет отдельных режимов прогрева и зажигания и нет контроля неисправности лампы. Прогрев электродов в простых схемах выполняет позистор параллельно резонансному конденсатору. Выключение выполняется по выводу CT.</p><table><thead><tr><th scope="col"></th><th scope="col">IR2153</th><th scope="col">IR2520D</th></tr></thead><tbody>
+<tr><td>Частота</td><td>постоянная, задана RT и CT</td><td>изменяется: прогрев, зажигание, работа</td></tr>
+<tr><td>Прогрев электродов</td><td>внешними элементами</td><td>режим микросхемы</td></tr>
+<tr><td>Контроль неисправности лампы</td><td>нет</td><td>есть</td></tr>
+</tbody></table><p><a href="IR2520D_Fix001.html">Электронный балласт на IR2520D</a></p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="sources"><h2>Документация</h2>
+<ul><li><a href="https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2153-datasheet-en.pdf" target="_blank" rel="noopener">IR2153 · паспорт, Infineon</a></li><li><a href="https://www.infineon.com/assets/row/public/documents/24/49/infineon-irs2153d-datasheet-en.pdf" target="_blank" rel="noopener">IRS2153D · паспорт, Infineon</a></li><li><a href="https://www.infineon.com/assets/row/public/documents/24/42/an-1073.pdf" target="_blank" rel="noopener">AN-1073 · способы повышения коэффициента мощности балластов</a></li><li><a href="https://www.infineon.com/assets/row/public/documents/24/42/an-1065.pdf" target="_blank" rel="noopener">AN-1065 · расчёт балластов КЛЛ 120 В на IR2520D</a></li><li><a href="https://st.com/resource/en/application_note/an993-electronic-ballast-with-pfc-using-l6574-and-l6561-stmicroelectronics.pdf" target="_blank" rel="noopener">AN993 · балласт с корректором на L6574 и L6561, STMicroelectronics</a></li><li><a href="https://www.infineon.com/evaluation-board/IRPLDIM5E" target="_blank" rel="noopener">IRPLDIM5E · балласт с регулировкой яркости на IRS2530D</a></li></ul>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>

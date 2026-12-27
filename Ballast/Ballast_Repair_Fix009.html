@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Ремонт электронных балластов 115, 125, 130</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+#pins th:first-child{width:12%}
+#pins th:nth-child(2){width:19%}
+#limits th:first-child{width:41%}
+#limits td:not(:first-child){font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:24%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+#bom th[scope=row]{width:22%;text-align:left}#bom th,#bom td{overflow-wrap:anywhere}#bom td[colspan]{text-align:left}#steps th:first-child{width:10%}#steps th:nth-child(3){width:24%}figure{margin:0}@media(max-width:600px){#steps th:first-child{width:11%}#steps th:nth-child(3){width:28%}}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}figcaption{font-size:14px;margin-top:8px}
+#bom-diff{width:100%;border-collapse:collapse}#bom-diff th,#bom-diff td{border:1px solid #888;padding:4px 6px;text-align:left;overflow-wrap:anywhere}tr.df td{font-weight:700}tr.df th,tr.df td{background:rgba(255,196,0,.18)}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Ремонт электронных балластов 115, 125, 130</h1>
+<p>Балласты для люминесцентных ламп: схема, проверка и доработка</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#scheme">Схема</a><a href="#fault">Неисправность</a><a href="#check">Проверка PFC</a><a href="#mod">Доработка</a><a href="#assembly">Монтаж</a><a href="#parts">Перечень элементов</a><a href="#sources">Документация</a></div>
+<section id="scheme"><h2>Схема</h2>
+<p>Сетевой фильтр и выпрямитель, корректор коэффициента мощности (PFC) на CL6562, полумост на IMP3520 (аналог IR2520D). Балласты 115, 125 и 130 конструктивно одинаковы. В отдельных позициях различаются номиналы деталей. Например, индуктивность L6 составляет 2,4 мГн у 115, 1,8 мГн у 125 и 2,8 мГн у 130. На общей схеме указан 1 мГн.</p>
+<figure><a href="Ballast_115_125_130_Fix006.svg"><img src="Ballast_115_125_130_Fix006.svg" alt="Принципиальная схема балласта с доработкой" width="1600" height="1180"></a><figcaption>Схема с доработкой (отмечена красным). Нажатие открывает её в полном размере. <a href="Ballast_115_125_130_Fix006.pdf">Схема в PDF</a>.</figcaption></figure>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="fault"><h2>Неисправность</h2>
+<p class="note">В балласте есть сетевое напряжение и около 400 В постоянного напряжения на конденсаторах шины. Заряд может сохраняться после отключения питания.</p>
+<p>Признак: балласт уходит в аварию при повторном включении.</p>
+<ul><li>В неисправных балластах вместо IMP3520 (IR2520D) часто стоит клон 3520DS с непредсказуемым поведением. Реже неисправен CL6562.</li>
+<li>Корректор не запускается, если конденсаторы шины остались заряженными и на выводе 1 (INV) CL6562 есть 2,5 В.</li></ul>
+<p>Неисправность выявляется прогоном под нагрузкой не менее 60 минут.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="check"><h2>Проверка PFC</h2>
+<p>Напряжение между корпусами конденсаторов С7 и С8 — около 200 В, что соответствует около 400 В на шине. Заметно меньшее или большее значение, а также отключение означают неисправность PFC.</p>
+<p>Для проверки балласта без PFC выпаивается транзистор Q1.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="mod"><h2>Доработка</h2>
+<ol><li>Плёночный конденсатор С6 (1 мкФ) в узле PFC не устанавливается, установленный — демонтируется.</li>
+<li>В цепи питания IMP3520 конденсатор С11 заменяется на 22 мкФ. До доработки: у 125 — 4,7 мкФ, у 115 и 130 — 2,2 мкФ. Параллельно конденсатору со стороны пайки устанавливается резистор 100 кОм (0805, ±5 %).</li></ol>
+<p>После доработки балласт проверяется под нагрузкой в течение часа.</p>
+<figure><img src="Ballast_Mod_Schema_Fix004.png" alt="Фрагмент схемы до и после доработки"><figcaption>Сверху С6, снизу цепь С11: слева — до доработки, справа — после.</figcaption></figure>
+<p></p>
+<figure><img src="Ballast_Mod_Board_Fix003.jpg" alt="Плата: конденсатор и резистор"><figcaption>На примере модели 125 показаны конденсатор 4,7 мкФ до замены, конденсатор 22 мкФ после пайки, резистор 100 кОм со стороны пайки.</figcaption></figure>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="assembly"><h2>Монтаж</h2>
+<figure><a href="Ballast_Assembly_Fix001.png"><img src="Ballast_Assembly_Fix001.png" alt="Сборочный чертёж платы"></a><figcaption>Расположение элементов (плата разделена на две части). Отмечены С6 — не устанавливается, и С11 — заменяется. IC1 соответствует U5, IC2 — U4, D13 — ZD1, J2 — разъёму U1 на схеме.</figcaption></figure>
+<p></p>
+<figure><a href="Ballast_Board_Bottom_Fix001.jpg"><img src="Ballast_Board_Bottom_Fix001.jpg" alt="Плата со стороны пайки"></a><figcaption>Сторона пайки с обозначениями резисторов.</figcaption></figure>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="parts"><h2>Перечень элементов</h2>
+<p>В общей таблице для моделей 115, 125 и 130 одинаковые значения приведены в одной ячейке. Различия указаны в колонках соответствующих моделей. <a href="Ballast_Parts_Fix003.pdf">Перечень в PDF</a>.</p>
+<table id="bom-diff"><thead><tr><th scope="col">Отличия</th><th scope="col">115</th><th scope="col">125</th><th scope="col">130</th></tr></thead><tbody>
+<tr class="df"><th scope="row">L6, индуктивность</th><td>2,4 мГн</td><td>1,8 мГн</td><td>2,8 мГн</td></tr>
+<tr class="df"><th scope="row">C11 до доработки</th><td>2,2 мкФ</td><td>4,7 мкФ</td><td>2,2 мкФ</td></tr>
+<tr><th scope="row">C11 после доработки</th><td colspan="3">22 мкФ</td></tr></tbody></table>
+<p></p>
+<table id="bom"><thead><tr><th scope="col">Обозн.</th><th scope="col">115</th><th scope="col">125</th><th scope="col">130</th></tr></thead><tbody>
+<tr><th colspan="4" scope="colgroup">Резисторы</th></tr>
+<tr><th scope="row">R1</th><td colspan="3">150 Ом, 1 Вт</td></tr>
+<tr><th scope="row">R2</th><td colspan="3">0,5 Ом, 0,5 Вт</td></tr>
+<tr><th scope="row">R3, R22</th><td colspan="3">330 кОм (R3 — 0,25 Вт)</td></tr>
+<tr><th scope="row">R4</th><td colspan="3">68 кОм</td></tr>
+<tr><th scope="row">R7, R8</th><td colspan="3">1 МОм</td></tr>
+<tr><th scope="row">R9</th><td colspan="3">22 кОм</td></tr>
+<tr><th scope="row">R10, R12, R19</th><td colspan="3">1 Ом</td></tr>
+<tr><th scope="row">R11</th><td colspan="3">100 кОм</td></tr>
+<tr><th scope="row">R14</th><td colspan="3">150 Ом</td></tr>
+<tr><th scope="row">R15, R16</th><td colspan="3">510 кОм</td></tr>
+<tr><th scope="row">R17</th><td colspan="3">6,2 кОм</td></tr>
+<tr><th scope="row">R21, R23</th><td colspan="3">5,1 Ом</td></tr>
+<tr><th scope="row">R25</th><td colspan="3">82 кОм</td></tr>
+<tr><th scope="row">R5, R6, R13, R18, R20, R24, R26</th><td colspan="3">не устанавливается</td></tr>
+<tr><th scope="row">Доп.</th><td colspan="3">100 кОм, 0805, ±5 % — параллельно С11 (доработка)</td></tr>
+<tr><th colspan="4" scope="colgroup">Конденсаторы</th></tr>
+<tr><th scope="row">C1, C2</th><td colspan="3">100 нФ, X2, 275 В~</td></tr>
+<tr><th scope="row">C3</th><td colspan="3">100 нФ, 400 В</td></tr>
+<tr><th scope="row">C4</th><td colspan="3">22 мкФ, 80 В, 105 °C</td></tr>
+<tr><th scope="row">C5</th><td colspan="3">10 нФ, 100 В</td></tr>
+<tr><th scope="row">C6</th><td colspan="3">не устанавливается (доработка); на схеме 1 мкФ, 63 В</td></tr>
+<tr><th scope="row">C7, C8</th><td colspan="3">33 мкФ, 250 В, 105 °C</td></tr>
+<tr><th scope="row">C9</th><td colspan="3">6,8 нФ, 630 В</td></tr>
+<tr><th scope="row">C10</th><td colspan="3">100 нФ, 100 В</td></tr>
+<tr><th scope="row">C11</th><td colspan="3">22 мкФ, 100 В (доработка)</td></tr>
+<tr class="df"><th scope="row">C11 до доработки</th><td>2,2 мкФ</td><td>4,7 мкФ</td><td>2,2 мкФ</td></tr>
+<tr><th scope="row">C12</th><td colspan="3">1 мкФ</td></tr>
+<tr><th scope="row">C13</th><td colspan="3">6,8 нФ, 2 кВ</td></tr>
+<tr><th scope="row">C14</th><td colspan="3">100 нФ, 400 В</td></tr>
+<tr><th scope="row">C15</th><td colspan="3">2,7 нФ, 1250 В</td></tr>
+<tr><th scope="row">CY1, CY2</th><td colspan="3">Y-конденсатор 1 нФ, 400 В</td></tr>
+<tr><th colspan="4" scope="colgroup">Моточные изделия</th></tr>
+<tr><th scope="row">L1, L2</th><td colspan="3">дроссель VW-1 E2C</td></tr>
+<tr><th scope="row">L3</th><td colspan="3">две секции, в каждой по обмотке</td></tr>
+<tr><th scope="row">L4</th><td colspan="3">кольцо с двумя обмотками DTS-12.5/15/0.25BV</td></tr>
+<tr><th scope="row">L5</th><td colspan="3">дроссель PFC 1,0 мГн: сверху 10 витков (45 см), снизу 113 витков фторопластового литцендрата (4,25 м)</td></tr>
+<tr class="df"><th scope="row">L6, индуктивность</th><td>2,4 мГн</td><td>1,8 мГн</td><td>2,8 мГн</td></tr>
+<tr><th scope="row">Сердечник</th><td colspan="3">E20: A = 20,5; B = 10,5; C = 6,9; D = 4,8; E = 14,7; F = 6,9; H = 2,8 мм</td></tr>
+<tr><th scope="row">L6, обмотка</th><td colspan="3">188 витков фторопластового литцендрата (данные для 130)</td></tr>
+<tr><th colspan="4" scope="colgroup">Полупроводники</th></tr>
+<tr><th scope="row">D1–D4</th><td colspan="3">1N4007</td></tr>
+<tr><th scope="row">D5</th><td colspan="3">SB1A0 (или SR1100), диод Шоттки</td></tr>
+<tr><th scope="row">D6, ZD1 (D13)</th><td colspan="3">1N4746A, стабилитрон 18 В, 1 Вт</td></tr>
+<tr><th scope="row">D7</th><td colspan="3">1N5819</td></tr>
+<tr><th scope="row">D8</th><td colspan="3">SF18</td></tr>
+<tr><th scope="row">D9, D10</th><td colspan="3">не устанавливается</td></tr>
+<tr><th scope="row">D11</th><td colspan="3">1N4148</td></tr>
+<tr><th scope="row">D12</th><td colspan="3">1N4146</td></tr>
+<tr><th scope="row">Q1</th><td colspan="3">8N60 / STK0850</td></tr>
+<tr><th scope="row">Q2, Q3</th><td colspan="3">5N50 / CS5N</td></tr>
+<tr><th scope="row">U4 (IC2)</th><td colspan="3">IMP3520D (IR2520D)</td></tr>
+<tr><th scope="row">U5 (IC1)</th><td colspan="3">CL6562</td></tr>
+<tr><th colspan="4" scope="colgroup">Разъёмы</th></tr>
+<tr><th scope="row">J1</th><td colspan="3">CM-250-3.5, 3 контакта</td></tr>
+<tr><th scope="row">U1 (J2)</th><td colspan="3">CM-250-3.5, 4 контакта</td></tr>
+</tbody></table>
+<figure><img src="Ballast_Core_E20_Fix001.png" alt="Размеры сердечника E20" style="max-width:100%;background:#fff"><figcaption>Сердечник E20, размеры в миллиметрах.</figcaption></figure>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="sources"><h2>Документация</h2>
+<ul><li><a href="IR2520D_Fix001.html">Электронный балласт на IR2520D</a> — работа полумоста, выводы и пороги.</li>
+<li><a href="https://www.st.com/en/power-management/l6562.html" target="_blank" rel="noopener">L6562 · корректор коэффициента мощности, STMicroelectronics</a>.</li></ul>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>

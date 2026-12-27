@@ -1,7 +1,7 @@
 ﻿Справочники и инструменты
 Nikolajs Levcuks
 
-Выпуск Fix056. Начальная страница — index.html.
+Выпуск Fix067. Начальная страница — index.html.
 
 Содержимое:
   index.html — Начальная страница
@@ -12,7 +12,8 @@ Nikolajs Levcuks
   MPLAB — Справочник MPLAB X IDE
   Programming — Шпаргалки и словари Flutter/Dart и C#/.NET MAUI
   Calculator — Калькулятор соединений резисторов и конденсаторов
-  Ballast — Электронный балласт на IR2520D
+  Ballast — Электронные балласты: IR2520D, IR2153, ремонт 115, 125, 130
+  NetRadio — Интернет-радио для Android и Windows
   pdf — Паспорта, схемы и чертежи изготовителей
   cad — Модели двигателей
 

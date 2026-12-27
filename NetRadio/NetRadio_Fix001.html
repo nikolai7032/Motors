@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>NetRadio — интернет-радио</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th:first-child{width:34%}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:24%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>NetRadio</h1>
+<p>Интернет-радио для Android и Windows</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#download">Загрузка</a><a href="#radio">Радио</a><a href="#stations">Станции и плейлисты</a><a href="#transfer">Перенос данных</a></div>
+<section id="download"><h2>Загрузка NetRadio</h2>
+<p>На страницах выпусков GitHub в разделе Assets размещены установочные файлы.</p>
+<ul>
+<li><a href="https://github.com/nikolai7032/netradio/releases/latest">NetRadio для Android</a> — пакет APK.</li>
+<li><a href="https://github.com/nikolai7032/netradio-windows/releases/latest">NetRadio для Windows</a> — установщики для 32- и 64-разрядных систем.</li>
+</ul>
+<p><a href="https://nikolai7032.github.io/netradio/">Сайт NetRadio</a></p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="radio"><h2>Экран «Радио»</h2>
+<p>Нажатие на название станции запускает воспроизведение. Повторное нажатие останавливает его. Кнопка паузы позволяет продолжить прослушивание той же станции.</p>
+<p>Долгое нажатие закрепляет станцию вверху её раздела. Повторное долгое нажатие снимает закрепление.</p>
+<table><thead><tr><th scope="col">Раздел</th><th scope="col">Содержимое</th></tr></thead><tbody>
+<tr><th scope="row">Мои станции</th><td>Избранные станции.</td></tr>
+<tr><th scope="row">Добавлено</th><td>Станции, загруженные из плейлиста.</td></tr>
+<tr><th scope="row">Недавние</th><td>Недавно прослушанные станции. Они также остаются в своих разделах.</td></tr>
+<tr><th scope="row">Все станции</th><td>Общий список. В настройках можно выбрать, добавлять ли в него найденные станции.</td></tr>
+<tr><th scope="row">Корзина</th><td>Станции, отправленные в корзину.</td></tr>
+</tbody></table>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="stations"><h2>Станции и плейлисты</h2>
+<p>В разделе «Поиск» станцию можно добавить в «Мои станции» нажатием на значок избранного. На экране «Радио» свайп вправо добавляет станцию в избранное, влево — отправляет в корзину. Жесты настраиваются отдельно.</p>
+<p>Для загрузки списка станций откройте «Настройки» → «Импорт плейлиста» и выберите файл <code>.m3u</code> или <code>.pls</code>. Станции появятся в разделе «Добавлено».</p>
+<p>Кнопка «Экспорт» в разделе «Мои станции» сохраняет избранное в плейлист <code>mystations.m3u</code>.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="transfer"><h2>Перенос данных на Android</h2>
+<p>В разделе «Настройки» → «Экспорт / импорт» можно сохранить настройки, списки станций и журналы в папку <code>Downloads/NetRadio</code>. При повторном экспорте файл с тем же именем заменяется.</p>
+<table><thead><tr><th scope="col">Данные</th><th scope="col">Имя файла</th></tr></thead><tbody>
+<tr><th scope="row">Настройки</th><td><code>net_radio_settings.json</code></td></tr>
+<tr><th scope="row">Избранное</th><td><code>my_stations.json</code></td></tr>
+<tr><th scope="row">Корзина</th><td><code>bad_stations.json</code></td></tr>
+<tr><th scope="row">Недавние</th><td><code>recent_stations.json</code></td></tr>
+<tr><th scope="row">Закреплённые</th><td><code>pinned_stations.json</code></td></tr>
+</tbody></table>
+<p>Для ручного импорта выберите нужные файлы в системном проводнике. Несколько списков станций можно выбрать за один раз. Для автоматической проверки при запуске файлы должны находиться в <code>Downloads/NetRadio</code> с исходными именами.</p>
+<p>Кнопка «Поделиться» передаёт выбранные данные через системное меню. Для переноса избранного достаточно списка станций или плейлиста. Журналы работы приложения можно оставить на исходном устройстве.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>
