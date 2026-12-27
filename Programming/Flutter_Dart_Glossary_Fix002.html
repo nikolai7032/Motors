@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Словарь Flutter и Dart</title>
+<link rel="stylesheet" href="Reference.css">
+</head><body>
+<header><div class="wrap"><h1>Словарь Flutter и Dart</h1>
+<p>Термины Dart и Flutter с примерами кода</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="tools"><a href="Flutter_Widgets_Fix002.html">Шпаргалка по Flutter и Dart</a><a href="#toc_top">Оглавление</a></div>
+<section id="toc_top"><h2>Оглавление</h2>
+<label for="query">Поиск по оглавлению</label>
+<input id="query" type="search" placeholder="Введите название раздела или термин" autocomplete="off">
+<p id="empty" role="status" hidden>Совпадений нет.</p>
+<div id="contents"><ul><li><a href="#sec1">1. Ключевые слова и конструкции Dart</a></li>
+<li><a href="#sub1_1">1.1. import</a></li>
+<li><a href="#sub1_2">1.2. export</a></li>
+<li><a href="#sub1_3">1.3. part / library</a></li>
+<li><a href="#sub1_4">1.4. class</a></li>
+<li><a href="#sub1_5">1.5. extends</a></li>
+<li><a href="#sub1_6">1.6. implements</a></li>
+<li><a href="#sub1_7">1.7. with (миксины)</a></li>
+<li><a href="#sub1_8">1.8. mixin</a></li>
+<li><a href="#sub1_9">1.9. abstract</a></li>
+<li><a href="#sub1_10">1.10. final</a></li>
+<li><a href="#sub1_11">1.11. const</a></li>
+<li><a href="#sub1_12">1.12. var</a></li>
+<li><a href="#sub1_13">1.13. dynamic</a></li>
+<li><a href="#sub1_14">1.14. late</a></li>
+<li><a href="#sub1_15">1.15. required</a></li>
+<li><a href="#sub1_16">1.16. static</a></li>
+<li><a href="#sub1_17">1.17. void</a></li>
+<li><a href="#sub1_18">1.18. this</a></li>
+<li><a href="#sub1_19">1.19. super</a></li>
+<li><a href="#sub1_20">1.20. is / is!</a></li>
+<li><a href="#sub1_21">1.21. as</a></li>
+<li><a href="#sub1_22">1.22. get / set</a></li>
+<li><a href="#sub1_23">1.23. operator</a></li>
+<li><a href="#sub1_24">1.24. factory</a></li>
+<li><a href="#sub1_25">1.25. typedef</a></li>
+<li><a href="#sub1_26">1.26. enum</a></li>
+<li><a href="#sub1_27">1.27. return</a></li>
+<li><a href="#sub1_28">1.28. throw</a></li>
+<li><a href="#sub1_29">1.29. try / catch / finally</a></li>
+<li><a href="#sub1_30">1.30. async / await</a></li>
+<li><a href="#sub1_31">1.31. yield</a></li></ul>
+<ul><li><a href="#sec2">2. Аннотации</a></li>
+<li><a href="#sub2_1">2.1. @override</a></li>
+<li><a href="#sub2_2">2.2. @immutable</a></li>
+<li><a href="#sub2_3">2.3. @required (устаревшая)</a></li>
+<li><a href="#sub2_4">2.4. @mustCallSuper</a></li>
+<li><a href="#sub2_5">2.5. @protected</a></li>
+<li><a href="#sub2_6">2.6. @visibleForTesting</a></li>
+<li><a href="#sub2_7">2.7. @Deprecated</a></li>
+<li><a href="#sub2_8">2.8. @pragma</a></li></ul>
+<ul><li><a href="#sec3">3. Основные понятия Flutter</a></li>
+<li><a href="#sub3_1">3.1. Widget</a></li>
+<li><a href="#sub3_2">3.2. StatelessWidget</a></li>
+<li><a href="#sub3_3">3.3. StatefulWidget</a></li>
+<li><a href="#sub3_4">3.4. State</a></li>
+<li><a href="#sub3_5">3.5. BuildContext / context</a></li>
+<li><a href="#sub3_6">3.6. build()</a></li>
+<li><a href="#sub3_7">3.7. Key / GlobalKey / ValueKey</a></li>
+<li><a href="#sub3_8">3.8. runApp()</a></li>
+<li><a href="#sub3_9">3.9. MaterialApp</a></li>
+<li><a href="#sub3_10">3.10. Scaffold</a></li>
+<li><a href="#sub3_11">3.11. setState()</a></li>
+<li><a href="#sub3_12">3.12. initState()</a></li>
+<li><a href="#sub3_13">3.13. dispose()</a></li>
+<li><a href="#sub3_14">3.14. InheritedWidget</a></li></ul>
+<ul><li><a href="#sec4">4. Частые параметры и свойства виджетов</a></li>
+<li><a href="#sub4_1">4.1. child</a></li>
+<li><a href="#sub4_2">4.2. children</a></li>
+<li><a href="#sub4_3">4.3. onPressed</a></li>
+<li><a href="#sub4_4">4.4. onChanged</a></li>
+<li><a href="#sub4_5">4.5. onTap</a></li>
+<li><a href="#sub4_6">4.6. style</a></li>
+<li><a href="#sub4_7">4.7. decoration</a></li>
+<li><a href="#sub4_8">4.8. padding</a></li>
+<li><a href="#sub4_9">4.9. margin</a></li>
+<li><a href="#sub4_10">4.10. controller</a></li>
+<li><a href="#sub4_11">4.11. builder</a></li>
+<li><a href="#sub4_12">4.12. itemBuilder</a></li></ul>
+<ul><li><a href="#sec5">5. Типы, коллекции и null safety</a></li>
+<li><a href="#sub5_1">5.1. Базовые типы (String, int, double, bool)</a></li>
+<li><a href="#sub5_2">5.2. List</a></li>
+<li><a href="#sub5_3">5.3. Map</a></li>
+<li><a href="#sub5_4">5.4. Set</a></li>
+<li><a href="#sub5_5">5.5. Object / dynamic (разница)</a></li>
+<li><a href="#sub5_6">5.6. Null safety: ?, !, ??, ??=</a></li></ul>
+<ul><li><a href="#sec6">6. Асинхронность</a></li>
+<li><a href="#sub6_1">6.1. Future</a></li>
+<li><a href="#sub6_2">6.2. Stream</a></li>
+<li><a href="#sub6_3">6.3. FutureBuilder</a></li>
+<li><a href="#sub6_4">6.4. StreamBuilder</a></li>
+<li><a href="#sub6_5">6.5. Future.wait</a></li></ul></div></section>
+<article><h2 id="sec1">1. Ключевые слова и конструкции Dart</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub1_1">1.1. import</h3>
+<p>Подключает код из другого файла или пакета в текущий файл, чтобы можно было использовать его классы, функции и переменные.</p>
+<p><strong>Где используется</strong>: В самом верху почти каждого .dart файла — без import ничего из Flutter SDK или других файлов проекта не будет видно.</p>
+<div class="language">dart</div>
+<pre><code>import &#x27;package:flutter/material.dart&#x27;;   // библиотека Flutter
+import &#x27;package:http/http.dart&#x27; as http;   // сторонний пакет, с псевдонимом http
+import &#x27;models/user.dart&#x27;;                 // свой файл — относительный путь</code></pre>
+<h3 id="sub1_2">1.2. export</h3>
+<p>Делает содержимое одного файла доступным всем, кто импортирует ДРУГОЙ файл, в котором стоит export. Используется, чтобы собрать несколько файлов в одну «точку входа».</p>
+<p><strong>Где используется</strong>: Обычно в файле-барреле (barrel file) вроде widgets.dart, который просто экспортирует десяток других файлов.</p>
+<div class="language">dart</div>
+<pre><code>// файл widgets.dart
+export &#x27;buttons.dart&#x27;;
+export &#x27;cards.dart&#x27;;
+// теперь import &#x27;widgets.dart&#x27; даёт доступ и к buttons.dart, и к cards.dart</code></pre>
+<h3 id="sub1_3">1.3. part / library</h3>
+<p>part подключает файл как часть текущей библиотеки (они делят одно пространство имён); library (необязательно) даёт библиотеке имя. Сегодня используется редко — в основном для генерируемого кода (например, файлы .g.dart).</p>
+<p><strong>Где используется</strong>: Файлы, сгенерированные пакетами вроде json_serializable или freezed.</p>
+<div class="language">dart</div>
+<pre><code>// user.dart
+part &#x27;user.g.dart&#x27;;
+
+// user.g.dart
+part of &#x27;user.dart&#x27;;</code></pre>
+<h3 id="sub1_4">1.4. class</h3>
+<p>Определяет новый тип — «чертёж» объекта с полями (данными) и методами (поведением). Практически все виджеты Flutter — это классы.</p>
+<p><strong>Где используется</strong>: Каждый раз, при создании своего виджета, модели данных или сервиса.</p>
+<div class="language">dart</div>
+<pre><code>class User {
+  final String name;
+  final int age;
+  User(this.name, this.age);
+}</code></pre>
+<h3 id="sub1_5">1.5. extends</h3>
+<p>Говорит, что класс — наследник другого класса: получает все его поля и методы и может их переопределять или дополнять.</p>
+<p><strong>Где используется</strong>: Почти любой свой виджет: class MyWidget extends StatelessWidget.</p>
+<div class="language">dart</div>
+<pre><code>class MyButton extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) =&gt; ElevatedButton(onPressed: () {}, child: const Text(&#x27;Ок&#x27;));
+}</code></pre>
+<h3 id="sub1_6">1.6. implements</h3>
+<p>Класс обещает предоставить все методы указанного класса/интерфейса, но НЕ получает готовую реализацию — всё нужно написать заново (в отличие от extends).</p>
+<p><strong>Где используется</strong>: Когда нужно, чтобы класс соответствовал контракту нескольких типов сразу (Dart не поддерживает множественное extends, но implements — можно несколько).</p>
+<div class="language">dart</div>
+<pre><code>class MockUserRepository implements UserRepository {
+  @override
+  Future&lt;User&gt; getUser(String id) async =&gt; User(&#x27;Тест&#x27;, 20);
+}</code></pre>
+<h3 id="sub1_7">1.7. with (миксины)</h3>
+<p>Подмешивает в класс готовый набор методов и полей из миксина — способ переиспользовать код без обычного наследования.</p>
+<p><strong>Где используется</strong>: SingleTickerProviderStateMixin для анимаций, AutomaticKeepAliveClientMixin для сохранения состояния вкладки и т.п.</p>
+<div class="language">dart</div>
+<pre><code>class _ScreenState extends State&lt;Screen&gt; with SingleTickerProviderStateMixin {
+  // теперь доступен this как TickerProvider для AnimationController
+}</code></pre>
+<h3 id="sub1_8">1.8. mixin</h3>
+<p>Объявляет сам миксин — переиспользуемый набор методов/полей, который подключается к классу через with (это не полноценный класс: у него обычно нет своего конструктора).</p>
+<p><strong>Где используется</strong>: Когда несколько несвязанных классов должны получить одинаковое дополнительное поведение.</p>
+<div class="language">dart</div>
+<pre><code>mixin Loggable {
+  void log(String msg) =&gt; print(&#x27;[LOG] $msg&#x27;);
+}
+
+class Service with Loggable {}</code></pre>
+<h3 id="sub1_9">1.9. abstract</h3>
+<p>Помечает класс как абстрактный: у него нельзя создать объект напрямую (new AbstractClass() не сработает) — он существует только как база для наследников.</p>
+<p><strong>Где используется</strong>: Описание общего контракта, который дальше реализуют разные классы (например, разные источники данных).</p>
+<div class="language">dart</div>
+<pre><code>abstract class Shape {
+  double get area;               // у наследников должна быть своя реализация
+}
+
+class Circle extends Shape {
+  final double radius;
+  Circle(this.radius);
+  @override
+  double get area =&gt; 3.14 * radius * radius;
+}</code></pre>
+<h3 id="sub1_10">1.10. final</h3>
+<p>Переменная, которую можно присвоить только один раз, но значение вычисляется в рантайме (в момент выполнения), а не заранее.</p>
+<p><strong>Где используется</strong>: Поля виджетов и переменные, которые не должны меняться после создания.</p>
+<div class="language">dart</div>
+<pre><code>final now = DateTime.now();   // значение известно только во время выполнения</code></pre>
+<h3 id="sub1_11">1.11. const</h3>
+<p>Значение известно уже на этапе компиляции и никогда не меняется. Виджеты, созданные как const, Flutter не будет пересоздавать при перестройке — это оптимизация.</p>
+<p><strong>Где используется</strong>: Литералы, неизменяемые виджеты без параметров, которые могут измениться: const Text(&#x27;Привет&#x27;), const SizedBox(height: 8).</p>
+<div class="language">dart</div>
+<pre><code>const pi = 3.14159;                 // известно уже при компиляции
+const greeting = const Text(&#x27;Привет&#x27;);  // виджет не будет пересоздан лишний раз</code></pre>
+<h3 id="sub1_12">1.12. var</h3>
+<p>Объявляет переменную с автоматическим определением типа по первому присвоенному значению. После этого тип фиксируется — var не делает переменную «любым типом» (для этого есть dynamic).</p>
+<p><strong>Где используется</strong>: Локальные переменные, когда тип и так очевиден из контекста.</p>
+<div class="language">dart</div>
+<pre><code>var name = &#x27;Аня&#x27;;   // тип определился как String
+// name = 5;        // ошибка компиляции — тип уже зафиксирован</code></pre>
+<h3 id="sub1_13">1.13. dynamic</h3>
+<p>Тип, который отключает проверку типов на этапе компиляции — переменной можно присвоить что угодно, и любые ошибки типов вылезут только в рантайме.</p>
+<p><strong>Где используется</strong>: Редко и осознанно — например, при разборе JSON до того, как значения приведены к конкретным типам.</p>
+<div class="language">dart</div>
+<pre><code>dynamic value = 42;
+value = &#x27;теперь строка&#x27;;   // компилятор не возражает — проверка отключена</code></pre>
+<h3 id="sub1_14">1.14. late</h3>
+<p>Откладывает инициализацию non-nullable переменной: Dart верит, что значение появится до первого обращения, и не требует значения сразу при объявлении.</p>
+<p><strong>Где используется</strong>: Поля State, которые инициализируются в initState(), а не в момент объявления.</p>
+<div class="language">dart</div>
+<pre><code>late TabController _controller;   // объявили, но ещё не создали
+
+@override
+void initState() {
+  super.initState();
+  _controller = TabController(length: 3, vsync: this);
+}</code></pre>
+<h3 id="sub1_15">1.15. required</h3>
+<p>Помечает именованный параметр как обязательный — вызывающий код обязан его передать, иначе ошибка компиляции.</p>
+<p><strong>Где используется</strong>: Параметры конструктора виджета, без которых виджет не имеет смысла (например, title, onPressed).</p>
+<div class="language">dart</div>
+<pre><code>class Greeting extends StatelessWidget {
+  final String name;
+  const Greeting({super.key, required this.name});
+  // ...
+}</code></pre>
+<h3 id="sub1_16">1.16. static</h3>
+<p>Поле или метод принадлежит самому классу, а не отдельному объекту — обращаются к нему через имя класса, без создания экземпляра.</p>
+<p><strong>Где используется</strong>: Константы и вспомогательные функции, общие для всех объектов класса: MyColors.primary, MathUtils.clamp(...).</p>
+<div class="language">dart</div>
+<pre><code>class MyColors {
+  static const primary = Color(0xFF6750A4);
+}
+
+// использование: MyColors.primary, без создания объекта MyColors</code></pre>
+<h3 id="sub1_17">1.17. void</h3>
+<p>Тип функции, которая ничего не возвращает.</p>
+<p><strong>Где используется</strong>: Почти все обработчики событий: void onPressed(), void initState().</p>
+<div class="language">dart</div>
+<pre><code>void showHello() {
+  print(&#x27;Привет&#x27;);
+  // return тут не нужен — функция ничего не возвращает
+}</code></pre>
+<h3 id="sub1_18">1.18. this</h3>
+<p>Ссылка на текущий объект внутри его собственного класса. Часто нужен, чтобы отличить параметр конструктора от одноимённого поля.</p>
+<p><strong>Где используется</strong>: Короткая запись параметров конструктора: this.name присваивает аргумент прямо в поле name.</p>
+<div class="language">dart</div>
+<pre><code>class User {
+  final String name;
+  User(this.name);   // this.name — «положи аргумент в поле name»
+}</code></pre>
+<h3 id="sub1_19">1.19. super</h3>
+<p>Ссылка на родительский класс — вызывает его конструктор или его версию переопределённого метода.</p>
+<p><strong>Где используется</strong>: super.initState() и super.dispose() почти всегда должны вызываться внутри переопределённых методов жизненного цикла.</p>
+<div class="language">dart</div>
+<pre><code>@override
+void dispose() {
+  _controller.dispose();
+  super.dispose();   // обязательно вызвать родительскую реализацию
+}</code></pre>
+<h3 id="sub1_20">1.20. is / is!</h3>
+<p>is проверяет, относится ли значение к указанному типу (true/false); is! — проверяет обратное («НЕ является типом»).</p>
+<p><strong>Где используется</strong>: Проверка типа перед приведением, разбор данных неизвестного типа.</p>
+<div class="language">dart</div>
+<pre><code>if (value is String) {
+  print(value.length);   // внутри if Dart уже знает, что value — String
+}</code></pre>
+<h3 id="sub1_21">1.21. as</h3>
+<p>Явно приводит значение к указанному типу. Если тип не совпадает — выбрасывается ошибка в рантайме.</p>
+<p><strong>Где используется</strong>: Когда реальный тип значения точно известен, но объявлен он как более общий (например, Object или dynamic).</p>
+<div class="language">dart</div>
+<pre><code>final Object raw = 42;
+final number = raw as int;   // упадёт, если raw на самом деле не int</code></pre>
+<h3 id="sub1_22">1.22. get / set</h3>
+<p>get объявляет геттер — свойство, которое вычисляется при каждом обращении, как будто это обычное поле, но без скобок вызова. set — симметричный сеттер, срабатывающий при присваивании.</p>
+<p><strong>Где используется</strong>: Публичный доступ к приватному полю с дополнительной логикой или без — value =&gt; _value;</p>
+<div class="language">dart</div>
+<pre><code>class Counter {
+  int _value = 0;
+  int get value =&gt; _value;              // читается как counter.value
+  set value(int v) { _value = v &lt; 0 ? 0 : v; }  // пишется как counter.value = 5
+}</code></pre>
+<h3 id="sub1_23">1.23. operator</h3>
+<p>Позволяет переопределить поведение встроенного оператора (==, +, [] и т.д.) для своего класса.</p>
+<p><strong>Где используется</strong>: Сравнение объектов по значению (operator ==) вместо сравнения по ссылке, которое используется по умолчанию.</p>
+<div class="language">dart</div>
+<pre><code>class Point {
+  final int x, y;
+  Point(this.x, this.y);
+  @override
+  bool operator ==(Object other) =&gt; other is Point &amp;&amp; other.x == x &amp;&amp; other.y == y;
+  @override
+  int get hashCode =&gt; Object.hash(x, y);
+}</code></pre>
+<h3 id="sub1_24">1.24. factory</h3>
+<p>Особый конструктор, который может не создавать новый объект каждый раз — может вернуть уже существующий (кэш, singleton) или объект другого подкласса.</p>
+<p><strong>Где используется</strong>: fromJson-конструкторы, синглтоны, конструкторы, выбирающие подходящий подкласс в зависимости от входных данных.</p>
+<div class="language">dart</div>
+<pre><code>class User {
+  final String name;
+  User._(this.name);   // приватный именованный конструктор
+  factory User.fromJson(Map&lt;String, dynamic&gt; json) =&gt; User._(json[&#x27;name&#x27;] as String);
+}</code></pre>
+<h3 id="sub1_25">1.25. typedef</h3>
+<p>Даёт короткое, понятное имя сложному типу — чаще всего сигнатуре функции.</p>
+<p><strong>Где используется</strong>: Callback-параметры со сложной сигнатурой, чтобы не повторять её каждый раз целиком.</p>
+<div class="language">dart</div>
+<pre><code>typedef ItemBuilder = Widget Function(BuildContext context, int index);
+
+Widget buildList(ItemBuilder builder, int count) { /* ... */ }</code></pre>
+<h3 id="sub1_26">1.26. enum</h3>
+<p>Объявляет тип с фиксированным, заранее известным набором значений.</p>
+<p><strong>Где используется</strong>: Статус загрузки, вариант темы, режим отображения — всё, что имеет конечный список вариантов.</p>
+<div class="language">dart</div>
+<pre><code>enum LoadStatus { idle, loading, success, error }
+
+var status = LoadStatus.loading;</code></pre>
+<h3 id="sub1_27">1.27. return</h3>
+<p>Завершает выполнение функции и возвращает указанное значение вызывающему коду (или просто завершает функцию, если она void).</p>
+<p><strong>Где используется</strong>: Любая функция, которая должна отдать результат — в том числе build(), которая обязана вернуть Widget.</p>
+<div class="language">dart</div>
+<pre><code>int square(int x) {
+  return x * x;
+}</code></pre>
+<h3 id="sub1_28">1.28. throw</h3>
+<p>Прерывает нормальное выполнение и «выбрасывает» объект-исключение вверх по стеку вызовов — пока кто-то не поймает его через catch.</p>
+<p><strong>Где используется</strong>: Сообщить о некорректном состоянии/входных данных, когда продолжать выполнение бессмысленно.</p>
+<div class="language">dart</div>
+<pre><code>if (age &lt; 0) {
+  throw ArgumentError(&#x27;Возраст не может быть отрицательным&#x27;);
+}</code></pre>
+<h3 id="sub1_29">1.29. try / catch / finally</h3>
+<p>try — блок, где может произойти ошибка; catch — что делать, если она произошла; finally — код, который выполнится в любом случае (и при успехе, и при ошибке).</p>
+<p><strong>Где используется</strong>: Сетевые запросы, работа с файлами — всё, что может неожиданно упасть.</p>
+<div class="language">dart</div>
+<pre><code>try {
+  final data = await fetchData();
+  print(data);
+} catch (e) {
+  print(&#x27;Ошибка: $e&#x27;);
+} finally {
+  setState(() =&gt; _isLoading = false);
+}</code></pre>
+<h3 id="sub1_30">1.30. async / await</h3>
+<p>async помечает функцию как асинхронную (она сразу возвращает Future и не блокирует программу); await внутри такой функции «дожидается» результата другой асинхронной операции, не замораживая UI.</p>
+<p><strong>Где используется</strong>: Сетевые запросы, чтение файлов, работа с базой данных — любая операция, которая занимает время.</p>
+<div class="language">dart</div>
+<pre><code>Future&lt;void&gt; loadUser() async {
+  final response = await http.get(Uri.parse(&#x27;https://api.example.com/user&#x27;));
+  print(response.body);
+}</code></pre>
+<h3 id="sub1_31">1.31. yield</h3>
+<p>Используется внутри функции-генератора (async* или синхронный генератор) для отдачи очередного значения в поток/итератор, не завершая саму функцию.</p>
+<p><strong>Где используется</strong>: Функции, возвращающие Stream по частям, по мере готовности данных.</p>
+<div class="language">dart</div>
+<pre><code>Stream&lt;int&gt; countTo(int n) async* {
+  for (var i = 1; i &lt;= n; i++) {
+    await Future.delayed(const Duration(seconds: 1));
+    yield i;               // отдать очередное число в поток
+  }
+}</code></pre>
+<h2 id="sec2">2. Аннотации</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub2_1">2.1. @override</h3>
+<p>Сообщает компилятору, что метод переопределяет одноимённый метод родительского класса. Если родительский метод на самом деле не существует или сигнатура не совпадает — компилятор укажет на ошибку.</p>
+<p><strong>Где используется</strong>: build(), initState(), dispose() и любой другой переопределённый метод жизненного цикла.</p>
+<div class="language">dart</div>
+<pre><code>@override
+Widget build(BuildContext context) {
+  return const Text(&#x27;Привет&#x27;);
+}</code></pre>
+<h3 id="sub2_2">2.2. @immutable</h3>
+<p>Отмечает класс как неизменяемый: все поля должны быть final. Анализатор Dart предупредит, если появится изменяемое поле.</p>
+<p><strong>Где используется</strong>: Собственные виджеты и модели данных — Flutter сам помечает так класс Widget.</p>
+<div class="language">dart</div>
+<pre><code>@immutable
+class Point {
+  final double x, y;
+  const Point(this.x, this.y);
+}</code></pre>
+<h3 id="sub2_3">2.3. @required (устаревшая)</h3>
+<p>Раньше так пришлось бы помечать обязательный именованный параметр. После введения null safety заменена на ключевое слово required — аннотация оставлена только для очень старого кода.</p>
+<p><strong>Где используется</strong>: В современном коде не используется — вместо неё пишут required this.field.</p>
+<h3 id="sub2_4">2.4. @mustCallSuper</h3>
+<p>Требует, чтобы любой класс, переопределяющий этот метод, обязательно вызвал его родительскую версию через super.</p>
+<p><strong>Где используется</strong>: Методы жизненного цикла базовых классов Flutter, вроде State.dispose().</p>
+<div class="language">dart</div>
+<pre><code>@mustCallSuper
+void dispose() {
+  // ...
+}</code></pre>
+<h3 id="sub2_5">2.5. @protected</h3>
+<p>Помечает метод/поле как предназначенное только для использования внутри класса и его наследников — вызывать его «снаружи» не рекомендуется (анализатор предупредит).</p>
+<p><strong>Где используется</strong>: Внутренние методы базовых классов Flutter, которые не предназначены для прямого вызова из пользовательского кода.</p>
+<h3 id="sub2_6">2.6. @visibleForTesting</h3>
+<p>Помечает элемент как приватный по смыслу, но открытый специально ради тестов — предупреждает, что использовать его в обычном коде не стоит.</p>
+<p><strong>Где используется</strong>: Методы/поля, которые пришлось сделать публичными только для юнит-тестов.</p>
+<h3 id="sub2_7">2.7. @Deprecated</h3>
+<p>Помечает элемент как устаревший — использование вызовет предупреждение с пояснением, чем заменить.</p>
+<p><strong>Где используется</strong>: Старые API пакетов, которые скоро удалят в новой версии.</p>
+<div class="language">dart</div>
+<pre><code>@Deprecated(&#x27;Используйте newMethod() вместо этого&#x27;)
+void oldMethod() {}</code></pre>
+<h3 id="sub2_8">2.8. @pragma</h3>
+<p>Низкоуровневая подсказка компилятору/инструментам (например, запретить встраивание функции). В обычном Flutter-коде почти не встречается.</p>
+<p><strong>Где используется</strong>: Специфичные оптимизации в системном/пакетном коде.</p>
+<h2 id="sec3">3. Основные понятия Flutter</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub3_1">3.1. Widget</h3>
+<p>Базовый класс для всего, что можно нарисовать на экране во Flutter — от кнопки до целого экрана. Widget описывает, КАК должен выглядеть интерфейс, а не хранит его состояние напрямую.</p>
+<p><strong>Где используется</strong>: Буквально всё в дереве интерфейса Flutter — Text, Row, Scaffold, собственные экраны приложения.</p>
+<h3 id="sub3_2">3.2. StatelessWidget</h3>
+<p>Виджет без собственного изменяемого состояния — его вид зависит только от переданных ему параметров. Если параметры не изменились, перерисовывать нечего.</p>
+<p><strong>Где используется</strong>: Статичные элементы интерфейса: карточка с фиксированным текстом, иконка, разделитель.</p>
+<div class="language">dart</div>
+<pre><code>class Greeting extends StatelessWidget {
+  final String name;
+  const Greeting({super.key, required this.name});
+  @override
+  Widget build(BuildContext context) =&gt; Text(&#x27;Привет, $name!&#x27;);
+}</code></pre>
+<h3 id="sub3_3">3.3. StatefulWidget</h3>
+<p>Виджет, у которого есть изменяемое во времени состояние (например, счётчик, значение поля ввода). Сам класс StatefulWidget неизменяем — всё изменяемое хранится в отдельном объекте State.</p>
+<p><strong>Где используется</strong>: Счётчики, формы, анимации, всё, что реагирует на действия пользователя и должно перерисовываться.</p>
+<div class="language">dart</div>
+<pre><code>class Counter extends StatefulWidget {
+  const Counter({super.key});
+  @override
+  State&lt;Counter&gt; createState() =&gt; _CounterState();
+}</code></pre>
+<h3 id="sub3_4">3.4. State</h3>
+<p>Объект, который хранит изменяемые данные StatefulWidget и содержит метод build(), рисующий текущий вид виджета на основе этих данных.</p>
+<p><strong>Где используется</strong>: Всегда идёт в паре со StatefulWidget: class _CounterState extends State&lt;Counter&gt;.</p>
+<div class="language">dart</div>
+<pre><code>class _CounterState extends State&lt;Counter&gt; {
+  int _count = 0;
+  @override
+  Widget build(BuildContext context) =&gt; Text(&#x27;$_count&#x27;);
+}</code></pre>
+<h3 id="sub3_5">3.5. BuildContext / context</h3>
+<p>Ссылка на место виджета в дереве интерфейса. Через context можно получить доступ к теме (Theme.of(context)), размерам экрана (MediaQuery.of(context)) и совершить навигацию (Navigator.of(context)).</p>
+<p><strong>Где используется</strong>: Параметр метода build(BuildContext context) и любых мест, где нужно «оглядеться» вокруг текущего виджета.</p>
+<div class="language">dart</div>
+<pre><code>final primaryColor = Theme.of(context).colorScheme.primary;</code></pre>
+<h3 id="sub3_6">3.6. build()</h3>
+<p>Метод, который Flutter вызывает каждый раз, когда виджет нужно нарисовать (или перерисовать). Возвращает дерево виджетов, описывающее текущий вид экрана.</p>
+<p><strong>Где используется</strong>: Обязателен в каждом StatelessWidget и State.</p>
+<div class="language">dart</div>
+<pre><code>@override
+Widget build(BuildContext context) {
+  return const Center(child: Text(&#x27;Привет&#x27;));
+}</code></pre>
+<h3 id="sub3_7">3.7. Key / GlobalKey / ValueKey</h3>
+<p>Key помогает Flutter отличать виджеты друг от друга между перестройками (особенно в списках, где порядок может меняться). GlobalKey даёт прямой доступ к состоянию/объекту виджета откуда угодно; ValueKey — простой ключ на основе значения.</p>
+<p><strong>Где используется</strong>: key: ValueKey(item.id) в элементах списка; GlobalKey&lt;FormState&gt; для доступа к состоянию формы.</p>
+<div class="language">dart</div>
+<pre><code>ListView(
+  children: items.map((item) =&gt; ListTile(key: ValueKey(item.id), title: Text(item.name))).toList(),
+)</code></pre>
+<h3 id="sub3_8">3.8. runApp()</h3>
+<p>Точка входа Flutter-приложения — принимает корневой виджет и «прикрепляет» его к экрану устройства.</p>
+<p><strong>Где используется</strong>: Единственный вызов в функции main().</p>
+<div class="language">dart</div>
+<pre><code>void main() {
+  runApp(const MyApp());
+}</code></pre>
+<h3 id="sub3_9">3.9. MaterialApp</h3>
+<p>Корневой виджет приложения, который настраивает Material-тему, локализацию, навигацию по именованным маршрутам и другие общие параметры на уровне всего приложения.</p>
+<p><strong>Где используется</strong>: Оборачивает всё приложение внутри runApp().</p>
+<div class="language">dart</div>
+<pre><code>MaterialApp(
+  title: &#x27;Моё приложение&#x27;,
+  theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal)),
+  home: const HomePage(),
+)</code></pre>
+<h3 id="sub3_10">3.10. Scaffold</h3>
+<p>Готовый каркас типового экрана: место под AppBar (верхнюю панель), body (основной контент), нижнюю панель, боковое меню и плавающую кнопку — без него всё это пришлось бы собирать вручную.</p>
+<p><strong>Где используется</strong>: Практически каждый экран приложения на Material Design.</p>
+<div class="language">dart</div>
+<pre><code>Scaffold(
+  appBar: AppBar(title: const Text(&#x27;Главная&#x27;)),
+  body: const Center(child: Text(&#x27;Контент&#x27;)),
+)</code></pre>
+<h3 id="sub3_11">3.11. setState()</h3>
+<p>Сообщает Flutter: «данные внутри State изменились, вызови build() заново». Без setState изменение переменной никак не отразится на экране.</p>
+<p><strong>Где используется</strong>: Внутри State — после изменения любого поля, которое влияет на то, что рисует build().</p>
+<div class="language">dart</div>
+<pre><code>onPressed: () {
+  setState(() {
+    _count++;
+  });
+}</code></pre>
+<h3 id="sub3_12">3.12. initState()</h3>
+<p>Метод жизненного цикла State, который Flutter вызывает один раз — сразу после создания State, ещё до первой отрисовки. Место для разовой инициализации (контроллеры, подписки).</p>
+<p><strong>Где используется</strong>: Создание TextEditingController, AnimationController, подписка на потоки данных.</p>
+<div class="language">dart</div>
+<pre><code>@override
+void initState() {
+  super.initState();
+  _controller = TextEditingController();
+}</code></pre>
+<h3 id="sub3_13">3.13. dispose()</h3>
+<p>Метод жизненного цикла State, вызываемый при удалении виджета из дерева насовсем. Место, где обязательно нужно освободить ресурсы, занятые в initState().</p>
+<p><strong>Где используется</strong>: Закрытие контроллеров, отписка от потоков — иначе будет утечка памяти.</p>
+<div class="language">dart</div>
+<pre><code>@override
+void dispose() {
+  _controller.dispose();
+  super.dispose();
+}</code></pre>
+<h3 id="sub3_14">3.14. InheritedWidget</h3>
+<p>Специальный виджет, который эффективно передаёт данные вниз по дереву всем потомкам, не пробрасывая их через параметры конструктора на каждом уровне. Лежит в основе Theme.of(context), MediaQuery.of(context) и многих пакетов управления состоянием.</p>
+<p><strong>Где используется</strong>: Редко пишется вручную в обычных приложениях — но полезно понимать, как под капотом работает Theme.of / MediaQuery.of.</p>
+<h2 id="sec4">4. Частые параметры и свойства виджетов</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub4_1">4.1. child</h3>
+<p>Параметр, принимающий ровно один дочерний виджет — то, что будет показано внутри текущего виджета.</p>
+<p><strong>Где используется</strong>: Container, Center, Padding, Align, ElevatedButton и десятки других виджетов с одним «слотом» для содержимого.</p>
+<div class="language">dart</div>
+<pre><code>Center(
+  child: const Text(&#x27;Я по центру&#x27;),
+)</code></pre>
+<h3 id="sub4_2">4.2. children</h3>
+<p>Параметр, принимающий СПИСОК дочерних виджетов — в отличие от child, их может быть сколько угодно.</p>
+<p><strong>Где используется</strong>: Row, Column, ListView, Stack — любой виджет, который размещает сразу несколько дочерних элементов.</p>
+<div class="language">dart</div>
+<pre><code>Column(
+  children: [
+    const Text(&#x27;Первая строка&#x27;),
+    const Text(&#x27;Вторая строка&#x27;),
+  ],
+)</code></pre>
+<h3 id="sub4_3">4.3. onPressed</h3>
+<p>Функция без аргументов, которая вызывается при нажатии на кнопку. Если передать null — кнопка становится неактивной (полностью недоступной для нажатия).</p>
+<p><strong>Где используется</strong>: ElevatedButton, OutlinedButton, TextButton, IconButton, FloatingActionButton.</p>
+<div class="language">dart</div>
+<pre><code>ElevatedButton(
+  onPressed: () =&gt; print(&#x27;Нажали!&#x27;),
+  child: const Text(&#x27;Ок&#x27;),
+)</code></pre>
+<h3 id="sub4_4">4.4. onChanged</h3>
+<p>Функция, вызываемая каждый раз, когда значение виджета меняется — новое значение передаётся аргументом.</p>
+<p><strong>Где используется</strong>: TextField, Switch, Checkbox, Slider, DropdownButton.</p>
+<div class="language">dart</div>
+<pre><code>TextField(
+  onChanged: (value) =&gt; print(&#x27;Ввели: $value&#x27;),
+)</code></pre>
+<h3 id="sub4_5">4.5. onTap</h3>
+<p>Функция, вызываемая при простом тапе по виджету (в отличие от onPressed, встречается у виджетов, которые сами по себе не «кнопки», например у GestureDetector или ListTile).</p>
+<p><strong>Где используется</strong>: GestureDetector, InkWell, ListTile, Card.</p>
+<div class="language">dart</div>
+<pre><code>GestureDetector(
+  onTap: () =&gt; print(&#x27;Тап!&#x27;),
+  child: Container(color: Colors.blue, width: 100, height: 100),
+)</code></pre>
+<h3 id="sub4_6">4.6. style</h3>
+<p>Параметр, задающий визуальное оформление — чаще всего принимает объект вроде TextStyle или ButtonStyle.</p>
+<p><strong>Где используется</strong>: Text(style: TextStyle(...)), ElevatedButton(style: ButtonStyle(...)).</p>
+<div class="language">dart</div>
+<pre><code>Text(
+  &#x27;Заголовок&#x27;,
+  style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+)</code></pre>
+<h3 id="sub4_7">4.7. decoration</h3>
+<p>Параметр, описывающий оформление блока — фон, рамку, тень, скругление углов, картинку на фоне.</p>
+<p><strong>Где используется</strong>: Container(decoration: BoxDecoration(...)), InputDecoration для полей ввода.</p>
+<div class="language">dart</div>
+<pre><code>Container(
+  decoration: BoxDecoration(
+    color: Colors.white,
+    borderRadius: BorderRadius.circular(12),
+    boxShadow: [BoxShadow(color: Colors.black26, blurRadius: 4)],
+  ),
+)</code></pre>
+<h3 id="sub4_8">4.8. padding</h3>
+<p>Внутренний отступ — расстояние между границей виджета и его содержимым.</p>
+<p><strong>Где используется</strong>: Container(padding: ...), Padding(padding: ...).</p>
+<div class="language">dart</div>
+<pre><code>Padding(
+  padding: const EdgeInsets.all(16),
+  child: const Text(&#x27;Текст с отступами со всех сторон&#x27;),
+)</code></pre>
+<h3 id="sub4_9">4.9. margin</h3>
+<p>Внешний отступ — расстояние между самим виджетом и его соседями/границей родителя.</p>
+<p><strong>Где используется</strong>: Container(margin: ...), Card(margin: ...).</p>
+<div class="language">dart</div>
+<pre><code>Container(
+  margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+  child: const Text(&#x27;Текст&#x27;),
+)</code></pre>
+<h3 id="sub4_10">4.10. controller</h3>
+<p>Объект, который даёт программный доступ к значению/поведению виджета — можно прочитать текущее значение, изменить его или подписаться на изменения, не полагаясь только на setState.</p>
+<p><strong>Где используется</strong>: TextEditingController у TextField, ScrollController у списков, AnimationController у анимаций.</p>
+<div class="language">dart</div>
+<pre><code>final controller = TextEditingController();
+
+TextField(controller: controller);
+print(controller.text);   // текущее значение поля</code></pre>
+<h3 id="sub4_11">4.11. builder</h3>
+<p>Функция, которую виджет вызывает сам, когда ему нужно построить часть интерфейса — вместо того, чтобы передавать уже готовый виджет заранее. Полезно, когда нужен доступ к context в момент построения или нужно строить содержимое повторно/лениво.</p>
+<p><strong>Где используется</strong>: Builder(builder: ...), FutureBuilder, StreamBuilder, LayoutBuilder.</p>
+<div class="language">dart</div>
+<pre><code>FutureBuilder&lt;String&gt;(
+  future: fetchName(),
+  builder: (context, snapshot) {
+    if (!snapshot.hasData) return const CircularProgressIndicator();
+    return Text(snapshot.data!);
+  },
+)</code></pre>
+<h3 id="sub4_12">4.12. itemBuilder</h3>
+<p>Специализированный builder для списков и сеток — функция, строящая ОДИН элемент по его индексу. Вызывается только для видимых на экране элементов, что экономит память на длинных списках.</p>
+<p><strong>Где используется</strong>: ListView.builder, GridView.builder.</p>
+<div class="language">dart</div>
+<pre><code>ListView.builder(
+  itemCount: items.length,
+  itemBuilder: (context, index) =&gt; ListTile(title: Text(items[index])),
+)</code></pre>
+<h2 id="sec5">5. Типы, коллекции и null safety</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub5_1">5.1. Базовые типы (String, int, double, bool)</h3>
+<p>String — текст; int — целое число; double — дробное число; bool — логическое значение true/false. Все они пишутся с заглавной буквы, как и любой тип в Dart.</p>
+<p><strong>Где используется</strong>: Буквально везде, где хранятся простые значения.</p>
+<div class="language">dart</div>
+<pre><code>String name = &#x27;Аня&#x27;;
+int age = 20;
+double price = 19.99;
+bool isActive = true;</code></pre>
+<h3 id="sub5_2">5.2. List</h3>
+<p>Упорядоченная коллекция значений (аналог массива) — к элементам можно обращаться по индексу, начиная с нуля.</p>
+<p><strong>Где используется</strong>: children: [...] у Row/Column, список моделей данных, результат запроса из API.</p>
+<div class="language">dart</div>
+<pre><code>List&lt;String&gt; names = [&#x27;Аня&#x27;, &#x27;Борис&#x27;, &#x27;Вера&#x27;];
+print(names[0]);        // Аня
+names.add(&#x27;Галя&#x27;);</code></pre>
+<h3 id="sub5_3">5.3. Map</h3>
+<p>Коллекция пар «ключ → значение» — доступ к значению по ключу, а не по порядковому номеру.</p>
+<p><strong>Где используется</strong>: Разбор JSON-ответов от сервера, хранение настроек по имени.</p>
+<div class="language">dart</div>
+<pre><code>Map&lt;String, int&gt; scores = {&#x27;Аня&#x27;: 90, &#x27;Борис&#x27;: 85};
+print(scores[&#x27;Аня&#x27;]);   // 90</code></pre>
+<h3 id="sub5_4">5.4. Set</h3>
+<p>Коллекция уникальных значений без определённого порядка — повторяющееся значение просто не добавится второй раз.</p>
+<p><strong>Где используется</strong>: Список выбранных тегов/фильтров, где важна только уникальность, а не порядок.</p>
+<div class="language">dart</div>
+<pre><code>Set&lt;String&gt; tags = {&#x27;flutter&#x27;, &#x27;dart&#x27;};
+tags.add(&#x27;flutter&#x27;);   // ничего не изменится — уже есть</code></pre>
+<h3 id="sub5_5">5.5. Object / dynamic (разница)</h3>
+<p>Object — базовый тип всех значений в Dart, но проверка типов при этом ВКЛЮЧЕНА (нужно привести тип перед использованием специфичных методов). dynamic — проверка типов ОТКЛЮЧЕНА полностью, компилятор поверит любому обращению.</p>
+<p><strong>Где используется</strong>: Object — когда тип заранее неизвестен, но безопасность важна; dynamic — осознанно и редко.</p>
+<div class="language">dart</div>
+<pre><code>Object value = &#x27;текст&#x27;;
+// value.length;         // ошибка компиляции — Object не знает про length
+dynamic value2 = &#x27;текст&#x27;;
+print(value2.length);    // скомпилируется, но упадёт в рантайме, если тип другой</code></pre>
+<h3 id="sub5_6">5.6. Null safety: ?, !, ??, ??=</h3>
+<p>? после типа разрешает переменной быть null (String? name). ! утверждает «здесь точно не null» (может упасть в рантайме, если ошиблись). ?? задаёт значение по умолчанию, если слева null. ??= присваивает, только если переменная сейчас null.</p>
+<p><strong>Где используется</strong>: Везде, где значение может отсутствовать — необязательные поля, результат поиска, который может не найтись.</p>
+<div class="language">dart</div>
+<pre><code>String? nickname;                       // может быть null
+final display = nickname ?? &#x27;Гость&#x27;;    // значение по умолчанию
+nickname ??= &#x27;Аноним&#x27;;                  // присвоить, если сейчас null
+final length = nickname!.length;        // «я уверен, что тут не null»</code></pre>
+<h2 id="sec6">6. Асинхронность</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub6_1">6.1. Future</h3>
+<p>Обещание значения, которое появится ПОЗЖЕ — например, после ответа сервера. Пока значения нет, Future находится в состоянии ожидания.</p>
+<p><strong>Где используется</strong>: Результат любой асинхронной операции: сетевой запрос, чтение файла, задержка.</p>
+<div class="language">dart</div>
+<pre><code>Future&lt;String&gt; fetchName() async {
+  await Future.delayed(const Duration(seconds: 1));
+  return &#x27;Аня&#x27;;
+}</code></pre>
+<h3 id="sub6_2">6.2. Stream</h3>
+<p>Как Future, но значений может быть много и они приходят по одному с течением времени, а не одно целиком.</p>
+<p><strong>Где используется</strong>: Позиция геолокации, сообщения чата в реальном времени, события нажатия клавиш.</p>
+<div class="language">dart</div>
+<pre><code>Stream&lt;int&gt; countTo(int n) async* {
+  for (var i = 1; i &lt;= n; i++) {
+    yield i;
+  }
+}</code></pre>
+<h3 id="sub6_3">6.3. FutureBuilder</h3>
+<p>Виджет, который сам следит за состоянием Future и перестраивает UI в зависимости от того, идёт ли ещё загрузка, пришли данные или произошла ошибка.</p>
+<p><strong>Где используется</strong>: Показ данных, которые нужно один раз загрузить с сервера при открытии экрана.</p>
+<div class="language">dart</div>
+<pre><code>FutureBuilder&lt;String&gt;(
+  future: fetchName(),
+  builder: (context, snapshot) {
+    if (snapshot.connectionState == ConnectionState.waiting) {
+      return const CircularProgressIndicator();
+    }
+    if (snapshot.hasError) return Text(&#x27;Ошибка: ${snapshot.error}&#x27;);
+    return Text(snapshot.data!);
+  },
+)</code></pre>
+<h3 id="sub6_4">6.4. StreamBuilder</h3>
+<p>Аналог FutureBuilder, но следит за Stream — перестраивает UI при каждом новом значении из потока.</p>
+<p><strong>Где используется</strong>: Живые обновления: чат, счётчик онлайн-пользователей, данные с датчика.</p>
+<div class="language">dart</div>
+<pre><code>StreamBuilder&lt;int&gt;(
+  stream: countTo(5),
+  builder: (context, snapshot) =&gt; Text(&#x27;${snapshot.data ?? 0}&#x27;),
+)</code></pre>
+<h3 id="sub6_5">6.5. Future.wait</h3>
+<p>Запускает несколько Future ОДНОВРЕМЕННО и ждёт, пока завершатся все — вместо того, чтобы ждать их одну за другой через await по очереди.</p>
+<p><strong>Где используется</strong>: Параллельная загрузка нескольких независимых кусков данных при старте экрана.</p>
+<div class="language">dart</div>
+<pre><code>final results = await Future.wait([
+  fetchUser(),
+  fetchSettings(),
+]);</code></pre>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+</article></main>
+<script src="../Site.js"></script>
+<script src="Reference.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+# Справочники: начальная страница сайта
+RewriteEngine On
+AddDefaultCharset UTF-8
+DirectoryIndex index.html
+# старые страницы .htm ведут на начальную
+RewriteRule \.htm$ / [R=302,L]

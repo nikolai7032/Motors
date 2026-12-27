@@ -1,0 +1,1543 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Словарь C# и .NET MAUI</title>
+<link rel="stylesheet" href="Reference.css">
+</head><body>
+<header><div class="wrap"><h1>Словарь C# и .NET MAUI</h1>
+<p>Термины C#, XAML и MVVM, свойства элементов управления и компоновки</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="tools"><a href="MAUI_CSharp_Fix002.html">Шпаргалка по C# и .NET MAUI</a><a href="#toc_top">Оглавление</a></div>
+<section id="toc_top"><h2>Оглавление</h2>
+<label for="query">Поиск по оглавлению</label>
+<input id="query" type="search" placeholder="Введите название раздела или термин" autocomplete="off">
+<p id="empty" role="status" hidden>Совпадений нет.</p>
+<div id="contents"><ul><li><code> 1.  </code><a href="#sec1">Ключевые слова и модификаторы C#</a></li>
+<li><code>1.1  </code><a href="#sub1_1">var</a></li>
+<li><code>1.2  </code><a href="#sub1_2">const и readonly</a></li>
+<li><code>1.3  </code><a href="#sub1_3">static</a></li>
+<li><code>1.4  </code><a href="#sub1_4">Модификаторы доступа</a></li>
+<li><code>1.5  </code><a href="#sub1_5">virtual, override, sealed</a></li>
+<li><code>1.6  </code><a href="#sub1_6">async / await</a></li>
+<li><code>1.7  </code><a href="#sub1_7">partial</a></li>
+<li><code>1.8  </code><a href="#sub1_8">record</a></li>
+<li><code>1.9  </code><a href="#sub1_9">? и ! (nullable)</a></li>
+<li><code>1.10  </code><a href="#sub1_10">init и required</a></li>
+<li><code>1.11  </code><a href="#sub1_11">using</a></li>
+<li><code>1.12  </code><a href="#sub1_12">namespace</a></li>
+<li><code>1.13  </code><a href="#sub1_13">is и as</a></li>
+<li><code>1.14  </code><a href="#sub1_14">ref, out, in, params</a></li>
+<li><code>1.15  </code><a href="#sub1_15">Лямбда-выражение =&gt;</a></li>
+<li><code>1.16  </code><a href="#sub1_16">nameof</a></li>
+<li><code>1.17  </code><a href="#sub1_17">field (C# 14)</a></li></ul>
+<ul><li><code> 2.  </code><a href="#sec2">ООП-концепции C#</a></li>
+<li><code>2.1  </code><a href="#sub2_1">Класс и объект</a></li>
+<li><code>2.2  </code><a href="#sub2_2">Поле</a></li>
+<li><code>2.3  </code><a href="#sub2_3">Свойство (property)</a></li>
+<li><code>2.4  </code><a href="#sub2_4">Метод</a></li>
+<li><code>2.5  </code><a href="#sub2_5">Конструктор и первичный конструктор</a></li>
+<li><code>2.6  </code><a href="#sub2_6">this и base</a></li>
+<li><code>2.7  </code><a href="#sub2_7">Инкапсуляция</a></li>
+<li><code>2.8  </code><a href="#sub2_8">Наследование</a></li>
+<li><code>2.9  </code><a href="#sub2_9">abstract</a></li>
+<li><code>2.10  </code><a href="#sub2_10">Интерфейс</a></li>
+<li><code>2.11  </code><a href="#sub2_11">Полиморфизм</a></li>
+<li><code>2.12  </code><a href="#sub2_12">struct и class</a></li>
+<li><code>2.13  </code><a href="#sub2_13">Обобщения (generics)</a></li>
+<li><code>2.14  </code><a href="#sub2_14">Делегат, событие, Action/Func</a></li>
+<li><code>2.15  </code><a href="#sub2_15">Метод-расширение</a></li>
+<li><code>2.16  </code><a href="#sub2_16">IDisposable</a></li></ul>
+<ul><li><code> 3.  </code><a href="#sec3">XAML-синтаксис</a></li>
+<li><code>3.1  </code><a href="#sub3_1">XAML</a></li>
+<li><code>3.2  </code><a href="#sub3_2">xmlns (пространство имён XML)</a></li>
+<li><code>3.3  </code><a href="#sub3_3">x:Class</a></li>
+<li><code>3.4  </code><a href="#sub3_4">x:Name</a></li>
+<li><code>3.5  </code><a href="#sub3_5">x:Key</a></li>
+<li><code>3.6  </code><a href="#sub3_6">x:DataType</a></li>
+<li><code>3.7  </code><a href="#sub3_7">x:Static</a></li>
+<li><code>3.8  </code><a href="#sub3_8">x:Reference</a></li>
+<li><code>3.9  </code><a href="#sub3_9">{Binding} и x:Bind</a></li>
+<li><code>3.10  </code><a href="#sub3_10">Разметочное расширение (markup extension)</a></li>
+<li><code>3.11  </code><a href="#sub3_11">Присоединённое свойство (attached property)</a></li>
+<li><code>3.12  </code><a href="#sub3_12">Синтаксис элемента-свойства</a></li>
+<li><code>3.13  </code><a href="#sub3_13">ContentProperty</a></li>
+<li><code>3.14  </code><a href="#sub3_14">Code-behind и InitializeComponent</a></li>
+<li><code>3.15  </code><a href="#sub3_15">OnPlatform и OnIdiom</a></li></ul>
+<ul><li><code> 4.  </code><a href="#sec4">MVVM и привязка данных</a></li>
+<li><code>4.1  </code><a href="#sub4_1">MVVM</a></li>
+<li><code>4.2  </code><a href="#sub4_2">Model</a></li>
+<li><code>4.3  </code><a href="#sub4_3">View</a></li>
+<li><code>4.4  </code><a href="#sub4_4">ViewModel</a></li>
+<li><code>4.5  </code><a href="#sub4_5">BindingContext</a></li>
+<li><code>4.6  </code><a href="#sub4_6">Binding (привязка)</a></li>
+<li><code>4.7  </code><a href="#sub4_7">Режимы привязки (BindingMode)</a></li>
+<li><code>4.8  </code><a href="#sub4_8">INotifyPropertyChanged</a></li>
+<li><code>4.9  </code><a href="#sub4_9">BindableObject</a></li>
+<li><code>4.10  </code><a href="#sub4_10">BindableProperty</a></li>
+<li><code>4.11  </code><a href="#sub4_11">ICommand и Command</a></li>
+<li><code>4.12  </code><a href="#sub4_12">Компилируемые привязки</a></li>
+<li><code>4.13  </code><a href="#sub4_13">ObservableCollection&lt;T&gt;</a></li>
+<li><code>4.14  </code><a href="#sub4_14">ObservableObject, [ObservableProperty], [RelayCommand]</a></li>
+<li><code>4.15  </code><a href="#sub4_15">WeakReferenceMessenger</a></li></ul>
+<ul><li><code> 5.  </code><a href="#sec5">Layout-контейнеры и их свойства</a></li>
+<li><code>5.1  </code><a href="#sub5_1">Layout</a></li>
+<li><code>5.2  </code><a href="#sub5_2">Grid</a></li>
+<li><code>5.3  </code><a href="#sub5_3">VerticalStackLayout и HorizontalStackLayout</a></li>
+<li><code>5.4  </code><a href="#sub5_4">StackLayout</a></li>
+<li><code>5.5  </code><a href="#sub5_5">FlexLayout</a></li>
+<li><code>5.6  </code><a href="#sub5_6">AbsoluteLayout</a></li>
+<li><code>5.7  </code><a href="#sub5_7">ScrollView</a></li>
+<li><code>5.8  </code><a href="#sub5_8">ContentView</a></li>
+<li><code>5.9  </code><a href="#sub5_9">LayoutOptions (HorizontalOptions / VerticalOptions)</a></li>
+<li><code>5.10  </code><a href="#sub5_10">Margin и Padding (Thickness)</a></li></ul>
+<ul><li><code> 6.  </code><a href="#sec6">Базовые визуальные элементы и их свойства</a></li>
+<li><code>6.1  </code><a href="#sub6_1">ContentPage</a></li>
+<li><code>6.2  </code><a href="#sub6_2">Label</a></li>
+<li><code>6.3  </code><a href="#sub6_3">Button</a></li>
+<li><code>6.4  </code><a href="#sub6_4">ImageButton</a></li>
+<li><code>6.5  </code><a href="#sub6_5">Entry</a></li>
+<li><code>6.6  </code><a href="#sub6_6">Editor</a></li>
+<li><code>6.7  </code><a href="#sub6_7">Image</a></li>
+<li><code>6.8  </code><a href="#sub6_8">Border</a></li>
+<li><code>6.9  </code><a href="#sub6_9">Frame (устарел)</a></li>
+<li><code>6.10  </code><a href="#sub6_10">BoxView</a></li>
+<li><code>6.11  </code><a href="#sub6_11">CheckBox и Switch</a></li>
+<li><code>6.12  </code><a href="#sub6_12">Slider и Stepper</a></li>
+<li><code>6.13  </code><a href="#sub6_13">ActivityIndicator и ProgressBar</a></li>
+<li><code>6.14  </code><a href="#sub6_14">Picker</a></li>
+<li><code>6.15  </code><a href="#sub6_15">DatePicker и TimePicker</a></li>
+<li><code>6.16  </code><a href="#sub6_16">SearchBar</a></li></ul>
+<ul><li><code> 7.  </code><a href="#sec7">Списки и коллекции</a></li>
+<li><code>7.1  </code><a href="#sub7_1">CollectionView</a></li>
+<li><code>7.2  </code><a href="#sub7_2">ListView (устарел)</a></li>
+<li><code>7.3  </code><a href="#sub7_3">ItemsSource</a></li>
+<li><code>7.4  </code><a href="#sub7_4">DataTemplate и ItemTemplate</a></li>
+<li><code>7.5  </code><a href="#sub7_5">DataTemplateSelector</a></li>
+<li><code>7.6  </code><a href="#sub7_6">EmptyView</a></li>
+<li><code>7.7  </code><a href="#sub7_7">RefreshView</a></li>
+<li><code>7.8  </code><a href="#sub7_8">SwipeView</a></li>
+<li><code>7.9  </code><a href="#sub7_9">CarouselView и IndicatorView</a></li>
+<li><code>7.10  </code><a href="#sub7_10">BindableLayout</a></li></ul>
+<ul><li><code> 8.  </code><a href="#sec8">Навигация</a></li>
+<li><code>8.1  </code><a href="#sub8_1">Shell</a></li>
+<li><code>8.2  </code><a href="#sub8_2">ShellContent</a></li>
+<li><code>8.3  </code><a href="#sub8_3">TabBar, Tab, FlyoutItem</a></li>
+<li><code>8.4  </code><a href="#sub8_4">Маршрут (Route) и Routing.RegisterRoute</a></li>
+<li><code>8.5  </code><a href="#sub8_5">GoToAsync</a></li>
+<li><code>8.6  </code><a href="#sub8_6">QueryProperty и IQueryAttributable</a></li>
+<li><code>8.7  </code><a href="#sub8_7">ShellNavigationQueryParameters</a></li>
+<li><code>8.8  </code><a href="#sub8_8">NavigationPage и INavigation</a></li>
+<li><code>8.9  </code><a href="#sub8_9">Модальная страница</a></li></ul>
+<ul><li><code> 9.  </code><a href="#sec9">Стили, ресурсы и темы</a></li>
+<li><code>9.1  </code><a href="#sub9_1">ResourceDictionary</a></li>
+<li><code>9.2  </code><a href="#sub9_2">StaticResource и DynamicResource</a></li>
+<li><code>9.3  </code><a href="#sub9_3">Style</a></li>
+<li><code>9.4  </code><a href="#sub9_4">Неявный и явный стиль</a></li>
+<li><code>9.5  </code><a href="#sub9_5">VisualStateManager</a></li>
+<li><code>9.6  </code><a href="#sub9_6">AppThemeBinding</a></li>
+<li><code>9.7  </code><a href="#sub9_7">Trigger, DataTrigger, MultiTrigger, EventTrigger</a></li>
+<li><code>9.8  </code><a href="#sub9_8">IValueConverter</a></li>
+<li><code>9.9  </code><a href="#sub9_9">Behavior</a></li></ul>
+<ul><li><code>10.  </code><a href="#sec10">Асинхронность</a></li>
+<li><code>10.1  </code><a href="#sub10_1">Task и Task&lt;T&gt;</a></li>
+<li><code>10.2  </code><a href="#sub10_2">ValueTask&lt;T&gt;</a></li>
+<li><code>10.3  </code><a href="#sub10_3">async void</a></li>
+<li><code>10.4  </code><a href="#sub10_4">CancellationToken</a></li>
+<li><code>10.5  </code><a href="#sub10_5">ConfigureAwait</a></li>
+<li><code>10.6  </code><a href="#sub10_6">Task.WhenAll и Task.WhenAny</a></li>
+<li><code>10.7  </code><a href="#sub10_7">Task.Run</a></li>
+<li><code>10.8  </code><a href="#sub10_8">MainThread</a></li>
+<li><code>10.9  </code><a href="#sub10_9">IAsyncEnumerable&lt;T&gt;</a></li>
+<li><code>10.10  </code><a href="#sub10_10">Deadlock (взаимоблокировка)</a></li></ul>
+<ul><li><code>11.  </code><a href="#sec11">LINQ-операторы</a></li>
+<li><code>11.1  </code><a href="#sub11_1">LINQ</a></li>
+<li><code>11.2  </code><a href="#sub11_2">Where</a></li>
+<li><code>11.3  </code><a href="#sub11_3">Select и SelectMany</a></li>
+<li><code>11.4  </code><a href="#sub11_4">OrderBy, ThenBy, OrderByDescending</a></li>
+<li><code>11.5  </code><a href="#sub11_5">GroupBy, CountBy, AggregateBy</a></li>
+<li><code>11.6  </code><a href="#sub11_6">First, FirstOrDefault, Single, Last</a></li>
+<li><code>11.7  </code><a href="#sub11_7">Any, All, Contains, Count</a></li>
+<li><code>11.8  </code><a href="#sub11_8">Sum, Min, Max, Average, MinBy, MaxBy, Aggregate</a></li>
+<li><code>11.9  </code><a href="#sub11_9">Distinct, DistinctBy</a></li>
+<li><code>11.10  </code><a href="#sub11_10">Skip, Take, Chunk</a></li>
+<li><code>11.11  </code><a href="#sub11_11">Join, LeftJoin</a></li>
+<li><code>11.12  </code><a href="#sub11_12">ToList, ToArray, ToDictionary, ToHashSet</a></li>
+<li><code>11.13  </code><a href="#sub11_13">Отложенное выполнение</a></li>
+<li><code>11.14  </code><a href="#sub11_14">IEnumerable&lt;T&gt; и IQueryable&lt;T&gt;</a></li></ul>
+<ul><li><code>12.  </code><a href="#sec12">Работа с данными и сетью</a></li>
+<li><code>12.1  </code><a href="#sub12_1">HttpClient</a></li>
+<li><code>12.2  </code><a href="#sub12_2">IHttpClientFactory</a></li>
+<li><code>12.3  </code><a href="#sub12_3">JsonSerializer (System.Text.Json)</a></li>
+<li><code>12.4  </code><a href="#sub12_4">JsonSerializerContext</a></li>
+<li><code>12.5  </code><a href="#sub12_5">DTO</a></li>
+<li><code>12.6  </code><a href="#sub12_6">Preferences</a></li>
+<li><code>12.7  </code><a href="#sub12_7">SecureStorage</a></li>
+<li><code>12.8  </code><a href="#sub12_8">FileSystem</a></li>
+<li><code>12.9  </code><a href="#sub12_9">SQLite (sqlite-net-pcl)</a></li>
+<li><code>12.10  </code><a href="#sub12_10">Connectivity</a></li></ul>
+<ul><li><code>13.  </code><a href="#sec13">Платформенная специфика</a></li>
+<li><code>13.1  </code><a href="#sub13_1">Handler</a></li>
+<li><code>13.2  </code><a href="#sub13_2">Mapper (PropertyMapper)</a></li>
+<li><code>13.3  </code><a href="#sub13_3">PlatformView</a></li>
+<li><code>13.4  </code><a href="#sub13_4">Директивы #if ANDROID / IOS / WINDOWS / MACCATALYST</a></li>
+<li><code>13.5  </code><a href="#sub13_5">Платформенный partial-класс</a></li>
+<li><code>13.6  </code><a href="#sub13_6">Папка Platforms/</a></li>
+<li><code>13.7  </code><a href="#sub13_7">DependencyService (устарел)</a></li>
+<li><code>13.8  </code><a href="#sub13_8">DeviceInfo и DeviceDisplay</a></li>
+<li><code>13.9  </code><a href="#sub13_9">Permissions</a></li>
+<li><code>13.10  </code><a href="#sub13_10">MAUI Essentials</a></li>
+<li><code>13.11  </code><a href="#sub13_11">ConfigureLifecycleEvents</a></li></ul>
+<ul><li><code>14.  </code><a href="#sec14">Инструменты и жизненный цикл проекта</a></li>
+<li><code>14.1  </code><a href="#sub14_1">MauiProgram.cs</a></li>
+<li><code>14.2  </code><a href="#sub14_2">MauiAppBuilder</a></li>
+<li><code>14.3  </code><a href="#sub14_3">DI-контейнер и время жизни сервисов</a></li>
+<li><code>14.4  </code><a href="#sub14_4">.csproj</a></li>
+<li><code>14.5  </code><a href="#sub14_5">Target Framework (TFM) и мультитаргетинг</a></li>
+<li><code>14.6  </code><a href="#sub14_6">ApplicationId и версии</a></li>
+<li><code>14.7  </code><a href="#sub14_7">Workload</a></li>
+<li><code>14.8  </code><a href="#sub14_8">NuGet</a></li>
+<li><code>14.9  </code><a href="#sub14_9">Source generator (генератор исходного кода)</a></li>
+<li><code>14.10  </code><a href="#sub14_10">Hot Reload</a></li>
+<li><code>14.11  </code><a href="#sub14_11">Debug и Release</a></li>
+<li><code>14.12  </code><a href="#sub14_12">Trimming и AOT</a></li>
+<li><code>14.13  </code><a href="#sub14_13">dotnet publish</a></li>
+<li><code>14.14  </code><a href="#sub14_14">Жизненный цикл Window</a></li></ul>
+<ul><li><code>15.  </code><a href="#sec15">Алфавитный указатель терминов</a></li></ul></div></section>
+<article><h2 id="sec1">1. Ключевые слова и модификаторы C#</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub1_1">1.1  var</h3>
+<p><strong>Определение.</strong> Неявная типизация локальной переменной: тип выводится компилятором из правой части присваивания. Переменная остаётся строго типизированной.</p>
+<p><strong>Где используется.</strong> Локальные переменные, особенно с длинными generic-типами и анонимными типами из LINQ. Аналог <code>var</code>/<code>final</code> в Dart.</p>
+<figure><figcaption>C#</figcaption><pre><code>var items = new List&lt;Item&gt;();          // тип — List&lt;Item&gt;
+var name = &quot;Анна&quot;;                       // тип — string
+// var x;                                // ошибка: нужен инициализатор</code></pre></figure>
+<h3 id="sub1_2">1.2  const и readonly</h3>
+<p><strong>Определение.</strong> <code>const</code> — константа времени компиляции (значение подставляется в код). <code>readonly</code> — поле, которое можно присвоить только при объявлении или в конструкторе.</p>
+<p><strong>Где используется.</strong> <code>const</code> — для неизменных литералов (ключи, лимиты); <code>readonly</code> — для зависимостей, внедрённых через конструктор, и значений, вычисляемых при создании. Аналог <code>const</code>/<code>final</code> в Dart.</p>
+<figure><figcaption>C#</figcaption><pre><code>public const int MaxItems = 100;                 // значение известно при компиляции
+private readonly IApiService _api;               // присваивается один раз
+ 
+public MainViewModel(IApiService api) =&gt; _api = api;</code></pre></figure>
+<h3 id="sub1_3">1.3  static</h3>
+<p><strong>Определение.</strong> Член принадлежит типу, а не экземпляру. <code>static class</code> — класс, у которого нельзя создать экземпляр (только статические члены).</p>
+<p><strong>Где используется.</strong> Утилиты, методы-расширения, фабрики, <code>MauiProgram.CreateMauiApp()</code>, <code>BindableProperty</code>-поля контролов.</p>
+<figure><figcaption>C#</figcaption><pre><code>public static class MauiProgram { public static MauiApp CreateMauiApp() { … } }
+public static readonly BindableProperty ValueProperty = BindableProperty.Create(…);</code></pre></figure>
+<h3 id="sub1_4">1.4  Модификаторы доступа</h3>
+<p><strong>Определение.</strong> <code>public</code> — виден всем; <code>private</code> — только внутри типа (по умолчанию для членов); <code>protected</code> — типу и наследникам; <code>internal</code> — внутри сборки (по умолчанию для типов); <code>protected internal</code>, <code>private protected</code> — комбинации; <code>file</code> — внутри файла.</p>
+<p><strong>Где используется.</strong> Инкапсуляция: поля — <code>private</code>, API класса — <code>public</code>. В Dart приватность задаётся <code>_</code> в имени, в C# — модификатором.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class Account
+{
+    private decimal _balance;            // скрыто
+    public decimal Balance =&gt; _balance;  // только чтение снаружи
+    protected virtual void OnChanged() { }
+}</code></pre></figure>
+<h3 id="sub1_5">1.5  virtual, override, sealed</h3>
+<p><strong>Определение.</strong> <code>virtual</code> разрешает переопределить метод в наследнике, <code>override</code> переопределяет его, <code>sealed</code> запрещает дальнейшее наследование класса или переопределение метода.</p>
+<p><strong>Где используется.</strong> Методы жизненного цикла MAUI: <code>protected override void OnAppearing()</code>, <code>OnBackButtonPressed</code>, <code>CreateWindow</code>. В Dart все методы виртуальны по умолчанию, в C# — нет.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class BasePage : ContentPage
+{
+    protected override void OnAppearing()     // переопределение метода ContentPage
+    {
+        base.OnAppearing();                    // вызов базовой реализации
+    }
+}
+public sealed class FinalPage : BasePage { } // от FinalPage наследоваться нельзя</code></pre></figure>
+<h3 id="sub1_6">1.6  async / await</h3>
+<p><strong>Определение.</strong> <code>async</code> помечает метод, содержащий <code>await</code>; <code>await</code> асинхронно ожидает завершения <code>Task</code>, не блокируя поток. Подробно — категория 10.</p>
+<p><strong>Где используется.</strong> Сеть, БД, файлы, диалоги, навигация (<code>GoToAsync</code>), анимации (<code>FadeToAsync</code>).</p>
+<figure><figcaption>C#</figcaption><pre><code>public async Task LoadAsync()
+{
+    Items = await _api.GetItemsAsync();   // UI не блокируется
+}</code></pre></figure>
+<h3 id="sub1_7">1.7  partial</h3>
+<p><strong>Определение.</strong> Разделяет определение класса, свойства или метода на несколько частей (файлов), которые компилятор объединяет.</p>
+<p><strong>Где используется.</strong> В MAUI повсеместно: XAML-страница (<code>partial class MainPage</code>) + сгенерированный код; ViewModel с CommunityToolkit.Mvvm (генератор дописывает свойства); платформенный код в <code>Platforms/</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public partial class MainViewModel : ObservableObject
+{
+    [ObservableProperty]
+    public partial string Title { get; set; }   // тело генерирует компилятор
+}</code></pre></figure>
+<h3 id="sub1_8">1.8  record</h3>
+<p><strong>Определение.</strong> Тип для данных со сравнением по значению, неизменяемостью по умолчанию, <code>with</code>-копированием и автоматическим <code>ToString</code>. <code>record struct</code> — значимый вариант.</p>
+<p><strong>Где используется.</strong> Модели, DTO, сообщения мессенджера. Аналог классов <code>freezed</code>/<code>equatable</code> в Dart.</p>
+<figure><figcaption>C#</figcaption><pre><code>public record Item(int Id, string Title, decimal Price);
+var copy = item with { Price = 99m };   // копия с изменённым полем</code></pre></figure>
+<h3 id="sub1_9">1.9  ? и ! (nullable)</h3>
+<p><strong>Определение.</strong> <code>T?</code> — тип допускает <code>null</code>; <code>!</code> — оператор подавления предупреждения (null-forgiving); <code>?.</code> — безопасный доступ; <code>??</code> / <code>??=</code> — значение по умолчанию. Работают при <code>&lt;Nullable&gt;enable&lt;/Nullable&gt;</code>.</p>
+<p><strong>Где используется.</strong> Все проекты MAUI (включено в шаблоне). Похоже на null-safety Dart, но это предупреждения компилятора, а не гарантия рантайма.</p>
+<figure><figcaption>C#</figcaption><pre><code>string? nick = null;
+int len = nick?.Length ?? 0;     // 0, если nick == null
+nick ??= &quot;Гость&quot;;                // присвоить, если null</code></pre></figure>
+<h3 id="sub1_10">1.10  init и required</h3>
+<p><strong>Определение.</strong> <code>init</code> — сеттер, доступный только при создании объекта (в инициализаторе). <code>required</code> — член обязан быть задан при создании.</p>
+<p><strong>Где используется.</strong> Неизменяемые модели и DTO с синтаксисом инициализатора объектов.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class User
+{
+    public required string Email { get; init; }
+    public string? Phone { get; init; }
+}
+var u = new User { Email = &quot;a@b.c&quot; };   // без Email — ошибка компиляции</code></pre></figure>
+<h3 id="sub1_11">1.11  using</h3>
+<p><strong>Определение.</strong> 1) Директива <code>using</code> — подключает пространство имён; <code>global using</code> — для всего проекта; 2) оператор <code>using</code> — гарантирует вызов <code>Dispose()</code> в конце области.</p>
+<p><strong>Где используется.</strong> Импорт пространств имён (аналог <code>import</code> в Dart); освобождение потоков, <code>HttpResponseMessage</code>, соединений.</p>
+<figure><figcaption>C#</figcaption><pre><code>using System.Text.Json;                       // директива
+global using MyApp.Models;                     // для всех файлов проекта
+ 
+await using var stream = File.OpenRead(path);  // Dispose в конце метода</code></pre></figure>
+<h3 id="sub1_12">1.12  namespace</h3>
+<p><strong>Определение.</strong> Логическая группа типов. File-scoped форма <code>namespace X;</code> применяется ко всему файлу без фигурных скобок.</p>
+<p><strong>Где используется.</strong> Организация кода по папкам: <code>MyApp.ViewModels</code>, <code>MyApp.Services</code>. Должно совпадать с <code>x:Class</code> в XAML и с <code>clr-namespace:</code> в <code>xmlns</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>namespace MyMauiApp.ViewModels;   // file-scoped (C# 10+)
+ 
+public class MainViewModel { }</code></pre></figure>
+<h3 id="sub1_13">1.13  is и as</h3>
+<p><strong>Определение.</strong> <code>is</code> — проверка типа/паттерна (возвращает <code>bool</code>, может объявить переменную); <code>as</code> — приведение, возвращающее <code>null</code> вместо исключения.</p>
+<p><strong>Где используется.</strong> Обработка <code>object</code> в конвертерах, <code>sender</code> в обработчиках событий, pattern matching.</p>
+<figure><figcaption>C#</figcaption><pre><code>if (sender is Button { Text: &quot;OK&quot; } btn) { … }
+var entry = sender as Entry;        // null, если это не Entry</code></pre></figure>
+<h3 id="sub1_14">1.14  ref, out, in, params</h3>
+<p><strong>Определение.</strong> <code>ref</code> — передача по ссылке (можно менять); <code>out</code> — выходной параметр (обязан быть присвоен); <code>in</code> — по ссылке только для чтения; <code>params</code> — переменное число аргументов.</p>
+<p><strong>Где используется.</strong> <code>TryParse</code>/<code>TryGetValue</code> (<code>out</code>), высокопроизводительный код (<code>ref</code>/<code>in</code>), методы с произвольным числом аргументов.</p>
+<figure><figcaption>C#</figcaption><pre><code>if (int.TryParse(text, out var number)) { … }
+int Sum(params int[] values) =&gt; values.Sum();
+Sum(1, 2, 3);</code></pre></figure>
+<h3 id="sub1_15">1.15  Лямбда-выражение =&gt;</h3>
+<p><strong>Определение.</strong> Анонимная функция <code>(параметры) =&gt; выражение</code>. Также <code>=&gt;</code> задаёт тело члена-выражения (expression-bodied member).</p>
+<p><strong>Где используется.</strong> LINQ, обработчики событий, <code>Command</code>, <code>Task.Run</code>, короткие методы и свойства.</p>
+<figure><figcaption>C#</figcaption><pre><code>var adults = people.Where(p =&gt; p.Age &gt;= 18);
+button.Clicked += (s, e) =&gt; Count++;
+public string FullName =&gt; $&quot;{First} {Last}&quot;;   // свойство-выражение</code></pre></figure>
+<h3 id="sub1_16">1.16  nameof</h3>
+<p><strong>Определение.</strong> Возвращает имя переменной, типа или члена в виде строки на этапе компиляции; переименование через рефакторинг обновит и его.</p>
+<p><strong>Где используется.</strong> <code>OnPropertyChanged(nameof(Total))</code>, <code>[NotifyPropertyChangedFor(nameof(X))]</code>, <code>Routing.RegisterRoute(nameof(DetailsPage), …)</code>, исключения.</p>
+<figure><figcaption>C#</figcaption><pre><code>Routing.RegisterRoute(nameof(DetailsPage), typeof(DetailsPage));
+ArgumentNullException.ThrowIfNull(api, nameof(api));</code></pre></figure>
+<h3 id="sub1_17">1.17  field (C# 14)</h3>
+<p><strong>Определение.</strong> Контекстное ключевое слово внутри аксессора свойства: ссылка на автоматически созданное поле-хранилище, которое не нужно объявлять.</p>
+<p><strong>Где используется.</strong> Свойства с логикой в <code>set</code> (уведомление, валидация) без явного <code>_поля</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public string Name
+{
+    get;
+    set =&gt; SetProperty(ref field, value.Trim());   // field — скрытое поле
+}</code></pre></figure>
+<h2 id="sec2">2. ООП-концепции C#</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub2_1">2.1  Класс и объект</h3>
+<p><strong>Определение.</strong> Класс — описание типа (данные + поведение); объект (экземпляр) — конкретный экземпляр класса в памяти, создаётся через <code>new</code>. Классы — ссылочные типы.</p>
+<p><strong>Где используется.</strong> Страницы, ViewModel, сервисы — всё это классы; DI-контейнер создаёт их объекты автоматически.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class Counter { public int Value { get; private set; } public void Inc() =&gt; Value++; }
+var c = new Counter();   // объект
+c.Inc();</code></pre></figure>
+<h3 id="sub2_2">2.2  Поле</h3>
+<p><strong>Определение.</strong> Переменная, объявленная в классе/структуре. По соглашению <code>private</code> и с префиксом <code>_</code>.</p>
+<p><strong>Где используется.</strong> Хранение зависимостей и внутреннего состояния.</p>
+<figure><figcaption>C#</figcaption><pre><code>private readonly IApiService _api;
+private int _count;</code></pre></figure>
+<h3 id="sub2_3">2.3  Свойство (property)</h3>
+<p><strong>Определение.</strong> Член с аксессорами <code>get</code>/<code>set</code>, выглядящий как поле, но выполняющий код. Авто-свойство <code>{ get; set; }</code> создаёт поле само.</p>
+<p><strong>Где используется.</strong> Всё, к чему привязывается XAML, должно быть <strong>публичным свойством</strong> (не полем). Во ViewModel свойства уведомляют UI об изменении.</p>
+<figure><figcaption>C#</figcaption><pre><code>public string Title { get; set; } = &quot;&quot;;          // авто-свойство
+public bool IsEmpty =&gt; Items.Count == 0;           // только чтение, вычисляемое
+public int Age { get; private set; }               // закрытый сеттер</code></pre></figure>
+<h3 id="sub2_4">2.4  Метод</h3>
+<p><strong>Определение.</strong> Функция, принадлежащая типу. Может быть экземплярным или статическим, синхронным или асинхронным, перегруженным (одно имя — разные параметры).</p>
+<p><strong>Где используется.</strong> Логика ViewModel, обработчики событий, команды (<code>[RelayCommand]</code> превращает метод в команду).</p>
+<figure><figcaption>C#</figcaption><pre><code>public decimal CalcTotal(decimal price, int qty = 1) =&gt; price * qty;   // параметр по умолчанию
+CalcTotal(price: 10m, qty: 3);                                           // именованные аргументы</code></pre></figure>
+<h3 id="sub2_5">2.5  Конструктор и первичный конструктор</h3>
+<p><strong>Определение.</strong> Специальный метод инициализации объекта. Первичный конструктор (C# 12) объявляется в заголовке класса, его параметры доступны во всём теле.</p>
+<p><strong>Где используется.</strong> Внедрение зависимостей в страницы, ViewModel и сервисы.</p>
+<figure><figcaption>C#</figcaption><pre><code>// классический
+public class ApiService { private readonly HttpClient _http; public ApiService(HttpClient http) =&gt; _http = http; }
+ 
+// первичный (C# 12)
+public class ApiService(HttpClient http)
+{
+    public Task&lt;string&gt; GetAsync(string url) =&gt; http.GetStringAsync(url);
+}</code></pre></figure>
+<h3 id="sub2_6">2.6  this и base</h3>
+<p><strong>Определение.</strong> <code>this</code> — ссылка на текущий объект (также вызов другого конструктора <code>: this(...)</code>); <code>base</code> — обращение к членам базового класса (<code>base.OnAppearing()</code>, <code>: base(...)</code>).</p>
+<p><strong>Где используется.</strong> Переопределённые методы жизненного цикла, цепочки конструкторов, методы-расширения (<code>this</code> у первого параметра).</p>
+<figure><figcaption>C#</figcaption><pre><code>protected override void OnAppearing() { base.OnAppearing(); this.Title = &quot;Главная&quot;; }
+public MyPage() : this(new MainViewModel()) { }</code></pre></figure>
+<h3 id="sub2_7">2.7  Инкапсуляция</h3>
+<p><strong>Определение.</strong> Сокрытие внутреннего состояния и предоставление контролируемого доступа через свойства и методы.</p>
+<p><strong>Где используется.</strong> ViewModel открывает <code>ObservableCollection</code> только для чтения, а изменяет её через команды; сервисы скрывают детали HTTP.</p>
+<figure><figcaption>C#</figcaption><pre><code>public ObservableCollection&lt;Item&gt; Items { get; } = new();   // ссылку заменить нельзя
+private readonly List&lt;string&gt; _log = [];
+public IReadOnlyList&lt;string&gt; Log =&gt; _log;                     // снаружи — только чтение</code></pre></figure>
+<h3 id="sub2_8">2.8  Наследование</h3>
+<p><strong>Определение.</strong> Класс-наследник получает члены базового класса (<code>class B : A</code>). В C# одиночное наследование классов, но множественная реализация интерфейсов.</p>
+<p><strong>Где используется.</strong> Страницы наследуют <code>ContentPage</code>, ViewModel — <code>ObservableObject</code>, свои контролы — <code>ContentView</code>, поведения — <code>Behavior&lt;T&gt;</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public partial class MainPage : ContentPage { }
+public partial class MainViewModel : ObservableObject, IQueryAttributable { }</code></pre></figure>
+<h3 id="sub2_9">2.9  abstract</h3>
+<p><strong>Определение.</strong> Абстрактный класс нельзя создать напрямую; абстрактный член не имеет реализации и обязан быть переопределён в наследнике.</p>
+<p><strong>Где используется.</strong> Базовые ViewModel/сервисы с общей логикой и «дырами» для наследников.</p>
+<figure><figcaption>C#</figcaption><pre><code>public abstract class BaseViewModel : ObservableObject
+{
+    public abstract Task LoadAsync();      // реализует наследник
+}</code></pre></figure>
+<h3 id="sub2_10">2.10  Интерфейс</h3>
+<p><strong>Определение.</strong> Контракт — набор членов без (или с реализацией по умолчанию) реализации. Класс может реализовать несколько интерфейсов. Префикс имени — <code>I</code>.</p>
+<p><strong>Где используется.</strong> Сервисы для DI и тестов (<code>IApiService</code>), платформенные контракты MAUI (<code>IValueConverter</code>, <code>ICommand</code>, <code>IQueryAttributable</code>, <code>INotifyPropertyChanged</code>).</p>
+<figure><figcaption>C#</figcaption><pre><code>public interface IApiService { Task&lt;List&lt;Item&gt;&gt; GetItemsAsync(); }
+public class ApiService : IApiService { public Task&lt;List&lt;Item&gt;&gt; GetItemsAsync() =&gt; …; }
+builder.Services.AddSingleton&lt;IApiService, ApiService&gt;();</code></pre></figure>
+<h3 id="sub2_11">2.11  Полиморфизм</h3>
+<p><strong>Определение.</strong> Возможность работать с объектами разных типов через общий базовый тип или интерфейс; вызывается реализация фактического типа.</p>
+<p><strong>Где используется.</strong> <code>DataTemplateSelector</code> по типу модели, подмена сервиса заглушкой в тестах, коллекции <code>List&lt;Shape&gt;</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>IApiService api = isTest ? new FakeApi() : new ApiService(http);
+var items = await api.GetItemsAsync();   // вызывается реализация нужного класса</code></pre></figure>
+<h3 id="sub2_12">2.12  struct и class</h3>
+<p><strong>Определение.</strong> <code>struct</code> — значимый тип (копируется при присваивании, хранится inline); <code>class</code> — ссылочный (копируется ссылка). Структуры подходят для маленьких неизменяемых значений.</p>
+<p><strong>Где используется.</strong> В MAUI структуры: <code>Thickness</code>, <code>Rect</code>, <code>Size</code>, <code>Point</code>, <code>CornerRadius</code>, <code>GridLength</code>, <code>DateTime</code>, <code>TimeSpan</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var t = new Thickness(10, 5);   // struct
+var t2 = t;                      // полная копия, t2 независим от t</code></pre></figure>
+<h3 id="sub2_13">2.13  Обобщения (generics)</h3>
+<p><strong>Определение.</strong> Параметризация типов и методов типом: <code>List&lt;T&gt;</code>, <code>Task&lt;T&gt;</code>, <code>Method&lt;T&gt;()</code>. Ограничения — <code>where T : class, new()</code>.</p>
+<p><strong>Где используется.</strong> Коллекции, <code>Behavior&lt;Entry&gt;</code>, <code>Command&lt;string&gt;</code>, <code>GetRequiredService&lt;T&gt;()</code>, <code>Permissions.RequestAsync&lt;Permissions.Camera&gt;()</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class Cache&lt;T&gt; where T : class
+{
+    private readonly Dictionary&lt;string, T&gt; _store = [];
+    public T? Get(string key) =&gt; _store.GetValueOrDefault(key);
+}</code></pre></figure>
+<h3 id="sub2_14">2.14  Делегат, событие, Action/Func</h3>
+<p><strong>Определение.</strong> Делегат — тип-ссылка на метод; <code>Action</code> — делегат без результата, <code>Func&lt;T&gt;</code> — с результатом. Событие (<code>event</code>) — делегат, на который можно только подписаться (<code>+=</code>) и отписаться (<code>-=</code>).</p>
+<p><strong>Где используется.</strong> <code>Button.Clicked</code>, <code>Entry.TextChanged</code>, <code>PropertyChanged</code>, колбэки анимаций, фабрики в DI.</p>
+<figure><figcaption>C#</figcaption><pre><code>public event EventHandler&lt;Item&gt;? ItemSaved;           // объявление события
+ItemSaved?.Invoke(this, item);                          // вызов
+service.ItemSaved += (s, i) =&gt; Debug.WriteLine(i);      // подписка
+Func&lt;int, int&gt; square = x =&gt; x * x;</code></pre></figure>
+<h3 id="sub2_15">2.15  Метод-расширение</h3>
+<p><strong>Определение.</strong> Статический метод статического класса с <code>this</code> у первого параметра; вызывается как метод экземпляра расширяемого типа. В C# 14 также блоки <code>extension</code> для свойств-расширений.</p>
+<p><strong>Где используется.</strong> LINQ целиком состоит из расширений; <code>builder.UseMauiCommunityToolkit()</code>, <code>RegisterServices(this MauiAppBuilder)</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public static class StringExt
+{
+    public static bool IsEmail(this string s) =&gt; s.Contains(&#x27;@&#x27;);
+}
+bool ok = &quot;a@b.c&quot;.IsEmail();</code></pre></figure>
+<h3 id="sub2_16">2.16  IDisposable</h3>
+<p><strong>Определение.</strong> Интерфейс освобождения неуправляемых ресурсов (<code>Dispose()</code>); <code>IAsyncDisposable</code> — асинхронная версия. Используется с оператором <code>using</code>.</p>
+<p><strong>Где используется.</strong> Потоки, <code>CancellationTokenSource</code>, подписки, соединения с БД, таймеры.</p>
+<figure><figcaption>C#</figcaption><pre><code>using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+await using var conn = new SqliteConnection(cs);</code></pre></figure>
+<h2 id="sec3">3. XAML-синтаксис</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub3_1">3.1  XAML</h3>
+<p><strong>Определение.</strong> eXtensible Application Markup Language — декларативный XML-язык описания интерфейса: элемент = объект, атрибут = свойство. Компилируется вместе с C# (XamlC или генератор исходного кода).</p>
+<p><strong>Где используется.</strong> Страницы, контролы, ресурсы и стили MAUI. Аналог дерева виджетов в <code>build()</code> Flutter, но в разметке.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;VerticalStackLayout Padding=&quot;16&quot;&gt;
+    &lt;Label Text=&quot;Привет&quot; FontSize=&quot;24&quot; /&gt;
+&lt;/VerticalStackLayout&gt;</code></pre></figure>
+<h3 id="sub3_2">3.2  xmlns (пространство имён XML)</h3>
+<p><strong>Определение.</strong> Атрибут, связывающий префикс с набором типов. Без префикса — контролы MAUI; <code>x:</code> — директивы XAML; <code>clr-namespace:</code> — пространства имён C# проекта. В .NET 10 есть глобальный xmlns <code>http://schemas.microsoft.com/dotnet/maui/global</code>.</p>
+<p><strong>Где используется.</strong> Корневой элемент каждого XAML-файла; подключение своих контролов, ViewModel, конвертеров, CommunityToolkit.</p>
+<figure><figcaption>XAML</figcaption><pre><code>xmlns=&quot;http://schemas.microsoft.com/dotnet/2021/maui&quot;
+xmlns:x=&quot;http://schemas.microsoft.com/winfx/2009/xaml&quot;
+xmlns:vm=&quot;clr-namespace:MyApp.ViewModels&quot;
+xmlns:toolkit=&quot;http://schemas.microsoft.com/dotnet/2022/maui/toolkit&quot;</code></pre></figure>
+<h3 id="sub3_3">3.3  x:Class</h3>
+<p><strong>Определение.</strong> Директива, указывающая полное имя partial-класса code-behind, с которым объединяется разметка.</p>
+<p><strong>Где используется.</strong> Корень каждой страницы/контрола/<code>App.xaml</code>/<code>AppShell.xaml</code>. Ошибка в <code>x:Class</code> → «InitializeComponent does not exist».</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentPage x:Class=&quot;MyApp.Views.MainPage&quot; …&gt;</code></pre></figure>
+<h3 id="sub3_4">3.4  x:Name</h3>
+<p><strong>Определение.</strong> Даёт элементу имя и создаёт одноимённое поле в code-behind.</p>
+<p><strong>Где используется.</strong> Доступ к элементам из code-behind (анимации, фокус), ссылки <code>x:Reference</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Entry x:Name=&quot;EmailEntry&quot; /&gt;
+&lt;!-- в C#: EmailEntry.Focus(); --&gt;</code></pre></figure>
+<h3 id="sub3_5">3.5  x:Key</h3>
+<p><strong>Определение.</strong> Ключ ресурса внутри <code>ResourceDictionary</code>, по которому к нему обращаются <code>{StaticResource Key}</code>.</p>
+<p><strong>Где используется.</strong> Цвета, стили, конвертеры, шаблоны в <code>Resources</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Color x:Key=&quot;Primary&quot;&gt;#512BD4&lt;/Color&gt;
+&lt;Label TextColor=&quot;{StaticResource Primary}&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_6">3.6  x:DataType</h3>
+<p><strong>Определение.</strong> Указывает тип <code>BindingContext</code> для <strong>компилируемых привязок</strong>: пути проверяются при сборке, привязка работает быстрее и без рефлексии.</p>
+<p><strong>Где используется.</strong> Корень страницы (тип ViewModel) и каждый <code>DataTemplate</code> (тип элемента). В .NET 9+ без него — предупреждение XC0022.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentPage x:DataType=&quot;vm:MainViewModel&quot;&gt;
+    &lt;CollectionView.ItemTemplate&gt;
+        &lt;DataTemplate x:DataType=&quot;models:Item&quot;&gt; … &lt;/DataTemplate&gt;</code></pre></figure>
+<h3 id="sub3_7">3.7  x:Static</h3>
+<p><strong>Определение.</strong> Разметочное расширение для доступа к статическому полю, свойству, константе или значению enum.</p>
+<p><strong>Где используется.</strong> Константы приложения, <code>Colors.Red</code>, значения перечислений в разметке.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label Text=&quot;{x:Static local:AppConstants.AppName}&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_8">3.8  x:Reference</h3>
+<p><strong>Определение.</strong> Ссылка на именованный элемент той же области имён как на источник привязки.</p>
+<p><strong>Где используется.</strong> Привязка одного контрола к другому (слайдер → подпись), обращение к корню страницы из <code>DataTemplate</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Slider x:Name=&quot;Volume&quot; /&gt;
+&lt;Label Text=&quot;{Binding Value, Source={x:Reference Volume}, x:DataType=Slider}&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_9">3.9  {Binding} и x:Bind</h3>
+<p><strong>Определение.</strong> <code>{Binding Path}</code> — разметочное расширение привязки свойства к источнику данных (см. категорию 4). <strong>`x:Bind` в .NET MAUI отсутствует</strong> — это синтаксис WinUI/UWP; его роль (компиляция привязок) выполняет <code>x:DataType</code>.</p>
+<p><strong>Где используется.</strong> Любое свойство контрола, привязанное к ViewModel.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Entry Text=&quot;{Binding Email, Mode=TwoWay}&quot; /&gt;
+&lt;Label Text=&quot;{Binding Price, StringFormat=&#x27;{0:C}&#x27;}&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_10">3.10  Разметочное расширение (markup extension)</h3>
+<p><strong>Определение.</strong> Конструкция в фигурных скобках <code>{…}</code>, вычисляющая значение свойства при загрузке. Класс реализует <code>IMarkupExtension</code>.</p>
+<p><strong>Где используется.</strong> <code>{Binding}</code>, <code>{StaticResource}</code>, <code>{DynamicResource}</code>, <code>{x:Static}</code>, <code>{OnPlatform}</code>, <code>{OnIdiom}</code>, <code>{AppThemeBinding}</code>, <code>{RelativeSource}</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label TextColor=&quot;{AppThemeBinding Light=Black, Dark=White}&quot;
+       FontSize=&quot;{OnIdiom Phone=16, Tablet=22}&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_11">3.11  Присоединённое свойство (attached property)</h3>
+<p><strong>Определение.</strong> Свойство, определённое одним классом, но задаваемое на другом объекте: <code>Владелец.Свойство</code>.</p>
+<p><strong>Где используется.</strong> <code>Grid.Row</code>, <code>Grid.ColumnSpan</code>, <code>AbsoluteLayout.LayoutBounds</code>, <code>FlexLayout.Grow</code>, <code>Shell.NavBarIsVisible</code>, <code>SemanticProperties.Description</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Button Grid.Row=&quot;1&quot; Grid.Column=&quot;2&quot; Shell.NavBarIsVisible=&quot;False&quot; /&gt;</code></pre></figure>
+<h3 id="sub3_12">3.12  Синтаксис элемента-свойства</h3>
+<p><strong>Определение.</strong> Задание сложного значения свойства вложенным элементом <code>&lt;Тип.Свойство&gt;</code>.</p>
+<p><strong>Где используется.</strong> <code>Grid.RowDefinitions</code>, <code>Label.FormattedText</code>, <code>Border.Shadow</code>, <code>CollectionView.ItemTemplate</code>, <code>ContentPage.Resources</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Border&gt;
+    &lt;Border.StrokeShape&gt;
+        &lt;RoundRectangle CornerRadius=&quot;12&quot; /&gt;
+    &lt;/Border.StrokeShape&gt;
+&lt;/Border&gt;</code></pre></figure>
+<h3 id="sub3_13">3.13  ContentProperty</h3>
+<p><strong>Определение.</strong> Атрибут класса, указывающий свойство, которое заполняется дочерним содержимым элемента без явного тега-свойства.</p>
+<p><strong>Где используется.</strong> <code>ContentPage.Content</code>, <code>Border.Content</code>, <code>Layout.Children</code> — поэтому пишут <code>&lt;Grid&gt;&lt;Label/&gt;&lt;/Grid&gt;</code>, а не <code>&lt;Grid.Children&gt;</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>[ContentProperty(nameof(Body))]
+public class Card : ContentView { public View? Body { get; set; } }</code></pre></figure>
+<h3 id="sub3_14">3.14  Code-behind и InitializeComponent</h3>
+<p><strong>Определение.</strong> Code-behind — C#-файл <code>.xaml.cs</code>, вторая половина partial-класса страницы. <code>InitializeComponent()</code> загружает XAML и создаёт поля для <code>x:Name</code>.</p>
+<p><strong>Где используется.</strong> Конструктор каждой страницы/контрола. В MVVM code-behind содержит минимум: <code>InitializeComponent()</code> и <code>BindingContext</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public partial class MainPage : ContentPage
+{
+    public MainPage(MainViewModel vm) { InitializeComponent(); BindingContext = vm; }
+}</code></pre></figure>
+<h3 id="sub3_15">3.15  OnPlatform и OnIdiom</h3>
+<p><strong>Определение.</strong> Разметочные расширения, выбирающие значение по платформе (<code>Android</code>, <code>iOS</code>, <code>WinUI</code>, <code>MacCatalyst</code>) или типу устройства (<code>Phone</code>, <code>Tablet</code>, <code>Desktop</code>).</p>
+<p><strong>Где используется.</strong> Отступы под вырез iOS, размеры шрифтов для планшета, разные иконки.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentPage Padding=&quot;{OnPlatform iOS=&#x27;0,20,0,0&#x27;, Default=&#x27;0&#x27;}&quot;&gt;</code></pre></figure>
+<h2 id="sec4">4. MVVM и привязка данных</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub4_1">4.1  MVVM</h3>
+<p><strong>Определение.</strong> Model–View–ViewModel: архитектура, где View (XAML) связана с ViewModel привязками, а ViewModel не знает о View. Стандарт для MAUI.</p>
+<p><strong>Где используется.</strong> Организация любого MAUI-приложения; упрощает тестирование и разделение ответственности.</p>
+<figure><figcaption>Текст</figcaption><pre><code>View (MainPage.xaml)  ──{Binding}──►  ViewModel (MainViewModel)  ──►  Services / Models</code></pre></figure>
+<h3 id="sub4_2">4.2  Model</h3>
+<p><strong>Определение.</strong> Классы данных и доменной логики без зависимости от UI: POCO, <code>record</code>, DTO.</p>
+<p><strong>Где используется.</strong> Папка <code>Models/</code>, ответы API, строки БД.</p>
+<figure><figcaption>C#</figcaption><pre><code>public record Item(int Id, string Title, decimal Price);</code></pre></figure>
+<h3 id="sub4_3">4.3  View</h3>
+<p><strong>Определение.</strong> Визуальная часть: страница или контрол (XAML + code-behind). Отвечает только за отображение и анимации.</p>
+<p><strong>Где используется.</strong> Папка <code>Views/</code>: <code>MainPage.xaml</code>, <code>ItemCardView.xaml</code>.</p>
+<h3 id="sub4_4">4.4  ViewModel</h3>
+<p><strong>Определение.</strong> Класс состояния экрана: свойства с уведомлениями, команды, вызов сервисов. Не ссылается на контролы.</p>
+<p><strong>Где используется.</strong> Папка <code>ViewModels/</code>; задаётся как <code>BindingContext</code> страницы.</p>
+<figure><figcaption>C#</figcaption><pre><code>public partial class MainViewModel(IApiService api) : ObservableObject
+{
+    [ObservableProperty] public partial string Query { get; set; } = &quot;&quot;;
+    [RelayCommand] private async Task SearchAsync() =&gt; Results = await api.SearchAsync(Query);
+}</code></pre></figure>
+<h3 id="sub4_5">4.5  BindingContext</h3>
+<p><strong>Определение.</strong> Объект — источник данных для всех <code>{Binding}</code> элемента. Наследуется дочерними элементами, пока не переопределён.</p>
+<p><strong>Где используется.</strong> Страница получает ViewModel; элементы <code>DataTemplate</code> — объект элемента списка.</p>
+<figure><figcaption>C#</figcaption><pre><code>BindingContext = viewModel;   // в конструкторе страницы</code></pre></figure>
+<h3 id="sub4_6">4.6  Binding (привязка)</h3>
+<p><strong>Определение.</strong> Связь свойства-цели (UI) со свойством-источником: при изменении источника, уведомлённом через <code>INotifyPropertyChanged</code>, цель обновляется автоматически.</p>
+<p><strong>Где используется.</strong> Отображение и ввод данных без ручного присваивания <code>label.Text = …</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label Text=&quot;{Binding User.Name, FallbackValue=&#x27;—&#x27;, TargetNullValue=&#x27;Нет имени&#x27;}&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Path</code></td><td data-label="Что делает">Путь к свойству источника.</td></tr>
+<tr><td data-label="Свойство"><code>Mode</code></td><td data-label="Что делает">Направление привязки.</td></tr>
+<tr><td data-label="Свойство"><code>Source</code></td><td data-label="Что делает">Явный источник вместо BindingContext.</td></tr>
+<tr><td data-label="Свойство"><code>Converter / ConverterParameter</code></td><td data-label="Что делает">Преобразование значения.</td></tr>
+<tr><td data-label="Свойство"><code>StringFormat</code></td><td data-label="Что делает">Форматирование строки.</td></tr>
+<tr><td data-label="Свойство"><code>FallbackValue / TargetNullValue</code></td><td data-label="Что делает">Значение при ошибке / при null.</td></tr>
+</tbody></table>
+<h3 id="sub4_7">4.7  Режимы привязки (BindingMode)</h3>
+<p><strong>Определение.</strong> <code>OneWay</code> (источник → UI), <code>TwoWay</code> (в обе стороны), <code>OneWayToSource</code> (UI → источник), <code>OneTime</code> (один раз), <code>Default</code> (у каждого свойства свой).</p>
+<p><strong>Где используется.</strong> <code>TwoWay</code> — для <code>Entry.Text</code>, <code>Switch.IsToggled</code>, <code>Slider.Value</code> (по умолчанию); <code>OneTime</code> — для неизменных данных.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Entry Text=&quot;{Binding Name, Mode=TwoWay}&quot; /&gt;
+&lt;Label Text=&quot;{Binding Version, Mode=OneTime}&quot; /&gt;</code></pre></figure>
+<h3 id="sub4_8">4.8  INotifyPropertyChanged</h3>
+<p><strong>Определение.</strong> Интерфейс с событием <code>PropertyChanged</code>; объект сообщает, что значение свойства изменилось, и привязки обновляют UI.</p>
+<p><strong>Где используется.</strong> Все ViewModel и изменяемые модели в списках. Обычно реализуется через <code>ObservableObject</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public event PropertyChangedEventHandler? PropertyChanged;
+protected void OnPropertyChanged([CallerMemberName] string? n = null)
+    =&gt; PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(n));</code></pre></figure>
+<h3 id="sub4_9">4.9  BindableObject</h3>
+<p><strong>Определение.</strong> Базовый класс всех элементов MAUI, поддерживающий <code>BindableProperty</code>, <code>BindingContext</code> и привязки.</p>
+<p><strong>Где используется.</strong> Предок <code>Element</code> → <code>VisualElement</code> → <code>View</code>; наследуют все контролы и страницы.</p>
+<h3 id="sub4_10">4.10  BindableProperty</h3>
+<p><strong>Определение.</strong> Регистрируемое свойство <code>BindableObject</code>, поддерживающее привязки, стили, триггеры, анимацию и значение по умолчанию.</p>
+<p><strong>Где используется.</strong> Собственные контролы (<code>ContentView</code>) — чтобы их свойства можно было привязывать из XAML.</p>
+<figure><figcaption>C#</figcaption><pre><code>public static readonly BindableProperty TitleProperty =
+    BindableProperty.Create(nameof(Title), typeof(string), typeof(Card), &quot;&quot;);
+public string Title { get =&gt; (string)GetValue(TitleProperty); set =&gt; SetValue(TitleProperty, value); }</code></pre></figure>
+<h3 id="sub4_11">4.11  ICommand и Command</h3>
+<p><strong>Определение.</strong> <code>ICommand</code> — интерфейс действия (<code>Execute</code>, <code>CanExecute</code>, <code>CanExecuteChanged</code>). <code>Command</code>/<code>Command&lt;T&gt;</code> — реализация в MAUI; <code>RelayCommand</code> — в CommunityToolkit.Mvvm.</p>
+<p><strong>Где используется.</strong> Свойство <code>Command</code> у <code>Button</code>, <code>TapGestureRecognizer</code>, <code>SwipeItem</code>, <code>RefreshView</code>, <code>SearchBar</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public ICommand SaveCommand =&gt; new Command(Save, () =&gt; CanSave);</code></pre></figure>
+<h3 id="sub4_12">4.12  Компилируемые привязки</h3>
+<p><strong>Определение.</strong> Привязки, пути которых проверяются и компилируются при сборке благодаря <code>x:DataType</code> или лямбда-синтаксису <code>SetBinding(prop, static (VM vm) =&gt; vm.X)</code>.</p>
+<p><strong>Где используется.</strong> Все современные MAUI-проекты: быстрее, безопаснее для trimming/AOT, ошибки видны при компиляции.</p>
+<figure><figcaption>C#</figcaption><pre><code>label.SetBinding(Label.TextProperty, static (MainViewModel vm) =&gt; vm.Title);</code></pre></figure>
+<h3 id="sub4_13">4.13  ObservableCollection&lt;T&gt;</h3>
+<p><strong>Определение.</strong> Коллекция, генерирующая событие <code>CollectionChanged</code> при добавлении, удалении, перемещении элементов.</p>
+<p><strong>Где используется.</strong> <code>ItemsSource</code> списков — UI обновится при <code>Add</code>/<code>Remove</code>/<code>Clear</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>public ObservableCollection&lt;Item&gt; Items { get; } = new();
+Items.Add(newItem);   // CollectionView сразу покажет новый элемент</code></pre></figure>
+<h3 id="sub4_14">4.14  ObservableObject, [ObservableProperty], [RelayCommand]</h3>
+<p><strong>Определение.</strong> Базовый класс и атрибуты CommunityToolkit.Mvvm: генератор создаёт свойства с уведомлением и команды из методов.</p>
+<p><strong>Где используется.</strong> Современные ViewModel без шаблонного кода.</p>
+<figure><figcaption>C#</figcaption><pre><code>public partial class VM : ObservableObject
+{
+    [ObservableProperty] public partial int Count { get; set; }
+    [RelayCommand] private void Inc() =&gt; Count++;     // → IncCommand
+}</code></pre></figure>
+<h3 id="sub4_15">4.15  WeakReferenceMessenger</h3>
+<p><strong>Определение.</strong> Шина сообщений CommunityToolkit.Mvvm на слабых ссылках: отправитель и получатель не знают друг о друге. Замена <code>MessagingCenter</code>, ставшего внутренним в .NET 10.</p>
+<p><strong>Где используется.</strong> Уведомление одной ViewModel об изменениях в другой (сохранили элемент → обновить список).</p>
+<figure><figcaption>C#</figcaption><pre><code>WeakReferenceMessenger.Default.Send(new ItemSavedMessage(item));
+WeakReferenceMessenger.Default.Register&lt;ItemSavedMessage&gt;(this, (r, m) =&gt; Reload());</code></pre></figure>
+<h2 id="sec5">5. Layout-контейнеры и их свойства</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub5_1">5.1  Layout</h3>
+<p><strong>Определение.</strong> Базовый класс контейнеров, размещающих коллекцию дочерних <code>View</code> (<code>Children</code>).</p>
+<p><strong>Где используется.</strong> Предок <code>Grid</code>, <code>StackLayout</code>, <code>FlexLayout</code>, <code>AbsoluteLayout</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Children</code></td><td data-label="Что делает">Дочерние элементы (контентное свойство).</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Внутренний отступ.</td></tr>
+<tr><td data-label="Свойство"><code>IsClippedToBounds</code></td><td data-label="Что делает">Обрезать детей по границам.</td></tr>
+<tr><td data-label="Свойство"><code>CascadeInputTransparent</code></td><td data-label="Что делает">Передавать InputTransparent детям.</td></tr>
+<tr><td data-label="Свойство"><code>SafeAreaEdges</code></td><td data-label="Что делает">(.NET 10) учёт безопасных зон: None, SoftInput, Container, Default, All.</td></tr>
+</tbody></table>
+<h3 id="sub5_2">5.2  Grid</h3>
+<p><strong>Определение.</strong> Таблица из строк и столбцов с размерами <code>Auto</code>, <code>*</code> (пропорционально) и абсолютными. Элементы в одной ячейке накладываются.</p>
+<p><strong>Где используется.</strong> Основной контейнер для большинства экранов: формы, карточки, раскладка страницы. Аналог <code>Column</code>+<code>Row</code>+<code>Expanded</code>+<code>Stack</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Grid RowDefinitions=&quot;Auto,*&quot; ColumnDefinitions=&quot;*,Auto&quot; RowSpacing=&quot;8&quot;&gt;
+    &lt;Label Text=&quot;Заголовок&quot; /&gt;
+    &lt;Button Grid.Column=&quot;1&quot; Text=&quot;+&quot; /&gt;
+    &lt;CollectionView Grid.Row=&quot;1&quot; Grid.ColumnSpan=&quot;2&quot; /&gt;
+&lt;/Grid&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>RowDefinitions / ColumnDefinitions</code></td><td data-label="Что делает">Размеры строк/столбцов: <code>Auto</code>, <code>*</code>, <code>2*</code>, число.</td></tr>
+<tr><td data-label="Свойство"><code>RowSpacing / ColumnSpacing</code></td><td data-label="Что делает">Промежутки между строками/столбцами.</td></tr>
+<tr><td data-label="Свойство"><code>Grid.Row / Grid.Column</code></td><td data-label="Что делает">(присоединённые) позиция элемента.</td></tr>
+<tr><td data-label="Свойство"><code>Grid.RowSpan / Grid.ColumnSpan</code></td><td data-label="Что делает">(присоединённые) объединение ячеек.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Внутренний отступ.</td></tr>
+</tbody></table>
+<h3 id="sub5_3">5.3  VerticalStackLayout и HorizontalStackLayout</h3>
+<p><strong>Определение.</strong> Оптимизированные стеки, размещающие детей по вертикали или горизонтали с интервалом <code>Spacing</code>.</p>
+<p><strong>Где используется.</strong> Простые вертикальные/горизонтальные группы. Аналог <code>Column</code>/<code>Row</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;VerticalStackLayout Spacing=&quot;8&quot; Padding=&quot;16&quot;&gt;
+    &lt;Label Text=&quot;Имя&quot; /&gt;&lt;Entry /&gt;
+&lt;/VerticalStackLayout&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Spacing</code></td><td data-label="Что делает">Расстояние между детьми.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Внутренний отступ.</td></tr>
+</tbody></table>
+<p><strong>Важно: </strong>Внутри стека прокручиваемые элементы (<code>CollectionView</code>, <code>ScrollView</code>) получают бесконечный размер и теряют прокрутку/виртуализацию — используйте <code>Grid</code> со строкой <code>*</code>.</p>
+<h3 id="sub5_4">5.4  StackLayout</h3>
+<p><strong>Определение.</strong> Универсальный стек с выбором направления <code>Orientation</code>. Медленнее специализированных версий.</p>
+<p><strong>Где используется.</strong> Когда направление меняется динамически (привязкой).</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Orientation</code></td><td data-label="Что делает"><code>Vertical</code> / <code>Horizontal</code>.</td></tr>
+<tr><td data-label="Свойство"><code>Spacing</code></td><td data-label="Что делает">Интервал между детьми.</td></tr>
+</tbody></table>
+<h3 id="sub5_5">5.5  FlexLayout</h3>
+<p><strong>Определение.</strong> Контейнер по модели CSS Flexbox: главная ось, перенос строк, распределение свободного места.</p>
+<p><strong>Где используется.</strong> Теги, чипы, адаптивные плитки, строка «поле + кнопка» с растягиванием. Аналог <code>Wrap</code>/<code>Flex</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;FlexLayout Wrap=&quot;Wrap&quot; JustifyContent=&quot;Start&quot;&gt;
+    &lt;Label Text=&quot;C#&quot; /&gt; &lt;Label Text=&quot;XAML&quot; /&gt;
+&lt;/FlexLayout&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Direction</code></td><td data-label="Что делает"><code>Row</code>, <code>Column</code>, <code>RowReverse</code>, <code>ColumnReverse</code>.</td></tr>
+<tr><td data-label="Свойство"><code>Wrap</code></td><td data-label="Что делает"><code>NoWrap</code>, <code>Wrap</code>, <code>Reverse</code>.</td></tr>
+<tr><td data-label="Свойство"><code>JustifyContent</code></td><td data-label="Что делает">Распределение по главной оси: <code>Start</code>, <code>Center</code>, <code>End</code>, <code>SpaceBetween</code>, <code>SpaceAround</code>, <code>SpaceEvenly</code>.</td></tr>
+<tr><td data-label="Свойство"><code>AlignItems</code></td><td data-label="Что делает">Выравнивание по поперечной оси.</td></tr>
+<tr><td data-label="Свойство"><code>AlignContent</code></td><td data-label="Что делает">Распределение строк при переносе.</td></tr>
+<tr><td data-label="Свойство"><code>FlexLayout.Grow / Shrink / Basis</code></td><td data-label="Что делает">(присоединённые) рост, сжатие, базовый размер ребёнка.</td></tr>
+<tr><td data-label="Свойство"><code>FlexLayout.AlignSelf / Order</code></td><td data-label="Что делает">(присоединённые) собственное выравнивание и порядок.</td></tr>
+</tbody></table>
+<h3 id="sub5_6">5.6  AbsoluteLayout</h3>
+<p><strong>Определение.</strong> Позиционирует детей по координатам и размерам, абсолютным или пропорциональным (0..1).</p>
+<p><strong>Где используется.</strong> Наложения, «плавающие» кнопки, фоновые изображения на весь экран. Аналог <code>Stack</code>+<code>Positioned</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Button AbsoluteLayout.LayoutBounds=&quot;0.95,0.95,56,56&quot;
+        AbsoluteLayout.LayoutFlags=&quot;PositionProportional&quot; Text=&quot;+&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>AbsoluteLayout.LayoutBounds</code></td><td data-label="Что делает">(присоединённое) x, y, ширина, высота.</td></tr>
+<tr><td data-label="Свойство"><code>AbsoluteLayout.LayoutFlags</code></td><td data-label="Что делает"><code>None</code>, <code>XProportional</code>, <code>YProportional</code>, <code>PositionProportional</code>, <code>SizeProportional</code>, <code>All</code>.</td></tr>
+</tbody></table>
+<h3 id="sub5_7">5.7  ScrollView</h3>
+<p><strong>Определение.</strong> Контейнер с прокруткой одного дочернего элемента.</p>
+<p><strong>Где используется.</strong> Длинные формы и тексты. Для списков данных — <code>CollectionView</code>, не <code>ScrollView</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ScrollView&gt;&lt;VerticalStackLayout&gt; … &lt;/VerticalStackLayout&gt;&lt;/ScrollView&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Content</code></td><td data-label="Что делает">Прокручиваемое содержимое.</td></tr>
+<tr><td data-label="Свойство"><code>Orientation</code></td><td data-label="Что делает"><code>Vertical</code>, <code>Horizontal</code>, <code>Both</code>, <code>Neither</code>.</td></tr>
+<tr><td data-label="Свойство">HorizontalScrollBarVisibility / VerticalScrollBarVisibility</td><td data-label="Что делает"><code>Default</code>, <code>Always</code>, <code>Never</code>.</td></tr>
+<tr><td data-label="Свойство"><code>ScrollX / ScrollY</code></td><td data-label="Что делает">Текущее смещение (только чтение).</td></tr>
+<tr><td data-label="Свойство"><code>ScrollToAsync()</code></td><td data-label="Что делает">Программная прокрутка к элементу или координате.</td></tr>
+<tr><td data-label="Свойство"><code>Scrolled</code></td><td data-label="Что делает">Событие прокрутки.</td></tr>
+</tbody></table>
+<h3 id="sub5_8">5.8  ContentView</h3>
+<p><strong>Определение.</strong> Контейнер с одним дочерним элементом; базовый класс для собственных переиспользуемых контролов.</p>
+<p><strong>Где используется.</strong> Папка <code>Controls/</code>: карточки, рейтинги, заголовки.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentView x:Class=&quot;MyApp.Controls.Card&quot; x:Name=&quot;Root&quot;&gt;
+    &lt;Border&gt;&lt;Label Text=&quot;{Binding Title, Source={x:Reference Root}}&quot; /&gt;&lt;/Border&gt;
+&lt;/ContentView&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Content</code></td><td data-label="Что делает">Единственный дочерний элемент.</td></tr>
+<tr><td data-label="Свойство"><code>ControlTemplate</code></td><td data-label="Что делает">Шаблон внешнего вида с <code>ContentPresenter</code>.</td></tr>
+</tbody></table>
+<h3 id="sub5_9">5.9  LayoutOptions (HorizontalOptions / VerticalOptions)</h3>
+<p><strong>Определение.</strong> Выравнивание элемента внутри места, выделенного родителем: <code>Start</code>, <code>Center</code>, <code>End</code>, <code>Fill</code>.</p>
+<p><strong>Где используется.</strong> Центрирование, прижатие к краю. В стеках по направлению укладки не действует.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Button HorizontalOptions=&quot;Center&quot; VerticalOptions=&quot;End&quot; /&gt;</code></pre></figure>
+<h3 id="sub5_10">5.10  Margin и Padding (Thickness)</h3>
+<p><strong>Определение.</strong> <code>Margin</code> — внешний отступ элемента, <code>Padding</code> — внутренний отступ контейнера. Тип <code>Thickness</code>: 1, 2 (гор., верт.) или 4 значения (лево, верх, право, низ).</p>
+<p><strong>Где используется.</strong> Любые отступы. Аналог <code>EdgeInsets</code> + <code>Padding</code>-виджета во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Border Padding=&quot;16&quot; Margin=&quot;8,4&quot; /&gt;</code></pre></figure>
+<h2 id="sec6">6. Базовые визуальные элементы и их свойства</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub6_1">6.1  ContentPage</h3>
+<p><strong>Определение.</strong> Страница с одним дочерним элементом <code>Content</code>. Основной строительный блок экранов.</p>
+<p><strong>Где используется.</strong> Каждый экран приложения. Аналог <code>Scaffold</code> во Flutter (панель навигации и кнопки задаются через Shell/ToolbarItems).</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentPage Title=&quot;Главная&quot; Padding=&quot;16&quot; x:DataType=&quot;vm:MainViewModel&quot;&gt;
+    &lt;Label Text=&quot;{Binding Greeting}&quot; /&gt;
+&lt;/ContentPage&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Content</code></td><td data-label="Что делает">Содержимое страницы.</td></tr>
+<tr><td data-label="Свойство"><code>Title</code></td><td data-label="Что делает">Заголовок в навигационной панели.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Отступ содержимого.</td></tr>
+<tr><td data-label="Свойство"><code>BackgroundColor / Background</code></td><td data-label="Что делает">Фон страницы.</td></tr>
+<tr><td data-label="Свойство"><code>ToolbarItems</code></td><td data-label="Что делает">Кнопки панели навигации.</td></tr>
+<tr><td data-label="Свойство"><code>IconImageSource</code></td><td data-label="Что делает">Иконка страницы (вкладка, меню).</td></tr>
+<tr><td data-label="Свойство"><code>SafeAreaEdges</code></td><td data-label="Что делает">(.NET 10) поведение безопасных зон.</td></tr>
+<tr><td data-label="Свойство">Shell.NavBarIsVisible / Shell.TabBarIsVisible</td><td data-label="Что делает">Скрыть панель навигации / вкладок.</td></tr>
+<tr><td data-label="Свойство"><code>Shell.PresentationMode</code></td><td data-label="Что делает"><code>Animated</code>, <code>Modal</code>, <code>ModalAnimated</code> и др.</td></tr>
+<tr><td data-label="Свойство"><code>OnAppearing() / OnDisappearing()</code></td><td data-label="Что делает">Методы жизненного цикла.</td></tr>
+<tr><td data-label="Свойство"><code>OnBackButtonPressed()</code></td><td data-label="Что делает">Перехват «Назад».</td></tr>
+</tbody></table>
+<h3 id="sub6_2">6.2  Label</h3>
+<p><strong>Определение.</strong> Отображение текста, в том числе форматированного (<code>Span</code>) и простого HTML.</p>
+<p><strong>Где используется.</strong> Заголовки, подписи, значения. Аналог <code>Text</code>/<code>RichText</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label Text=&quot;{Binding Title}&quot; FontSize=&quot;18&quot; FontAttributes=&quot;Bold&quot; MaxLines=&quot;2&quot; LineBreakMode=&quot;TailTruncation&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Text</code></td><td data-label="Что делает">Текст.</td></tr>
+<tr><td data-label="Свойство"><code>FormattedText</code></td><td data-label="Что делает">Набор <code>Span</code> с разным форматированием.</td></tr>
+<tr><td data-label="Свойство"><code>TextType</code></td><td data-label="Что делает"><code>Text</code> / <code>Html</code>.</td></tr>
+<tr><td data-label="Свойство"><code>FontSize / FontFamily / FontAttributes</code></td><td data-label="Что делает">Размер, шрифт, <code>Bold</code>/<code>Italic</code>.</td></tr>
+<tr><td data-label="Свойство"><code>TextColor</code></td><td data-label="Что делает">Цвет текста.</td></tr>
+<tr><td data-label="Свойство">HorizontalTextAlignment / VerticalTextAlignment</td><td data-label="Что делает">Выравнивание текста.</td></tr>
+<tr><td data-label="Свойство"><code>LineBreakMode</code></td><td data-label="Что делает">Перенос и обрезка.</td></tr>
+<tr><td data-label="Свойство"><code>MaxLines</code></td><td data-label="Что делает">Максимум строк.</td></tr>
+<tr><td data-label="Свойство"><code>LineHeight / CharacterSpacing</code></td><td data-label="Что делает">Интервалы.</td></tr>
+<tr><td data-label="Свойство"><code>TextDecorations</code></td><td data-label="Что делает"><code>Underline</code>, <code>Strikethrough</code>.</td></tr>
+<tr><td data-label="Свойство"><code>TextTransform</code></td><td data-label="Что делает"><code>Uppercase</code>, <code>Lowercase</code>.</td></tr>
+</tbody></table>
+<h3 id="sub6_3">6.3  Button</h3>
+<p><strong>Определение.</strong> Кнопка с текстом и/или изображением, выполняющая команду или событие.</p>
+<p><strong>Где используется.</strong> Любые действия пользователя. Аналог <code>ElevatedButton</code>/<code>TextButton</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Button Text=&quot;Сохранить&quot; Command=&quot;{Binding SaveCommand}&quot; CornerRadius=&quot;8&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Text</code></td><td data-label="Что делает">Надпись.</td></tr>
+<tr><td data-label="Свойство"><code>Command / CommandParameter</code></td><td data-label="Что делает">Команда и параметр.</td></tr>
+<tr><td data-label="Свойство"><code>Clicked / Pressed / Released</code></td><td data-label="Что делает">События.</td></tr>
+<tr><td data-label="Свойство"><code>ImageSource / ContentLayout</code></td><td data-label="Что делает">Иконка и её положение (<code>Left,8</code>).</td></tr>
+<tr><td data-label="Свойство"><code>TextColor / BackgroundColor</code></td><td data-label="Что делает">Цвета.</td></tr>
+<tr><td data-label="Свойство">BorderColor / BorderWidth / CornerRadius</td><td data-label="Что делает">Рамка и скругление.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Внутренний отступ.</td></tr>
+<tr><td data-label="Свойство"><code>FontSize / FontFamily / FontAttributes</code></td><td data-label="Что делает">Шрифт.</td></tr>
+<tr><td data-label="Свойство"><code>LineBreakMode</code></td><td data-label="Что делает">Перенос длинного текста.</td></tr>
+</tbody></table>
+<h3 id="sub6_4">6.4  ImageButton</h3>
+<p><strong>Определение.</strong> Кнопка, содержимое которой — изображение.</p>
+<p><strong>Где используется.</strong> Иконки-действия (удалить, избранное). Аналог <code>IconButton</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Source</code></td><td data-label="Что делает">Изображение.</td></tr>
+<tr><td data-label="Свойство"><code>Command / CommandParameter</code></td><td data-label="Что делает">Команда.</td></tr>
+<tr><td data-label="Свойство"><code>Aspect</code></td><td data-label="Что делает">Масштабирование.</td></tr>
+<tr><td data-label="Свойство">CornerRadius / BorderColor / BorderWidth</td><td data-label="Что делает">Форма и рамка.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Отступ вокруг картинки.</td></tr>
+</tbody></table>
+<h3 id="sub6_5">6.5  Entry</h3>
+<p><strong>Определение.</strong> Однострочное поле ввода текста.</p>
+<p><strong>Где используется.</strong> Логин, поиск, числовые поля. Аналог <code>TextField</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Entry Text=&quot;{Binding Email}&quot; Placeholder=&quot;E-mail&quot; Keyboard=&quot;Email&quot; ReturnType=&quot;Next&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Text</code></td><td data-label="Что делает">Текст (TwoWay по умолчанию).</td></tr>
+<tr><td data-label="Свойство"><code>Placeholder / PlaceholderColor</code></td><td data-label="Что делает">Подсказка.</td></tr>
+<tr><td data-label="Свойство"><code>Keyboard</code></td><td data-label="Что делает"><code>Default</code>, <code>Email</code>, <code>Numeric</code>, <code>Telephone</code>, <code>Url</code>, <code>Chat</code>, <code>Text</code>.</td></tr>
+<tr><td data-label="Свойство"><code>IsPassword</code></td><td data-label="Что делает">Скрытый ввод.</td></tr>
+<tr><td data-label="Свойство"><code>MaxLength</code></td><td data-label="Что делает">Максимальная длина.</td></tr>
+<tr><td data-label="Свойство"><code>ReturnType / ReturnCommand</code></td><td data-label="Что делает">Клавиша Enter и её команда.</td></tr>
+<tr><td data-label="Свойство"><code>ClearButtonVisibility</code></td><td data-label="Что делает">Кнопка очистки.</td></tr>
+<tr><td data-label="Свойство"><code>IsReadOnly</code></td><td data-label="Что делает">Только чтение.</td></tr>
+<tr><td data-label="Свойство">IsSpellCheckEnabled / IsTextPredictionEnabled</td><td data-label="Что делает">Проверка и подсказки клавиатуры.</td></tr>
+<tr><td data-label="Свойство"><code>CursorPosition / SelectionLength</code></td><td data-label="Что делает">Курсор и выделение.</td></tr>
+<tr><td data-label="Свойство"><code>TextChanged / Completed</code></td><td data-label="Что делает">События.</td></tr>
+</tbody></table>
+<h3 id="sub6_6">6.6  Editor</h3>
+<p><strong>Определение.</strong> Многострочное поле ввода текста.</p>
+<p><strong>Где используется.</strong> Комментарии, заметки, описания. Аналог <code>TextField(maxLines: null)</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Text / Placeholder</code></td><td data-label="Что делает">Текст и подсказка.</td></tr>
+<tr><td data-label="Свойство"><code>AutoSize</code></td><td data-label="Что делает"><code>TextChanges</code> — высота растёт с текстом.</td></tr>
+<tr><td data-label="Свойство"><code>MaxLength</code></td><td data-label="Что делает">Ограничение длины.</td></tr>
+<tr><td data-label="Свойство"><code>IsReadOnly</code></td><td data-label="Что делает">Только чтение.</td></tr>
+<tr><td data-label="Свойство"><code>Keyboard</code></td><td data-label="Что делает">Тип клавиатуры.</td></tr>
+</tbody></table>
+<h3 id="sub6_7">6.7  Image</h3>
+<p><strong>Определение.</strong> Отображение изображения из ресурсов, файла, URI или потока.</p>
+<p><strong>Где используется.</strong> Логотипы, фото, иллюстрации. Аналог <code>Image.asset</code>/<code>Image.network</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Image Source=&quot;logo.png&quot; Aspect=&quot;AspectFit&quot; HeightRequest=&quot;80&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Source</code></td><td data-label="Что делает"><code>ImageSource</code>: имя ресурса, путь, URI, поток.</td></tr>
+<tr><td data-label="Свойство"><code>Aspect</code></td><td data-label="Что делает"><code>AspectFit</code>, <code>AspectFill</code>, <code>Fill</code>, <code>Center</code>.</td></tr>
+<tr><td data-label="Свойство"><code>IsAnimationPlaying</code></td><td data-label="Что делает">Воспроизведение GIF.</td></tr>
+<tr><td data-label="Свойство"><code>IsLoading</code></td><td data-label="Что делает">Идёт загрузка (только чтение).</td></tr>
+</tbody></table>
+<h3 id="sub6_8">6.8  Border</h3>
+<p><strong>Определение.</strong> Контейнер с рамкой произвольной формы, фоном и тенью вокруг одного дочернего элемента.</p>
+<p><strong>Где используется.</strong> Карточки, чипы, скруглённые блоки. Аналог <code>Container</code> с <code>BoxDecoration</code>/<code>Card</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Border Stroke=&quot;#3A3A3C&quot; StrokeThickness=&quot;1&quot; StrokeShape=&quot;RoundRectangle 12&quot; Padding=&quot;16&quot;&gt;
+    &lt;Label Text=&quot;Карточка&quot; /&gt;
+&lt;/Border&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Content</code></td><td data-label="Что делает">Дочерний элемент.</td></tr>
+<tr><td data-label="Свойство"><code>Stroke</code></td><td data-label="Что делает">Кисть рамки.</td></tr>
+<tr><td data-label="Свойство"><code>StrokeThickness</code></td><td data-label="Что делает">Толщина рамки.</td></tr>
+<tr><td data-label="Свойство"><code>StrokeShape</code></td><td data-label="Что делает"><code>Rectangle</code>, <code>RoundRectangle 12</code>, <code>Ellipse</code>, <code>Path</code>.</td></tr>
+<tr><td data-label="Свойство"><code>StrokeDashArray / StrokeDashOffset</code></td><td data-label="Что делает">Пунктир.</td></tr>
+<tr><td data-label="Свойство"><code>Background / BackgroundColor</code></td><td data-label="Что делает">Фон.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Внутренний отступ.</td></tr>
+<tr><td data-label="Свойство"><code>Shadow</code></td><td data-label="Что делает">Тень (<code>Shadow</code> с Brush, Offset, Radius, Opacity).</td></tr>
+</tbody></table>
+<h3 id="sub6_9">6.9  Frame (устарел)</h3>
+<p><strong>Определение.</strong> Контейнер с рамкой и тенью из Xamarin.Forms. Помечен устаревшим начиная с .NET 9.</p>
+<p><strong>Где используется.</strong> Только старый код; при миграции заменяйте на <code>Border</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>BorderColor</code></td><td data-label="Что делает">Цвет рамки.</td></tr>
+<tr><td data-label="Свойство"><code>CornerRadius</code></td><td data-label="Что делает">Скругление.</td></tr>
+<tr><td data-label="Свойство"><code>HasShadow</code></td><td data-label="Что делает">Тень.</td></tr>
+<tr><td data-label="Свойство"><code>Padding</code></td><td data-label="Что делает">Отступ (по умолчанию 20).</td></tr>
+</tbody></table>
+<h3 id="sub6_10">6.10  BoxView</h3>
+<p><strong>Определение.</strong> Прямоугольник заданного цвета.</p>
+<p><strong>Где используется.</strong> Разделители, цветные плашки, заглушки. Аналог <code>Container(color:)</code>/<code>Divider</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;BoxView HeightRequest=&quot;1&quot; Color=&quot;#3A3A3C&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Color</code></td><td data-label="Что делает">Цвет заливки.</td></tr>
+<tr><td data-label="Свойство"><code>CornerRadius</code></td><td data-label="Что делает">Скругление углов.</td></tr>
+<tr><td data-label="Свойство"><code>WidthRequest / HeightRequest</code></td><td data-label="Что делает">Размеры.</td></tr>
+</tbody></table>
+<h3 id="sub6_11">6.11  CheckBox и Switch</h3>
+<p><strong>Определение.</strong> Переключатели логического значения: флажок и тумблер.</p>
+<p><strong>Где используется.</strong> Согласие с условиями, настройки. Аналог <code>Checkbox</code>/<code>Switch</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Switch IsToggled=&quot;{Binding Notifications}&quot; OnColor=&quot;Green&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>IsChecked (CheckBox)</code></td><td data-label="Что делает">Состояние флажка.</td></tr>
+<tr><td data-label="Свойство"><code>Color (CheckBox)</code></td><td data-label="Что делает">Цвет.</td></tr>
+<tr><td data-label="Свойство"><code>IsToggled (Switch)</code></td><td data-label="Что делает">Состояние тумблера.</td></tr>
+<tr><td data-label="Свойство"><code>OnColor / ThumbColor / OffColor</code></td><td data-label="Что делает">Цвета тумблера (<code>OffColor</code> — .NET 10).</td></tr>
+<tr><td data-label="Свойство"><code>CheckedChanged / Toggled</code></td><td data-label="Что делает">События.</td></tr>
+</tbody></table>
+<h3 id="sub6_12">6.12  Slider и Stepper</h3>
+<p><strong>Определение.</strong> Выбор числа из диапазона: ползунок или кнопки «−/+».</p>
+<p><strong>Где используется.</strong> Громкость, количество, рейтинг.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Minimum / Maximum</code></td><td data-label="Что делает">Диапазон.</td></tr>
+<tr><td data-label="Свойство"><code>Value</code></td><td data-label="Что делает">Значение (TwoWay).</td></tr>
+<tr><td data-label="Свойство"><code>Increment (Stepper)</code></td><td data-label="Что делает">Шаг.</td></tr>
+<tr><td data-label="Свойство">MinimumTrackColor / MaximumTrackColor / ThumbColor</td><td data-label="Что делает">Цвета ползунка.</td></tr>
+<tr><td data-label="Свойство"><code>ValueChanged</code></td><td data-label="Что делает">Событие изменения.</td></tr>
+</tbody></table>
+<h3 id="sub6_13">6.13  ActivityIndicator и ProgressBar</h3>
+<p><strong>Определение.</strong> Индикаторы: бесконечный «спиннер» и полоса прогресса 0..1.</p>
+<p><strong>Где используется.</strong> Загрузка данных, выполнение команды. Аналог <code>CircularProgressIndicator</code>/<code>LinearProgressIndicator</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ActivityIndicator IsRunning=&quot;{Binding LoadCommand.IsRunning}&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>IsRunning (ActivityIndicator)</code></td><td data-label="Что делает">Вращается ли индикатор.</td></tr>
+<tr><td data-label="Свойство"><code>Color</code></td><td data-label="Что делает">Цвет.</td></tr>
+<tr><td data-label="Свойство"><code>Progress (ProgressBar)</code></td><td data-label="Что делает">Значение 0.0…1.0.</td></tr>
+<tr><td data-label="Свойство"><code>ProgressColor</code></td><td data-label="Что делает">Цвет полосы.</td></tr>
+<tr><td data-label="Свойство"><code>ProgressTo()</code></td><td data-label="Что делает">Анимированное изменение.</td></tr>
+</tbody></table>
+<h3 id="sub6_14">6.14  Picker</h3>
+<p><strong>Определение.</strong> Выпадающий список для выбора одного значения.</p>
+<p><strong>Где используется.</strong> Выбор города, категории. Аналог <code>DropdownButton</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Picker Title=&quot;Город&quot; ItemsSource=&quot;{Binding Cities}&quot; SelectedItem=&quot;{Binding City}&quot; ItemDisplayBinding=&quot;{Binding Name}&quot; /&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>ItemsSource</code></td><td data-label="Что делает">Список вариантов.</td></tr>
+<tr><td data-label="Свойство"><code>SelectedItem / SelectedIndex</code></td><td data-label="Что делает">Выбранное значение / индекс.</td></tr>
+<tr><td data-label="Свойство"><code>ItemDisplayBinding</code></td><td data-label="Что делает">Какое свойство показывать.</td></tr>
+<tr><td data-label="Свойство"><code>Title</code></td><td data-label="Что делает">Подсказка.</td></tr>
+<tr><td data-label="Свойство"><code>Open() / Close()</code></td><td data-label="Что делает">(.NET 10) программное открытие.</td></tr>
+</tbody></table>
+<h3 id="sub6_15">6.15  DatePicker и TimePicker</h3>
+<p><strong>Определение.</strong> Выбор даты и времени системным диалогом. В .NET 10 <code>Date</code> и <code>Time</code> — nullable (<code>DateTime?</code>, <code>TimeSpan?</code>).</p>
+<p><strong>Где используется.</strong> Дата рождения, время напоминания. Аналог <code>showDatePicker</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Date / Time</code></td><td data-label="Что делает">Значение (nullable в .NET 10).</td></tr>
+<tr><td data-label="Свойство"><code>MinimumDate / MaximumDate</code></td><td data-label="Что делает">Ограничения диапазона.</td></tr>
+<tr><td data-label="Свойство"><code>Format</code></td><td data-label="Что делает">Формат отображения, например <code>dd.MM.yyyy</code>.</td></tr>
+<tr><td data-label="Свойство"><code>DateSelected / TimeSelected</code></td><td data-label="Что делает">События.</td></tr>
+</tbody></table>
+<h3 id="sub6_16">6.16  SearchBar</h3>
+<p><strong>Определение.</strong> Поле поиска с кнопкой поиска и очистки.</p>
+<p><strong>Где используется.</strong> Фильтрация списков, поиск по API.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>Text / Placeholder</code></td><td data-label="Что делает">Текст и подсказка.</td></tr>
+<tr><td data-label="Свойство"><code>SearchCommand / SearchCommandParameter</code></td><td data-label="Что делает">Команда поиска.</td></tr>
+<tr><td data-label="Свойство"><code>SearchIconColor</code></td><td data-label="Что делает">(.NET 10) цвет иконки.</td></tr>
+<tr><td data-label="Свойство"><code>ReturnType</code></td><td data-label="Что делает">(.NET 10) вид клавиши Enter.</td></tr>
+<tr><td data-label="Свойство"><code>SearchButtonPressed</code></td><td data-label="Что делает">Событие.</td></tr>
+</tbody></table>
+<h2 id="sec7">7. Списки и коллекции</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub7_1">7.1  CollectionView</h3>
+<p><strong>Определение.</strong> Виртуализируемый список/сетка с произвольными шаблонами, выбором, группировкой, пустым состоянием и подгрузкой. Рекомендуемый контрол для списков.</p>
+<p><strong>Где используется.</strong> Любые списки данных. Аналог <code>ListView.builder</code>/<code>GridView.builder</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;CollectionView ItemsSource=&quot;{Binding Items}&quot; SelectionMode=&quot;Single&quot; SelectedItem=&quot;{Binding Selected}&quot;&gt;
+    &lt;CollectionView.ItemTemplate&gt;
+        &lt;DataTemplate x:DataType=&quot;models:Item&quot;&gt;&lt;Label Text=&quot;{Binding Title}&quot; /&gt;&lt;/DataTemplate&gt;
+    &lt;/CollectionView.ItemTemplate&gt;
+&lt;/CollectionView&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>ItemsSource</code></td><td data-label="Что делает">Коллекция данных.</td></tr>
+<tr><td data-label="Свойство"><code>ItemTemplate</code></td><td data-label="Что делает"><code>DataTemplate</code> или <code>DataTemplateSelector</code>.</td></tr>
+<tr><td data-label="Свойство"><code>ItemsLayout</code></td><td data-label="Что делает"><code>VerticalList</code>, <code>HorizontalList</code>, <code>LinearItemsLayout</code>, <code>GridItemsLayout</code> (Span).</td></tr>
+<tr><td data-label="Свойство"><code>SelectionMode</code></td><td data-label="Что делает"><code>None</code>, <code>Single</code>, <code>Multiple</code>.</td></tr>
+<tr><td data-label="Свойство"><code>SelectedItem / SelectedItems</code></td><td data-label="Что делает">Выбор.</td></tr>
+<tr><td data-label="Свойство"><code>SelectionChangedCommand</code></td><td data-label="Что делает">Команда при изменении выбора.</td></tr>
+<tr><td data-label="Свойство"><code>EmptyView / EmptyViewTemplate</code></td><td data-label="Что делает">Пустой список.</td></tr>
+<tr><td data-label="Свойство">Header / Footer (+Template)</td><td data-label="Что делает">Заголовок и подвал.</td></tr>
+<tr><td data-label="Свойство">IsGrouped / GroupHeaderTemplate / GroupFooterTemplate</td><td data-label="Что делает">Группировка.</td></tr>
+<tr><td data-label="Свойство">RemainingItemsThreshold / RemainingItemsThresholdReachedCommand</td><td data-label="Что делает">Бесконечная подгрузка.</td></tr>
+<tr><td data-label="Свойство"><code>ItemSizingStrategy</code></td><td data-label="Что делает"><code>MeasureAllItems</code> / <code>MeasureFirstItem</code>.</td></tr>
+<tr><td data-label="Свойство"><code>ItemsUpdatingScrollMode</code></td><td data-label="Что делает">Поведение прокрутки при добавлении.</td></tr>
+<tr><td data-label="Свойство"><code>ScrollTo()</code></td><td data-label="Что делает">Прокрутка к элементу/индексу.</td></tr>
+</tbody></table>
+<h3 id="sub7_2">7.2  ListView (устарел)</h3>
+<p><strong>Определение.</strong> Список на основе ячеек (<code>Cell</code>) из Xamarin.Forms. В .NET 10 помечен устаревшим вместе с <code>TableView</code> и <code>TextCell</code>/<code>ViewCell</code>/<code>ImageCell</code>/<code>SwitchCell</code>/<code>EntryCell</code>.</p>
+<p><strong>Где используется.</strong> Только поддержка старого кода; для нового — <code>CollectionView</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>ItemsSource / ItemTemplate</code></td><td data-label="Что делает">Данные и шаблон (<code>ViewCell</code>).</td></tr>
+<tr><td data-label="Свойство"><code>HasUnevenRows / RowHeight</code></td><td data-label="Что делает">Высота строк.</td></tr>
+<tr><td data-label="Свойство">IsPullToRefreshEnabled / RefreshCommand / IsRefreshing</td><td data-label="Что делает">Встроенный pull-to-refresh.</td></tr>
+<tr><td data-label="Свойство"><code>SeparatorVisibility / SeparatorColor</code></td><td data-label="Что делает">Разделители.</td></tr>
+<tr><td data-label="Свойство"><code>CachingStrategy</code></td><td data-label="Что делает"><code>RecycleElement</code> и др.</td></tr>
+</tbody></table>
+<h3 id="sub7_3">7.3  ItemsSource</h3>
+<p><strong>Определение.</strong> Свойство списочных контролов — коллекция данных, по которой строятся элементы.</p>
+<p><strong>Где используется.</strong> <code>CollectionView</code>, <code>CarouselView</code>, <code>Picker</code>, <code>BindableLayout.ItemsSource</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;CollectionView ItemsSource=&quot;{Binding Items}&quot; /&gt;</code></pre></figure>
+<h3 id="sub7_4">7.4  DataTemplate и ItemTemplate</h3>
+<p><strong>Определение.</strong> <code>DataTemplate</code> — шаблон визуального представления одного элемента данных; <code>ItemTemplate</code> — свойство, куда он передаётся.</p>
+<p><strong>Где используется.</strong> Списки, карусели, <code>ShellContent.ContentTemplate</code> (ленивое создание страниц).</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;DataTemplate x:DataType=&quot;models:Item&quot;&gt;
+    &lt;Grid ColumnDefinitions=&quot;*,Auto&quot;&gt;&lt;Label Text=&quot;{Binding Title}&quot; /&gt;&lt;Label Grid.Column=&quot;1&quot; Text=&quot;{Binding Price}&quot; /&gt;&lt;/Grid&gt;
+&lt;/DataTemplate&gt;</code></pre></figure>
+<h3 id="sub7_5">7.5  DataTemplateSelector</h3>
+<p><strong>Определение.</strong> Класс, выбирающий <code>DataTemplate</code> для каждого элемента во время выполнения (<code>OnSelectTemplate</code>).</p>
+<p><strong>Где используется.</strong> Чаты (входящие/исходящие), ленты с разными типами карточек.</p>
+<figure><figcaption>C#</figcaption><pre><code>public class MsgSelector : DataTemplateSelector
+{
+    public DataTemplate? Mine { get; set; }  public DataTemplate? Other { get; set; }
+    protected override DataTemplate OnSelectTemplate(object item, BindableObject c)
+        =&gt; ((Message)item).IsMine ? Mine! : Other!;
+}</code></pre></figure>
+<h3 id="sub7_6">7.6  EmptyView</h3>
+<p><strong>Определение.</strong> Содержимое, показываемое <code>CollectionView</code>, когда <code>ItemsSource</code> пуст или <code>null</code>.</p>
+<p><strong>Где используется.</strong> Сообщения «Ничего не найдено», заглушки с кнопкой «Обновить».</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;CollectionView.EmptyView&gt;&lt;Label Text=&quot;Список пуст&quot; HorizontalOptions=&quot;Center&quot; /&gt;&lt;/CollectionView.EmptyView&gt;</code></pre></figure>
+<h3 id="sub7_7">7.7  RefreshView</h3>
+<p><strong>Определение.</strong> Контейнер, добавляющий жест «потянуть для обновления» к прокручиваемому содержимому.</p>
+<p><strong>Где используется.</strong> Обёртка <code>CollectionView</code>/<code>ScrollView</code>. Аналог <code>RefreshIndicator</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;RefreshView IsRefreshing=&quot;{Binding IsRefreshing}&quot; Command=&quot;{Binding RefreshCommand}&quot;&gt;
+    &lt;CollectionView … /&gt;
+&lt;/RefreshView&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>IsRefreshing</code></td><td data-label="Что делает">Показан ли индикатор (TwoWay).</td></tr>
+<tr><td data-label="Свойство"><code>Command / CommandParameter</code></td><td data-label="Что делает">Команда обновления.</td></tr>
+<tr><td data-label="Свойство"><code>RefreshColor</code></td><td data-label="Что делает">Цвет индикатора.</td></tr>
+<tr><td data-label="Свойство"><code>IsRefreshEnabled</code></td><td data-label="Что делает">(.NET 10) разрешён ли жест, независимо от <code>IsEnabled</code>.</td></tr>
+</tbody></table>
+<h3 id="sub7_8">7.8  SwipeView</h3>
+<p><strong>Определение.</strong> Контейнер, открывающий действия при свайпе элемента влево/вправо/вверх/вниз.</p>
+<p><strong>Где используется.</strong> Удаление, архивирование в строках списка. Аналог <code>Dismissible</code>/<code>Slidable</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;SwipeView&gt;&lt;SwipeView.RightItems&gt;&lt;SwipeItems&gt;
+    &lt;SwipeItem Text=&quot;Удалить&quot; BackgroundColor=&quot;Red&quot; Command=&quot;…&quot; /&gt;
+&lt;/SwipeItems&gt;&lt;/SwipeView.RightItems&gt; … &lt;/SwipeView&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство">LeftItems / RightItems / TopItems / BottomItems</td><td data-label="Что делает">Наборы <code>SwipeItem</code>/<code>SwipeItemView</code>.</td></tr>
+<tr><td data-label="Свойство"><code>SwipeItems.Mode</code></td><td data-label="Что делает"><code>Reveal</code> (показать) / <code>Execute</code> (выполнить сразу).</td></tr>
+<tr><td data-label="Свойство"><code>Threshold</code></td><td data-label="Что делает">Дистанция срабатывания.</td></tr>
+<tr><td data-label="Свойство"><code>Open() / Close()</code></td><td data-label="Что делает">Программно.</td></tr>
+</tbody></table>
+<h3 id="sub7_9">7.9  CarouselView и IndicatorView</h3>
+<p><strong>Определение.</strong> Горизонтально пролистываемая лента элементов с «защёлкиванием»; <code>IndicatorView</code> показывает точки-позиции.</p>
+<p><strong>Где используется.</strong> Онбординг, галереи. Аналог <code>PageView</code>.</p>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>ItemsSource / ItemTemplate</code></td><td data-label="Что делает">Данные и шаблон.</td></tr>
+<tr><td data-label="Свойство"><code>Position / CurrentItem</code></td><td data-label="Что делает">Текущий элемент.</td></tr>
+<tr><td data-label="Свойство"><code>Loop</code></td><td data-label="Что делает">Зацикливание.</td></tr>
+<tr><td data-label="Свойство"><code>PeekAreaInsets</code></td><td data-label="Что делает">Видимая часть соседних элементов.</td></tr>
+<tr><td data-label="Свойство"><code>IndicatorView</code></td><td data-label="Что делает">Связанный индикатор.</td></tr>
+</tbody></table>
+<h3 id="sub7_10">7.10  BindableLayout</h3>
+<p><strong>Определение.</strong> Присоединённые свойства, превращающие любой <code>Layout</code> в список по <code>ItemsSource</code> + <code>ItemTemplate</code> (без виртуализации).</p>
+<p><strong>Где используется.</strong> Короткие наборы: теги в <code>FlexLayout</code>, 3–10 пунктов в стеке.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;HorizontalStackLayout BindableLayout.ItemsSource=&quot;{Binding Tags}&quot;&gt;
+    &lt;BindableLayout.ItemTemplate&gt;&lt;DataTemplate x:DataType=&quot;x:String&quot;&gt;&lt;Label Text=&quot;{Binding .}&quot; /&gt;&lt;/DataTemplate&gt;&lt;/BindableLayout.ItemTemplate&gt;
+&lt;/HorizontalStackLayout&gt;</code></pre></figure>
+<h2 id="sec8">8. Навигация</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub8_1">8.1  Shell</h3>
+<p><strong>Определение.</strong> Корневая навигационная оболочка: иерархия вкладок и бокового меню, маршрутизация по URI, панель поиска.</p>
+<p><strong>Где используется.</strong> <code>AppShell.xaml</code> — стандартный корень MAUI-приложения. Аналог <code>MaterialApp</code> + <code>GoRouter</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Shell FlyoutBehavior=&quot;Disabled&quot;&gt;
+    &lt;TabBar&gt;&lt;ShellContent Title=&quot;Главная&quot; ContentTemplate=&quot;{DataTemplate views:MainPage}&quot; Route=&quot;main&quot; /&gt;&lt;/TabBar&gt;
+&lt;/Shell&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>FlyoutBehavior</code></td><td data-label="Что делает"><code>Disabled</code>, <code>Flyout</code>, <code>Locked</code>.</td></tr>
+<tr><td data-label="Свойство"><code>CurrentItem / CurrentState</code></td><td data-label="Что делает">Текущий раздел и маршрут.</td></tr>
+<tr><td data-label="Свойство"><code>FlyoutHeader / FlyoutFooter</code></td><td data-label="Что делает">Шапка/подвал меню.</td></tr>
+<tr><td data-label="Свойство"><code>Shell.Current</code></td><td data-label="Что делает">Текущий экземпляр (статическое).</td></tr>
+<tr><td data-label="Свойство"><code>GoToAsync()</code></td><td data-label="Что делает">Навигация по маршруту.</td></tr>
+<tr><td data-label="Свойство"><code>Navigating / Navigated</code></td><td data-label="Что делает">События навигации.</td></tr>
+<tr><td data-label="Свойство">Shell.TabBarBackgroundColor / Shell.ForegroundColor…</td><td data-label="Что делает">Оформление (присоединённые).</td></tr>
+<tr><td data-label="Свойство"><code>Shell.NavBarVisibilityAnimationEnabled</code></td><td data-label="Что делает">(.NET 10) анимация скрытия навбара.</td></tr>
+</tbody></table>
+<h3 id="sub8_2">8.2  ShellContent</h3>
+<p><strong>Определение.</strong> Элемент Shell, содержащий одну страницу. <code>ContentTemplate</code> создаёт страницу лениво (и через DI).</p>
+<p><strong>Где используется.</strong> Пункты <code>TabBar</code>, <code>Tab</code>, <code>FlyoutItem</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ShellContent Title=&quot;Профиль&quot; Icon=&quot;user.png&quot; Route=&quot;profile&quot; ContentTemplate=&quot;{DataTemplate views:ProfilePage}&quot; /&gt;</code></pre></figure>
+<h3 id="sub8_3">8.3  TabBar, Tab, FlyoutItem</h3>
+<p><strong>Определение.</strong> <code>TabBar</code> — нижние вкладки без меню; <code>Tab</code> — вкладка (несколько <code>ShellContent</code> внутри → верхние вкладки); <code>FlyoutItem</code> — пункт бокового меню.</p>
+<p><strong>Где используется.</strong> Построение структуры приложения в <code>AppShell.xaml</code>. Аналог <code>BottomNavigationBar</code>/<code>Drawer</code>.</p>
+<h3 id="sub8_4">8.4  Маршрут (Route) и Routing.RegisterRoute</h3>
+<p><strong>Определение.</strong> Имя сегмента для URI-навигации. Страницы вне визуальной иерархии Shell регистрируются методом <code>Routing.RegisterRoute(имя, тип)</code>.</p>
+<p><strong>Где используется.</strong> Страницы деталей, редактирования, настроек, открываемые из других экранов.</p>
+<figure><figcaption>C#</figcaption><pre><code>Routing.RegisterRoute(nameof(DetailsPage), typeof(DetailsPage));
+await Shell.Current.GoToAsync(nameof(DetailsPage));</code></pre></figure>
+<h3 id="sub8_5">8.5  GoToAsync</h3>
+<p><strong>Определение.</strong> Метод <code>Shell</code> для навигации по маршруту: относительному (<code>details</code>), абсолютному (<code>//main</code>), назад (<code>..</code>), с параметрами.</p>
+<p><strong>Где используется.</strong> Все переходы в Shell-приложении.</p>
+<figure><figcaption>C#</figcaption><pre><code>await Shell.Current.GoToAsync(&quot;details?id=5&quot;);
+await Shell.Current.GoToAsync(&quot;..&quot;);
+await Shell.Current.GoToAsync(&quot;//main/settings&quot;);</code></pre></figure>
+<h3 id="sub8_6">8.6  QueryProperty и IQueryAttributable</h3>
+<p><strong>Определение.</strong> Способы получить параметры навигации: атрибут <code>[QueryProperty(nameof(Prop), &quot;key&quot;)]</code> или интерфейс с методом <code>ApplyQueryAttributes(IDictionary&lt;string, object&gt;)</code>.</p>
+<p><strong>Где используется.</strong> Передача id или объекта в страницу деталей. <code>IQueryAttributable</code> предпочтительнее (без рефлексии, безопасно для trimming).</p>
+<figure><figcaption>C#</figcaption><pre><code>public void ApplyQueryAttributes(IDictionary&lt;string, object&gt; q)
+{
+    if (q.TryGetValue(&quot;Item&quot;, out var v)) Item = (Item)v;
+}</code></pre></figure>
+<h3 id="sub8_7">8.7  ShellNavigationQueryParameters</h3>
+<p><strong>Определение.</strong> Словарь параметров навигации «одноразового» использования: после перехода очищается и не передаётся повторно при возврате назад.</p>
+<p><strong>Где используется.</strong> Передача объектов, которые не должны переприменяться при <code>GoToAsync(&quot;..&quot;)</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>await Shell.Current.GoToAsync(&quot;details&quot;, new ShellNavigationQueryParameters { { &quot;Item&quot;, item } });</code></pre></figure>
+<h3 id="sub8_8">8.8  NavigationPage и INavigation</h3>
+<p><strong>Определение.</strong> <code>NavigationPage</code> — стек страниц без Shell; <code>INavigation</code> (свойство <code>Navigation</code> у страницы) — методы <code>PushAsync</code>, <code>PopAsync</code>, <code>PushModalAsync</code>, <code>PopToRootAsync</code>.</p>
+<p><strong>Где используется.</strong> Приложения без Shell, модальные окна поверх Shell.</p>
+<figure><figcaption>C#</figcaption><pre><code>await Navigation.PushAsync(new DetailsPage(item));
+await Navigation.PushModalAsync(new LoginPage());</code></pre></figure>
+<h3 id="sub8_9">8.9  Модальная страница</h3>
+<p><strong>Определение.</strong> Страница, показываемая поверх текущего стека и требующая явного закрытия.</p>
+<p><strong>Где используется.</strong> Вход, выбор, мастер-формы. В Shell — <code>Shell.PresentationMode=&quot;Modal&quot;</code>, без Shell — <code>PushModalAsync</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ContentPage Shell.PresentationMode=&quot;ModalAnimated&quot;&gt; … &lt;/ContentPage&gt;</code></pre></figure>
+<h2 id="sec9">9. Стили, ресурсы и темы</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub9_1">9.1  ResourceDictionary</h3>
+<p><strong>Определение.</strong> Словарь именованных ресурсов (цвета, стили, конвертеры, шаблоны). Бывает на уровне элемента, страницы и приложения; объединяется через <code>MergedDictionaries</code>.</p>
+<p><strong>Где используется.</strong> <code>App.xaml</code>, <code>Resources/Styles/Colors.xaml</code> и <code>Styles.xaml</code>, <code>ContentPage.Resources</code>.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;ResourceDictionary.MergedDictionaries&gt;
+    &lt;ResourceDictionary Source=&quot;Resources/Styles/Colors.xaml&quot; /&gt;
+&lt;/ResourceDictionary.MergedDictionaries&gt;</code></pre></figure>
+<h3 id="sub9_2">9.2  StaticResource и DynamicResource</h3>
+<p><strong>Определение.</strong> <code>StaticResource</code> берёт ресурс один раз при загрузке; <code>DynamicResource</code> подписывается на ключ и обновляется при замене ресурса.</p>
+<p><strong>Где используется.</strong> <code>Static</code> — по умолчанию (быстрее); <code>Dynamic</code> — переключаемые темы, размер шрифта в рантайме.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label TextColor=&quot;{StaticResource Primary}&quot; BackgroundColor=&quot;{DynamicResource PageBg}&quot; /&gt;</code></pre></figure>
+<h3 id="sub9_3">9.3  Style</h3>
+<p><strong>Определение.</strong> Набор <code>Setter</code> для свойств контролов определённого типа (<code>TargetType</code>).</p>
+<p><strong>Где используется.</strong> Единое оформление кнопок, заголовков, полей. Аналог <code>ThemeData</code>/<code>TextStyle</code> во Flutter.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Style x:Key=&quot;Headline&quot; TargetType=&quot;Label&quot;&gt;
+    &lt;Setter Property=&quot;FontSize&quot; Value=&quot;28&quot; /&gt;
+    &lt;Setter Property=&quot;FontAttributes&quot; Value=&quot;Bold&quot; /&gt;
+&lt;/Style&gt;</code></pre></figure>
+<table><thead><tr><th scope="col"><strong>Свойство</strong></th><th scope="col"><strong>Что делает</strong></th></tr></thead><tbody>
+<tr><td data-label="Свойство"><code>TargetType</code></td><td data-label="Что делает">Тип контрола.</td></tr>
+<tr><td data-label="Свойство"><code>x:Key</code></td><td data-label="Что делает">Есть — явный стиль; нет — неявный (ко всем).</td></tr>
+<tr><td data-label="Свойство"><code>BasedOn</code></td><td data-label="Что делает">Наследование от другого стиля.</td></tr>
+<tr><td data-label="Свойство"><code>ApplyToDerivedTypes</code></td><td data-label="Что делает">Применять и к наследникам типа.</td></tr>
+<tr><td data-label="Свойство"><code>Class</code></td><td data-label="Что делает">Имя класса стиля для <code>StyleClass</code>.</td></tr>
+<tr><td data-label="Свойство"><code>Setters</code></td><td data-label="Что делает">Список <code>Setter Property/Value</code>.</td></tr>
+<tr><td data-label="Свойство"><code>Triggers / Behaviors</code></td><td data-label="Что делает">Триггеры и поведения внутри стиля.</td></tr>
+</tbody></table>
+<h3 id="sub9_4">9.4  Неявный и явный стиль</h3>
+<p><strong>Определение.</strong> Неявный — без <code>x:Key</code>, применяется ко всем элементам <code>TargetType</code> в области видимости; явный — с <code>x:Key</code>, применяется через <code>Style=&quot;{StaticResource Key}&quot;</code>.</p>
+<p><strong>Где используется.</strong> Неявные — базовое оформление в <code>Styles.xaml</code>; явные — варианты (Headline, PrimaryButton).</p>
+<h3 id="sub9_5">9.5  VisualStateManager</h3>
+<p><strong>Определение.</strong> Механизм визуальных состояний (<code>Normal</code>, <code>Disabled</code>, <code>Focused</code>, <code>Pressed</code>, <code>PointerOver</code>, <code>Selected</code> и свои) с набором <code>Setter</code> для каждого.</p>
+<p><strong>Где используется.</strong> Оформление нажатых/выбранных/недоступных элементов, адаптивная раскладка с <code>AdaptiveTrigger</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>VisualStateManager.GoToState(entry, &quot;Invalid&quot;);</code></pre></figure>
+<h3 id="sub9_6">9.6  AppThemeBinding</h3>
+<p><strong>Определение.</strong> Разметочное расширение значения для светлой (<code>Light</code>) и тёмной (<code>Dark</code>) темы системы; <code>Application.Current.UserAppTheme</code> позволяет задать тему принудительно.</p>
+<p><strong>Где используется.</strong> Цвета фона и текста, картинки под тему.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Label TextColor=&quot;{AppThemeBinding Light=Black, Dark=White}&quot; /&gt;</code></pre></figure>
+<h3 id="sub9_7">9.7  Trigger, DataTrigger, MultiTrigger, EventTrigger</h3>
+<p><strong>Определение.</strong> Декларативное изменение свойств при условии: значение своего свойства (<code>Trigger</code>), привязки (<code>DataTrigger</code>), набора условий (<code>MultiTrigger</code>) или событие (<code>EventTrigger</code>).</p>
+<p><strong>Где используется.</strong> Подсветка фокуса, блокировка кнопки при пустом поле — без code-behind.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;DataTrigger TargetType=&quot;Button&quot; Binding=&quot;{Binding IsValid}&quot; Value=&quot;False&quot;&gt;
+    &lt;Setter Property=&quot;IsEnabled&quot; Value=&quot;False&quot; /&gt;
+&lt;/DataTrigger&gt;</code></pre></figure>
+<h3 id="sub9_8">9.8  IValueConverter</h3>
+<p><strong>Определение.</strong> Интерфейс преобразования значения при привязке: <code>Convert</code> (источник → UI) и <code>ConvertBack</code> (UI → источник).</p>
+<p><strong>Где используется.</strong> bool → цвет, число → текст, инверсия bool. Готовые конвертеры — в CommunityToolkit.Maui (<code>InvertedBoolConverter</code>, <code>IsStringNullOrEmptyConverter</code>…).</p>
+<figure><figcaption>C#</figcaption><pre><code>public class BoolToColor : IValueConverter
+{
+    public object? Convert(object? v, Type t, object? p, CultureInfo c) =&gt; v is true ? Colors.Green : Colors.Red;
+    public object? ConvertBack(object? v, Type t, object? p, CultureInfo c) =&gt; throw new NotSupportedException();
+}</code></pre></figure>
+<h3 id="sub9_9">9.9  Behavior</h3>
+<p><strong>Определение.</strong> Класс <code>Behavior&lt;T&gt;</code>, добавляющий элементу поведение через <code>OnAttachedTo</code>/<code>OnDetachingFrom</code> без наследования от контрола.</p>
+<p><strong>Где используется.</strong> Валидация ввода, маски, <code>EventToCommandBehavior</code> (событие → команда) из CommunityToolkit.Maui.</p>
+<figure><figcaption>XAML</figcaption><pre><code>&lt;Entry&gt;&lt;Entry.Behaviors&gt;&lt;toolkit:EmailValidationBehavior /&gt;&lt;/Entry.Behaviors&gt;&lt;/Entry&gt;</code></pre></figure>
+<h2 id="sec10">10. Асинхронность</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub10_1">10.1  Task и Task&lt;T&gt;</h3>
+<p><strong>Определение.</strong> Объект, представляющий асинхронную операцию без результата (<code>Task</code>) или с результатом (<code>Task&lt;T&gt;</code>).</p>
+<p><strong>Где используется.</strong> Возвращаемый тип всех асинхронных методов сервисов и команд. Аналог <code>Future&lt;void&gt;</code>/<code>Future&lt;T&gt;</code> в Dart.</p>
+<figure><figcaption>C#</figcaption><pre><code>public Task SaveAsync(Item i) =&gt; _db.InsertAsync(i);
+public async Task&lt;int&gt; CountAsync() =&gt; (await _db.GetAllAsync()).Count;</code></pre></figure>
+<h3 id="sub10_2">10.2  ValueTask&lt;T&gt;</h3>
+<p><strong>Определение.</strong> Облегчённая альтернатива <code>Task&lt;T&gt;</code>, не выделяющая память, если результат часто готов синхронно (например, из кеша).</p>
+<p><strong>Где используется.</strong> Горячие пути с кешированием; ожидать <code>ValueTask</code> можно только один раз.</p>
+<figure><figcaption>C#</figcaption><pre><code>public ValueTask&lt;Item?&gt; GetAsync(int id)
+    =&gt; _cache.TryGetValue(id, out var i) ? ValueTask.FromResult&lt;Item?&gt;(i) : new(LoadAsync(id));</code></pre></figure>
+<h3 id="sub10_3">10.3  async void</h3>
+<p><strong>Определение.</strong> Асинхронный метод без <code>Task</code>: вызывающий не может его ожидать, а исключение из него роняет приложение.</p>
+<p><strong>Где используется.</strong> Допустим <strong>только</strong> для обработчиков событий (<code>OnClicked</code>, <code>OnAppearing</code>). Во всех остальных случаях — <code>async Task</code>.</p>
+<h3 id="sub10_4">10.4  CancellationToken</h3>
+<p><strong>Определение.</strong> Токен кооперативной отмены; создаётся <code>CancellationTokenSource</code>, передаётся по цепочке вызовов, проверяется методами .NET.</p>
+<p><strong>Где используется.</strong> Отмена поиска при новом вводе, таймауты, уход со страницы, <code>[RelayCommand]</code> с <code>IncludeCancelCommand</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+await _api.GetItemsAsync(cts.Token);
+cts.Cancel();   // → OperationCanceledException</code></pre></figure>
+<h3 id="sub10_5">10.5  ConfigureAwait</h3>
+<p><strong>Определение.</strong> <code>ConfigureAwait(false)</code> разрешает продолжению после <code>await</code> выполниться в любом потоке, не возвращаясь в UI-контекст.</p>
+<p><strong>Где используется.</strong> Библиотечный и сервисный код без обращения к UI. Во ViewModel и code-behind не используется.</p>
+<figure><figcaption>C#</figcaption><pre><code>var json = await _http.GetStringAsync(url).ConfigureAwait(false);</code></pre></figure>
+<h3 id="sub10_6">10.6  Task.WhenAll и Task.WhenAny</h3>
+<p><strong>Определение.</strong> <code>WhenAll</code> ожидает завершения всех задач; <code>WhenAny</code> — первой завершившейся.</p>
+<p><strong>Где используется.</strong> Параллельная загрузка нескольких источников; таймаут через <code>WhenAny</code> с <code>Task.Delay</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>await Task.WhenAll(LoadUsersAsync(), LoadOrdersAsync());</code></pre></figure>
+<h3 id="sub10_7">10.7  Task.Run</h3>
+<p><strong>Определение.</strong> Выполняет делегат в пуле потоков и возвращает <code>Task</code>.</p>
+<p><strong>Где используется.</strong> Тяжёлые вычисления (хеширование, парсинг больших файлов), чтобы не блокировать UI. Для ввода-вывода не нужен — там уже есть async-API.</p>
+<figure><figcaption>C#</figcaption><pre><code>var hash = await Task.Run(() =&gt; ComputeHash(bytes));</code></pre></figure>
+<h3 id="sub10_8">10.8  MainThread</h3>
+<p><strong>Определение.</strong> Класс MAUI для работы с UI-потоком: <code>IsMainThread</code>, <code>BeginInvokeOnMainThread</code>, <code>InvokeOnMainThreadAsync</code>.</p>
+<p><strong>Где используется.</strong> Обновление UI из фоновых потоков, колбэков датчиков, таймеров.</p>
+<figure><figcaption>C#</figcaption><pre><code>MainThread.BeginInvokeOnMainThread(() =&gt; Status = &quot;Готово&quot;);</code></pre></figure>
+<h3 id="sub10_9">10.9  IAsyncEnumerable&lt;T&gt;</h3>
+<p><strong>Определение.</strong> Асинхронная последовательность, перебираемая <code>await foreach</code>; источник возвращает элементы <code>yield return</code> по мере готовности.</p>
+<p><strong>Где используется.</strong> Потоковое чтение файлов, постраничная загрузка из API. Аналог <code>Stream&lt;T&gt;</code> + <code>await for</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>await foreach (var page in _api.GetPagesAsync(ct)) Items.AddRange(page);</code></pre></figure>
+<h3 id="sub10_10">10.10  Deadlock (взаимоблокировка)</h3>
+<p><strong>Определение.</strong> Ситуация, когда UI-поток синхронно ждёт задачу (<code>.Result</code>, <code>.Wait()</code>), а задача ждёт освобождения UI-потока для продолжения.</p>
+<p><strong>Где используется.</strong> Типичная ошибка при вызове async-кода из синхронного. Лечение — <code>await</code> на всём пути вызовов («async all the way»).</p>
+<h2 id="sec11">11. LINQ-операторы</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub11_1">11.1  LINQ</h3>
+<p><strong>Определение.</strong> Language Integrated Query — набор методов-расширений и синтаксис запросов для фильтрации, преобразования, группировки и агрегации последовательностей.</p>
+<p><strong>Где используется.</strong> Обработка коллекций во ViewModel и сервисах, запросы к SQLite/EF Core. Шире, чем методы <code>Iterable</code> в Dart.</p>
+<figure><figcaption>C#</figcaption><pre><code>var cheap = from p in products where p.Price &lt; 100 orderby p.Name select p.Name;</code></pre></figure>
+<h3 id="sub11_2">11.2  Where</h3>
+<p><strong>Определение.</strong> Фильтрация по условию. Аналог <code>where</code> в Dart.</p>
+<p><strong>Где используется.</strong> Поиск, фильтры списков.</p>
+<figure><figcaption>C#</figcaption><pre><code>var active = todos.Where(t =&gt; !t.Done);</code></pre></figure>
+<h3 id="sub11_3">11.3  Select и SelectMany</h3>
+<p><strong>Определение.</strong> <code>Select</code> — преобразование каждого элемента (аналог <code>map</code>); <code>SelectMany</code> — преобразование в последовательности и их объединение в одну (аналог <code>expand</code>).</p>
+<p><strong>Где используется.</strong> Модели → ViewModel элементов, извлечение полей, «распрямление» вложенных списков.</p>
+<figure><figcaption>C#</figcaption><pre><code>var titles = items.Select(i =&gt; i.Title);
+var allTags = posts.SelectMany(p =&gt; p.Tags);</code></pre></figure>
+<h3 id="sub11_4">11.4  OrderBy, ThenBy, OrderByDescending</h3>
+<p><strong>Определение.</strong> Сортировка по ключу; <code>ThenBy</code> — дополнительный ключ; <code>Order()</code> (.NET 7+) — по самому элементу.</p>
+<p><strong>Где используется.</strong> Сортировка списков по полю, выбранному пользователем.</p>
+<figure><figcaption>C#</figcaption><pre><code>var sorted = items.OrderBy(i =&gt; i.Category).ThenByDescending(i =&gt; i.Price);</code></pre></figure>
+<h3 id="sub11_5">11.5  GroupBy, CountBy, AggregateBy</h3>
+<p><strong>Определение.</strong> <code>GroupBy</code> — группы по ключу (<code>IGrouping&lt;TKey, T&gt;</code>); <code>CountBy</code>/<code>AggregateBy</code> (.NET 9) — подсчёт/агрегат по ключу без создания групп.</p>
+<p><strong>Где используется.</strong> Группированные <code>CollectionView</code>, статистика по категориям.</p>
+<figure><figcaption>C#</figcaption><pre><code>var groups = items.GroupBy(i =&gt; i.Category);
+var counts = items.CountBy(i =&gt; i.Category);   // KeyValuePair&lt;string, int&gt;</code></pre></figure>
+<h3 id="sub11_6">11.6  First, FirstOrDefault, Single, Last</h3>
+<p><strong>Определение.</strong> Первый элемент (исключение, если нет) / первый или <code>default</code> / единственный (исключение, если 0 или &gt;1) / последний.</p>
+<p><strong>Где используется.</strong> Поиск элемента по id, выбор первого подходящего.</p>
+<figure><figcaption>C#</figcaption><pre><code>var item = items.FirstOrDefault(i =&gt; i.Id == id);   // null, если не найден</code></pre></figure>
+<h3 id="sub11_7">11.7  Any, All, Contains, Count</h3>
+<p><strong>Определение.</strong> Проверки: есть ли подходящие / все ли подходят / содержится ли элемент / количество.</p>
+<p><strong>Где используется.</strong> Валидация, флаги <code>IsEmpty</code>, <code>HasErrors</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>bool hasDebt = orders.Any(o =&gt; o.Balance &lt; 0);</code></pre></figure>
+<h3 id="sub11_8">11.8  Sum, Min, Max, Average, MinBy, MaxBy, Aggregate</h3>
+<p><strong>Определение.</strong> Агрегаты по последовательности; <code>MinBy</code>/<code>MaxBy</code> возвращают сам элемент; <code>Aggregate</code> — свёртка (аналог <code>fold</code>/<code>reduce</code>).</p>
+<p><strong>Где используется.</strong> Итоги корзины, статистика, поиск самого дешёвого товара.</p>
+<figure><figcaption>C#</figcaption><pre><code>decimal total = cart.Sum(c =&gt; c.Price * c.Qty);
+var cheapest = products.MinBy(p =&gt; p.Price);</code></pre></figure>
+<h3 id="sub11_9">11.9  Distinct, DistinctBy</h3>
+<p><strong>Определение.</strong> Удаление дубликатов по значению / по ключу.</p>
+<p><strong>Где используется.</strong> Уникальные категории, теги, отбор уникальных объектов по id.</p>
+<figure><figcaption>C#</figcaption><pre><code>var cities = users.Select(u =&gt; u.City).Distinct();</code></pre></figure>
+<h3 id="sub11_10">11.10  Skip, Take, Chunk</h3>
+<p><strong>Определение.</strong> Пропустить N / взять N элементов; <code>Chunk(n)</code> — разбить на массивы по n.</p>
+<p><strong>Где используется.</strong> Пагинация, пакетная отправка на сервер.</p>
+<figure><figcaption>C#</figcaption><pre><code>var page = items.Skip(pageIndex * 20).Take(20);</code></pre></figure>
+<h3 id="sub11_11">11.11  Join, LeftJoin</h3>
+<p><strong>Определение.</strong> Соединение двух последовательностей по ключу: внутреннее (<code>Join</code>) и левое внешнее (<code>LeftJoin</code>, .NET 10).</p>
+<p><strong>Где используется.</strong> Сопоставление заказов и покупателей, справочников.</p>
+<figure><figcaption>C#</figcaption><pre><code>var rows = orders.LeftJoin(customers, o =&gt; o.CustomerId, c =&gt; c.Id, (o, c) =&gt; new { o.Id, Name = c?.Name });</code></pre></figure>
+<h3 id="sub11_12">11.12  ToList, ToArray, ToDictionary, ToHashSet</h3>
+<p><strong>Определение.</strong> Материализация: выполнить запрос и сохранить результат в коллекцию.</p>
+<p><strong>Где используется.</strong> Фиксация результата перед многократным использованием, поиск по ключу.</p>
+<figure><figcaption>C#</figcaption><pre><code>var byId = items.ToDictionary(i =&gt; i.Id);</code></pre></figure>
+<h3 id="sub11_13">11.13  Отложенное выполнение</h3>
+<p><strong>Определение.</strong> Большинство операторов LINQ ленивые: запрос выполняется при переборе, а не при объявлении; повторный перебор выполняет его снова.</p>
+<p><strong>Где используется.</strong> Важно при работе с изменяемыми коллекциями и дорогими предикатами — материализуйте результат через <code>ToList()</code>.</p>
+<h3 id="sub11_14">11.14  IEnumerable&lt;T&gt; и IQueryable&lt;T&gt;</h3>
+<p><strong>Определение.</strong> <code>IEnumerable</code> — перебор в памяти (LINQ to Objects); <code>IQueryable</code> — дерево выражений, которое провайдер переводит в запрос (SQL).</p>
+<p><strong>Где используется.</strong> Коллекции в памяти vs запросы к БД через EF Core / sqlite-net (<code>Table&lt;T&gt;().Where(...)</code>).</p>
+<h2 id="sec12">12. Работа с данными и сетью</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub12_1">12.1  HttpClient</h3>
+<p><strong>Определение.</strong> Клиент HTTP: <code>GetAsync</code>, <code>PostAsync</code>, <code>SendAsync</code>, расширения <code>GetFromJsonAsync</code>/<code>PostAsJsonAsync</code>. Должен переиспользоваться.</p>
+<p><strong>Где используется.</strong> Обращение к REST API. Аналог пакета <code>http</code>/<code>dio</code> во Flutter.</p>
+<figure><figcaption>C#</figcaption><pre><code>var items = await _http.GetFromJsonAsync&lt;List&lt;Item&gt;&gt;(&quot;api/items&quot;, ct);</code></pre></figure>
+<h3 id="sub12_2">12.2  IHttpClientFactory</h3>
+<p><strong>Определение.</strong> Фабрика <code>HttpClient</code> (пакет <code>Microsoft.Extensions.Http</code>), управляющая пулом обработчиков и конфигурацией клиентов.</p>
+<p><strong>Где используется.</strong> Регистрация типизированных клиентов в <code>MauiProgram</code>: <code>AddHttpClient&lt;IApiService, ApiService&gt;()</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>builder.Services.AddHttpClient&lt;IApiService, ApiService&gt;(c =&gt; c.BaseAddress = new(&quot;https://api.example.com/&quot;));</code></pre></figure>
+<h3 id="sub12_3">12.3  JsonSerializer (System.Text.Json)</h3>
+<p><strong>Определение.</strong> Встроенный сериализатор JSON: <code>Serialize</code>, <code>Deserialize&lt;T&gt;</code>, настройки <code>JsonSerializerOptions</code>, атрибуты <code>[JsonPropertyName]</code>, <code>[JsonIgnore]</code>.</p>
+<p><strong>Где используется.</strong> Разбор ответов API, сохранение кеша в файлы. Аналог <code>jsonDecode</code> + <code>json_serializable</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var dto = JsonSerializer.Deserialize&lt;WeatherDto&gt;(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });</code></pre></figure>
+<h3 id="sub12_4">12.4  JsonSerializerContext</h3>
+<p><strong>Определение.</strong> Сгенерированный компилятором контекст сериализации (source generation) — работает без рефлексии.</p>
+<p><strong>Где используется.</strong> Рекомендуется для iOS/Android с trimming/AOT.</p>
+<figure><figcaption>C#</figcaption><pre><code>[JsonSerializable(typeof(List&lt;Item&gt;))]
+internal partial class AppJsonContext : JsonSerializerContext { }</code></pre></figure>
+<h3 id="sub12_5">12.5  DTO</h3>
+<p><strong>Определение.</strong> Data Transfer Object — простой класс/<code>record</code> для передачи данных между слоями или по сети, без логики.</p>
+<p><strong>Где используется.</strong> Модели ответов API, отделённые от моделей UI.</p>
+<h3 id="sub12_6">12.6  Preferences</h3>
+<p><strong>Определение.</strong> Хранилище простых настроек «ключ-значение» (<code>bool</code>, <code>int</code>, <code>double</code>, <code>string</code>, <code>DateTime</code>…).</p>
+<p><strong>Где используется.</strong> Тема, флаги онбординга, последние выбранные значения. Аналог <code>shared_preferences</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>Preferences.Default.Set(&quot;theme&quot;, &quot;dark&quot;);
+var theme = Preferences.Default.Get(&quot;theme&quot;, &quot;light&quot;);</code></pre></figure>
+<h3 id="sub12_7">12.7  SecureStorage</h3>
+<p><strong>Определение.</strong> Зашифрованное хранилище строк (Keychain на iOS, Keystore на Android, DPAPI на Windows).</p>
+<p><strong>Где используется.</strong> Токены доступа, пароли. Аналог <code>flutter_secure_storage</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>await SecureStorage.Default.SetAsync(&quot;token&quot;, token);
+var t = await SecureStorage.Default.GetAsync(&quot;token&quot;);</code></pre></figure>
+<h3 id="sub12_8">12.8  FileSystem</h3>
+<p><strong>Определение.</strong> API путей и файлов приложения: <code>AppDataDirectory</code>, <code>CacheDirectory</code>, <code>OpenAppPackageFileAsync</code> (файлы из <code>Resources/Raw</code>).</p>
+<p><strong>Где используется.</strong> Путь к БД, кеш, чтение встроенных JSON. Аналог <code>path_provider</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var dbPath = Path.Combine(FileSystem.AppDataDirectory, &quot;app.db3&quot;);</code></pre></figure>
+<h3 id="sub12_9">12.9  SQLite (sqlite-net-pcl)</h3>
+<p><strong>Определение.</strong> Встраиваемая реляционная БД; библиотека <code>sqlite-net-pcl</code> даёт ORM с атрибутами <code>[PrimaryKey]</code>, <code>[AutoIncrement]</code> и асинхронный <code>SQLiteAsyncConnection</code>.</p>
+<p><strong>Где используется.</strong> Локальное хранение структурированных данных, офлайн-режим. Аналог <code>sqflite</code>/<code>drift</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var db = new SQLiteAsyncConnection(dbPath);
+await db.CreateTableAsync&lt;TodoItem&gt;();
+var list = await db.Table&lt;TodoItem&gt;().Where(t =&gt; !t.Done).ToListAsync();</code></pre></figure>
+<h3 id="sub12_10">12.10  Connectivity</h3>
+<p><strong>Определение.</strong> API состояния сети: <code>NetworkAccess</code> (Internet, Local, None…), <code>ConnectionProfiles</code>, событие <code>ConnectivityChanged</code>.</p>
+<p><strong>Где используется.</strong> Офлайн-баннер, отложенная синхронизация. Аналог <code>connectivity_plus</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>bool online = Connectivity.Current.NetworkAccess == NetworkAccess.Internet;</code></pre></figure>
+<h2 id="sec13">13. Платформенная специфика</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub13_1">13.1  Handler</h3>
+<p><strong>Определение.</strong> Связующий класс между кроссплатформенным контролом (<code>Entry</code>) и нативным представлением (<code>EditText</code>/<code>UITextField</code>/<code>TextBox</code>). Заменил renderer&#x27;ы Xamarin.Forms.</p>
+<p><strong>Где используется.</strong> Кастомизация внешнего вида нативных контролов, создание своих платформенных контролов.</p>
+<figure><figcaption>C#</figcaption><pre><code>EntryHandler.Mapper.AppendToMapping(&quot;NoBorder&quot;, (h, v) =&gt;
+{
+#if ANDROID
+    h.PlatformView.Background = null;
+#endif
+});</code></pre></figure>
+<h3 id="sub13_2">13.2  Mapper (PropertyMapper)</h3>
+<p><strong>Определение.</strong> Словарь «имя свойства → действие» у handler&#x27;а; методы <code>AppendToMapping</code>, <code>PrependToMapping</code>, <code>ModifyMapping</code> дополняют или заменяют обработку.</p>
+<p><strong>Где используется.</strong> Глобальная настройка всех контролов типа без наследования.</p>
+<h3 id="sub13_3">13.3  PlatformView</h3>
+<p><strong>Определение.</strong> Свойство handler&#x27;а — нативный объект, отображающий контрол на текущей платформе.</p>
+<p><strong>Где используется.</strong> Прямой доступ к нативному API внутри маппера или в <code>HandlerChanged</code>.</p>
+<h3 id="sub13_4">13.4  Директивы #if ANDROID / IOS / WINDOWS / MACCATALYST</h3>
+<p><strong>Определение.</strong> Условная компиляция: код внутри блока попадает только в сборку для указанной платформы.</p>
+<p><strong>Где используется.</strong> Вызов нативных API в общем коде, платформенные регистрации DI.</p>
+<figure><figcaption>C#</figcaption><pre><code>#if ANDROID
+    var model = Android.OS.Build.Model;
+#elif IOS
+    var model = UIKit.UIDevice.CurrentDevice.Model;
+#endif</code></pre></figure>
+<h3 id="sub13_5">13.5  Платформенный partial-класс</h3>
+<p><strong>Определение.</strong> Объявление <code>partial</code>-метода в общем коде и его реализации в <code>Platforms/&lt;ОС&gt;/</code> с тем же пространством имён.</p>
+<p><strong>Где используется.</strong> Чистое разделение платформенного кода без <code>#if</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>// общий код
+public partial class DeviceService { public partial string GetId(); }
+// Platforms/Android/DeviceService.cs
+public partial class DeviceService { public partial string GetId() =&gt; Android.OS.Build.Id ?? &quot;&quot;; }</code></pre></figure>
+<h3 id="sub13_6">13.6  Папка Platforms/</h3>
+<p><strong>Определение.</strong> Каталог с подпапками <code>Android</code>, <code>iOS</code>, <code>MacCatalyst</code>, <code>Windows</code> (и <code>Tizen</code>): точки входа, манифесты, нативные ресурсы и платформенный код.</p>
+<p><strong>Где используется.</strong> <code>MainActivity.cs</code>, <code>AndroidManifest.xml</code>, <code>AppDelegate.cs</code>, <code>Info.plist</code>, <code>Package.appxmanifest</code>.</p>
+<h3 id="sub13_7">13.7  DependencyService (устарел)</h3>
+<p><strong>Определение.</strong> Сервис-локатор Xamarin.Forms для получения платформенных реализаций по интерфейсу.</p>
+<p><strong>Где используется.</strong> Только старый код; в MAUI используйте DI-контейнер (<code>builder.Services</code>).</p>
+<figure><figcaption>C#</figcaption><pre><code>var svc = DependencyService.Get&lt;IToast&gt;();   // старый стиль</code></pre></figure>
+<h3 id="sub13_8">13.8  DeviceInfo и DeviceDisplay</h3>
+<p><strong>Определение.</strong> Сведения об устройстве (<code>Platform</code>, <code>Idiom</code>, <code>Model</code>, <code>Version</code>, <code>DeviceType</code>) и экране (<code>MainDisplayInfo</code>, <code>KeepScreenOn</code>).</p>
+<p><strong>Где используется.</strong> Адаптация под платформу и тип устройства, диагностика.</p>
+<figure><figcaption>C#</figcaption><pre><code>if (DeviceInfo.Idiom == DeviceIdiom.Tablet) { … }</code></pre></figure>
+<h3 id="sub13_9">13.9  Permissions</h3>
+<p><strong>Определение.</strong> API проверки и запроса разрешений: <code>CheckStatusAsync&lt;T&gt;()</code>, <code>RequestAsync&lt;T&gt;()</code>, <code>ShouldShowRationale&lt;T&gt;()</code>; <code>T</code> — <code>Permissions.Camera</code>, <code>LocationWhenInUse</code> и др.</p>
+<p><strong>Где используется.</strong> Перед доступом к камере, геолокации, микрофону, контактам. Требует записей в <code>AndroidManifest.xml</code>/<code>Info.plist</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var s = await Permissions.RequestAsync&lt;Permissions.Camera&gt;();</code></pre></figure>
+<h3 id="sub13_10">13.10  MAUI Essentials</h3>
+<p><strong>Определение.</strong> Встроенные кроссплатформенные API устройства (бывший Xamarin.Essentials): Geolocation, MediaPicker, Sensors, Share, Launcher, Clipboard, Battery, Vibration и др.</p>
+<p><strong>Где используется.</strong> Доступ к возможностям устройства без написания нативного кода. Аналог набора плагинов <code>*_plus</code> во Flutter.</p>
+<h3 id="sub13_11">13.11  ConfigureLifecycleEvents</h3>
+<p><strong>Определение.</strong> Метод <code>MauiAppBuilder</code> для подписки на нативные события жизненного цикла (<code>AddAndroid</code>, <code>AddiOS</code>, <code>AddWindows</code>).</p>
+<p><strong>Где используется.</strong> Deep links, обработка <code>OnCreate</code>/<code>OpenUrl</code>, интеграция сторонних SDK.</p>
+<figure><figcaption>C#</figcaption><pre><code>builder.ConfigureLifecycleEvents(e =&gt;
+{
+#if ANDROID
+    e.AddAndroid(a =&gt; a.OnResume(act =&gt; Debug.WriteLine(&quot;resume&quot;)));
+#endif
+});</code></pre></figure>
+<h2 id="sec14">14. Инструменты и жизненный цикл проекта</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<h3 id="sub14_1">14.1  MauiProgram.cs</h3>
+<p><strong>Определение.</strong> Статический класс с методом <code>CreateMauiApp()</code> — точка сборки приложения: <code>MauiAppBuilder</code>, шрифты, DI, логирование, библиотеки.</p>
+<p><strong>Где используется.</strong> Единственное место настройки приложения; вызывается платформенными точками входа. Аналог <code>main()</code> во Flutter.</p>
+<h3 id="sub14_2">14.2  MauiAppBuilder</h3>
+<p><strong>Определение.</strong> Построитель приложения: <code>UseMauiApp&lt;App&gt;()</code>, <code>ConfigureFonts</code>, <code>Services</code>, <code>Logging</code>, <code>ConfigureMauiHandlers</code>, <code>ConfigureLifecycleEvents</code>, <code>Build()</code>.</p>
+<p><strong>Где используется.</strong> Внутри <code>MauiProgram.CreateMauiApp()</code>.</p>
+<figure><figcaption>C#</figcaption><pre><code>var builder = MauiApp.CreateBuilder();
+builder.UseMauiApp&lt;App&gt;().ConfigureFonts(f =&gt; f.AddFont(&quot;Inter.ttf&quot;, &quot;Inter&quot;));
+return builder.Build();</code></pre></figure>
+<h3 id="sub14_3">14.3  DI-контейнер и время жизни сервисов</h3>
+<p><strong>Определение.</strong> Встроенный контейнер <code>Microsoft.Extensions.DependencyInjection</code>: <code>AddSingleton</code> (один на приложение), <code>AddTransient</code> (новый при каждом запросе), <code>AddScoped</code> (один на область; в MAUI — на окно).</p>
+<p><strong>Где используется.</strong> Регистрация сервисов, ViewModel и страниц; внедрение через конструктор.</p>
+<figure><figcaption>C#</figcaption><pre><code>builder.Services.AddSingleton&lt;IApiService, ApiService&gt;();
+builder.Services.AddTransient&lt;DetailsViewModel&gt;();</code></pre></figure>
+<h3 id="sub14_4">14.4  .csproj</h3>
+<p><strong>Определение.</strong> XML-файл проекта MSBuild: целевые фреймворки, <code>UseMaui</code>, метаданные приложения, ресурсы (<code>MauiIcon</code>, <code>MauiImage</code>, <code>MauiFont</code>…), пакеты NuGet.</p>
+<p><strong>Где используется.</strong> Настройка сборки и публикации. Аналог <code>pubspec.yaml</code> + <code>build.gradle</code> + настроек Xcode.</p>
+<h3 id="sub14_5">14.5  Target Framework (TFM) и мультитаргетинг</h3>
+<p><strong>Определение.</strong> Моникер целевой платформы: <code>net10.0-android</code>, <code>net10.0-ios</code>, <code>net10.0-maccatalyst</code>, <code>net10.0-windows10.0.19041.0</code>. Мультитаргетинг — сборка одного проекта под несколько TFM (<code>&lt;TargetFrameworks&gt;</code>).</p>
+<p><strong>Где используется.</strong> Выбор платформы при сборке: <code>dotnet build -f net10.0-android</code>.</p>
+<h3 id="sub14_6">14.6  ApplicationId и версии</h3>
+<p><strong>Определение.</strong> <code>ApplicationId</code> — уникальный идентификатор приложения (package name / bundle id); <code>ApplicationDisplayVersion</code> — версия для людей (1.2.0); <code>ApplicationVersion</code> — целочисленный номер сборки.</p>
+<p><strong>Где используется.</strong> Публикация в магазинах: номер сборки обязан расти, <code>ApplicationId</code> менять нельзя.</p>
+<h3 id="sub14_7">14.7  Workload</h3>
+<p><strong>Определение.</strong> Устанавливаемый компонент .NET SDK с набором платформенных SDK и шаблонов; для MAUI — <code>maui</code> (а также <code>maui-android</code>, <code>maui-ios</code> и т. д.).</p>
+<p><strong>Где используется.</strong> <code>dotnet workload install maui</code>, <code>update</code>, <code>repair</code>, <code>restore</code>.</p>
+<h3 id="sub14_8">14.8  NuGet</h3>
+<p><strong>Определение.</strong> Менеджер пакетов .NET; пакеты подключаются элементами <code>PackageReference</code> в <code>.csproj</code>.</p>
+<p><strong>Где используется.</strong> CommunityToolkit.Mvvm/Maui, sqlite-net-pcl, Microsoft.Extensions.Http. Аналог pub.dev.</p>
+<figure><figcaption>Терминал</figcaption><pre><code>dotnet add package CommunityToolkit.Mvvm</code></pre></figure>
+<h3 id="sub14_9">14.9  Source generator (генератор исходного кода)</h3>
+<p><strong>Определение.</strong> Компонент компилятора Roslyn, дописывающий C#-код во время сборки на основе атрибутов и файлов.</p>
+<p><strong>Где используется.</strong> CommunityToolkit.Mvvm (<code>[ObservableProperty]</code>), System.Text.Json (<code>JsonSerializerContext</code>), <code>[LoggerMessage]</code>, XAML Source Generator (.NET 10). Аналог <code>build_runner</code>, но без отдельного шага.</p>
+<h3 id="sub14_10">14.10  Hot Reload</h3>
+<p><strong>Определение.</strong> Применение изменений без перезапуска: <strong>XAML Hot Reload</strong> перестраивает UI по изменённой разметке, <strong>.NET Hot Reload</strong> подменяет код методов в работающем процессе.</p>
+<p><strong>Где используется.</strong> Разработка UI и логики в режиме отладки (Debug). Подробности — в документе «Горячие клавиши», глава о Hot Reload.</p>
+<h3 id="sub14_11">14.11  Debug и Release</h3>
+<p><strong>Определение.</strong> Конфигурации сборки: Debug — с отладочной информацией, без оптимизаций, с Hot Reload; Release — оптимизированная, с trimming/AOT, для публикации.</p>
+<p><strong>Где используется.</strong> Переключение в панели инструментов IDE или <code>-c Release</code> в CLI.</p>
+<h3 id="sub14_12">14.12  Trimming и AOT</h3>
+<p><strong>Определение.</strong> Trimming (обрезка) удаляет неиспользуемый код из сборки; AOT (Ahead-of-Time) компилирует IL в нативный код заранее (обязательно на iOS, опционально — Native AOT).</p>
+<p><strong>Где используется.</strong> Уменьшение размера и ускорение старта Release-сборок. Код с рефлексией нужно помечать или заменять генераторами (<code>x:DataType</code>, <code>JsonSerializerContext</code>).</p>
+<h3 id="sub14_13">14.13  dotnet publish</h3>
+<p><strong>Определение.</strong> Команда создания готового к распространению пакета: <code>.aab</code>/<code>.apk</code> (Android), <code>.ipa</code> (iOS), <code>.msix</code>/папка (Windows), <code>.pkg</code> (Mac Catalyst).</p>
+<p><strong>Где используется.</strong> Публикация в Google Play, App Store, Microsoft Store.</p>
+<figure><figcaption>Терминал</figcaption><pre><code>dotnet publish -f net10.0-android -c Release</code></pre></figure>
+<h3 id="sub14_14">14.14  Жизненный цикл Window</h3>
+<p><strong>Определение.</strong> События окна приложения: <code>Created</code>, <code>Activated</code>, <code>Deactivated</code>, <code>Stopped</code>, <code>Resumed</code>, <code>Destroying</code>; упрощённо — <code>OnStart</code>, <code>OnSleep</code>, <code>OnResume</code> у <code>Application</code>.</p>
+<p><strong>Где используется.</strong> Сохранение состояния при уходе в фон, обновление данных при возврате. Аналог <code>WidgetsBindingObserver.didChangeAppLifecycleState</code>.</p>
+<h2 id="sec15">15. Алфавитный указатель терминов</h2>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+<p>Всего терминов: <strong>176</strong> в 14 категориях. Название термина — ссылка на статью.</p>
+<table><thead><tr><th scope="col"><strong>Термин</strong></th><th scope="col"><strong>№</strong></th><th scope="col"><strong>Категория</strong></th></tr></thead><tbody>
+<tr><td data-label="Термин"><a href="#sub1_9">? и ! (nullable)</a></td><td data-label="№">1.9</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_6">AbsoluteLayout</a></td><td data-label="№">5.6</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_9">abstract</a></td><td data-label="№">2.9</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_13">ActivityIndicator и ProgressBar</a></td><td data-label="№">6.13</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_7">Any, All, Contains, Count</a></td><td data-label="№">11.7</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_6">ApplicationId и версии</a></td><td data-label="№">14.6</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_6">AppThemeBinding</a></td><td data-label="№">9.6</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_6">async / await</a></td><td data-label="№">1.6</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_3">async void</a></td><td data-label="№">10.3</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_9">Behavior</a></td><td data-label="№">9.9</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_10">BindableLayout</a></td><td data-label="№">7.10</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_9">BindableObject</a></td><td data-label="№">4.9</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_10">BindableProperty</a></td><td data-label="№">4.10</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_6">Binding (привязка)</a></td><td data-label="№">4.6</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_5">BindingContext</a></td><td data-label="№">4.5</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_9">{Binding} и x:Bind</a></td><td data-label="№">3.9</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_8">Border</a></td><td data-label="№">6.8</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_10">BoxView</a></td><td data-label="№">6.10</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_3">Button</a></td><td data-label="№">6.3</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_4">CancellationToken</a></td><td data-label="№">10.4</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_9">CarouselView и IndicatorView</a></td><td data-label="№">7.9</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_11">CheckBox и Switch</a></td><td data-label="№">6.11</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_14">Code-behind и InitializeComponent</a></td><td data-label="№">3.14</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_1">CollectionView</a></td><td data-label="№">7.1</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_5">ConfigureAwait</a></td><td data-label="№">10.5</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_11">ConfigureLifecycleEvents</a></td><td data-label="№">13.11</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_10">Connectivity</a></td><td data-label="№">12.10</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_2">const и readonly</a></td><td data-label="№">1.2</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_1">ContentPage</a></td><td data-label="№">6.1</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_13">ContentProperty</a></td><td data-label="№">3.13</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_8">ContentView</a></td><td data-label="№">5.8</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_4">.csproj</a></td><td data-label="№">14.4</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_4">DataTemplate и ItemTemplate</a></td><td data-label="№">7.4</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_5">DataTemplateSelector</a></td><td data-label="№">7.5</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_15">DatePicker и TimePicker</a></td><td data-label="№">6.15</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_10">Deadlock (взаимоблокировка)</a></td><td data-label="№">10.10</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_11">Debug и Release</a></td><td data-label="№">14.11</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_7">DependencyService (устарел)</a></td><td data-label="№">13.7</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_8">DeviceInfo и DeviceDisplay</a></td><td data-label="№">13.8</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_3">DI-контейнер и время жизни сервисов</a></td><td data-label="№">14.3</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_9">Distinct, DistinctBy</a></td><td data-label="№">11.9</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_13">dotnet publish</a></td><td data-label="№">14.13</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_5">DTO</a></td><td data-label="№">12.5</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_6">Editor</a></td><td data-label="№">6.6</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_6">EmptyView</a></td><td data-label="№">7.6</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_5">Entry</a></td><td data-label="№">6.5</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_17">field (C# 14)</a></td><td data-label="№">1.17</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_8">FileSystem</a></td><td data-label="№">12.8</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_6">First, FirstOrDefault, Single, Last</a></td><td data-label="№">11.6</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_5">FlexLayout</a></td><td data-label="№">5.5</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_9">Frame (устарел)</a></td><td data-label="№">6.9</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_5">GoToAsync</a></td><td data-label="№">8.5</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_2">Grid</a></td><td data-label="№">5.2</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_5">GroupBy, CountBy, AggregateBy</a></td><td data-label="№">11.5</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_1">Handler</a></td><td data-label="№">13.1</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_10">Hot Reload</a></td><td data-label="№">14.10</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_1">HttpClient</a></td><td data-label="№">12.1</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_9">IAsyncEnumerable&lt;T&gt;</a></td><td data-label="№">10.9</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_11">ICommand и Command</a></td><td data-label="№">4.11</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_16">IDisposable</a></td><td data-label="№">2.16</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_14">IEnumerable&lt;T&gt; и IQueryable&lt;T&gt;</a></td><td data-label="№">11.14</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_2">IHttpClientFactory</a></td><td data-label="№">12.2</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_7">Image</a></td><td data-label="№">6.7</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_4">ImageButton</a></td><td data-label="№">6.4</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_10">init и required</a></td><td data-label="№">1.10</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_8">INotifyPropertyChanged</a></td><td data-label="№">4.8</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_13">is и as</a></td><td data-label="№">1.13</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_3">ItemsSource</a></td><td data-label="№">7.3</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_8">IValueConverter</a></td><td data-label="№">9.8</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_11">Join, LeftJoin</a></td><td data-label="№">11.11</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_3">JsonSerializer (System.Text.Json)</a></td><td data-label="№">12.3</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_4">JsonSerializerContext</a></td><td data-label="№">12.4</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_2">Label</a></td><td data-label="№">6.2</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_1">Layout</a></td><td data-label="№">5.1</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_9">LayoutOptions (HorizontalOptions / VerticalOptions)</a></td><td data-label="№">5.9</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_1">LINQ</a></td><td data-label="№">11.1</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_2">ListView (устарел)</a></td><td data-label="№">7.2</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_8">MainThread</a></td><td data-label="№">10.8</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_2">Mapper (PropertyMapper)</a></td><td data-label="№">13.2</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_10">Margin и Padding (Thickness)</a></td><td data-label="№">5.10</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_10">MAUI Essentials</a></td><td data-label="№">13.10</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_2">MauiAppBuilder</a></td><td data-label="№">14.2</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_1">MauiProgram.cs</a></td><td data-label="№">14.1</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_2">Model</a></td><td data-label="№">4.2</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_1">MVVM</a></td><td data-label="№">4.1</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_16">nameof</a></td><td data-label="№">1.16</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_12">namespace</a></td><td data-label="№">1.12</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_8">NavigationPage и INavigation</a></td><td data-label="№">8.8</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_8">NuGet</a></td><td data-label="№">14.8</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_13">ObservableCollection&lt;T&gt;</a></td><td data-label="№">4.13</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_14">ObservableObject, ObservableProperty, RelayCommand</a></td><td data-label="№">4.14</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_15">OnPlatform и OnIdiom</a></td><td data-label="№">3.15</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_4">OrderBy, ThenBy, OrderByDescending</a></td><td data-label="№">11.4</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_7">partial</a></td><td data-label="№">1.7</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_9">Permissions</a></td><td data-label="№">13.9</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_14">Picker</a></td><td data-label="№">6.14</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_3">PlatformView</a></td><td data-label="№">13.3</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_6">Preferences</a></td><td data-label="№">12.6</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_6">QueryProperty и IQueryAttributable</a></td><td data-label="№">8.6</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_8">record</a></td><td data-label="№">1.8</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_14">ref, out, in, params</a></td><td data-label="№">1.14</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_7">RefreshView</a></td><td data-label="№">7.7</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_1">ResourceDictionary</a></td><td data-label="№">9.1</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_7">ScrollView</a></td><td data-label="№">5.7</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_16">SearchBar</a></td><td data-label="№">6.16</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_7">SecureStorage</a></td><td data-label="№">12.7</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_3">Select и SelectMany</a></td><td data-label="№">11.3</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_1">Shell</a></td><td data-label="№">8.1</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_2">ShellContent</a></td><td data-label="№">8.2</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_7">ShellNavigationQueryParameters</a></td><td data-label="№">8.7</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_10">Skip, Take, Chunk</a></td><td data-label="№">11.10</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub6_12">Slider и Stepper</a></td><td data-label="№">6.12</td><td data-label="Категория">Базовые визуальные элементы и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_9">Source generator (генератор исходного кода)</a></td><td data-label="№">14.9</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub12_9">SQLite (sqlite-net-pcl)</a></td><td data-label="№">12.9</td><td data-label="Категория">Работа с данными и сетью</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_4">StackLayout</a></td><td data-label="№">5.4</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_3">static</a></td><td data-label="№">1.3</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_2">StaticResource и DynamicResource</a></td><td data-label="№">9.2</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_12">struct и class</a></td><td data-label="№">2.12</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_3">Style</a></td><td data-label="№">9.3</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_8">Sum, Min, Max, Average, MinBy, MaxBy, Aggregate</a></td><td data-label="№">11.8</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub7_8">SwipeView</a></td><td data-label="№">7.8</td><td data-label="Категория">Списки и коллекции</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_3">TabBar, Tab, FlyoutItem</a></td><td data-label="№">8.3</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_5">Target Framework (TFM) и мультитаргетинг</a></td><td data-label="№">14.5</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_1">Task и Task&lt;T&gt;</a></td><td data-label="№">10.1</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_7">Task.Run</a></td><td data-label="№">10.7</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_6">Task.WhenAll и Task.WhenAny</a></td><td data-label="№">10.6</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_6">this и base</a></td><td data-label="№">2.6</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_12">ToList, ToArray, ToDictionary, ToHashSet</a></td><td data-label="№">11.12</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_7">Trigger, DataTrigger, MultiTrigger, EventTrigger</a></td><td data-label="№">9.7</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_12">Trimming и AOT</a></td><td data-label="№">14.12</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_11">using</a></td><td data-label="№">1.11</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub10_2">ValueTask&lt;T&gt;</a></td><td data-label="№">10.2</td><td data-label="Категория">Асинхронность</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_1">var</a></td><td data-label="№">1.1</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub5_3">VerticalStackLayout и HorizontalStackLayout</a></td><td data-label="№">5.3</td><td data-label="Категория">Layout-контейнеры и их свойства</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_3">View</a></td><td data-label="№">4.3</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_4">ViewModel</a></td><td data-label="№">4.4</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_5">virtual, override, sealed</a></td><td data-label="№">1.5</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_5">VisualStateManager</a></td><td data-label="№">9.5</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_15">WeakReferenceMessenger</a></td><td data-label="№">4.15</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_2">Where</a></td><td data-label="№">11.2</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_7">Workload</a></td><td data-label="№">14.7</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_3">x:Class</a></td><td data-label="№">3.3</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_6">x:DataType</a></td><td data-label="№">3.6</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_5">x:Key</a></td><td data-label="№">3.5</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_4">x:Name</a></td><td data-label="№">3.4</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_8">x:Reference</a></td><td data-label="№">3.8</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_7">x:Static</a></td><td data-label="№">3.7</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_1">XAML</a></td><td data-label="№">3.1</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_2">xmlns (пространство имён XML)</a></td><td data-label="№">3.2</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_14">Делегат, событие, Action/Func</a></td><td data-label="№">2.14</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_4">Директивы #if ANDROID / IOS / WINDOWS / MACCATALYST</a></td><td data-label="№">13.4</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub14_14">Жизненный цикл Window</a></td><td data-label="№">14.14</td><td data-label="Категория">Инструменты и жизненный цикл проекта</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_7">Инкапсуляция</a></td><td data-label="№">2.7</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_10">Интерфейс</a></td><td data-label="№">2.10</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_1">Класс и объект</a></td><td data-label="№">2.1</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_12">Компилируемые привязки</a></td><td data-label="№">4.12</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_5">Конструктор и первичный конструктор</a></td><td data-label="№">2.5</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_15">Лямбда-выражение =&gt;</a></td><td data-label="№">1.15</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_4">Маршрут (Route) и Routing.RegisterRoute</a></td><td data-label="№">8.4</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_4">Метод</a></td><td data-label="№">2.4</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_15">Метод-расширение</a></td><td data-label="№">2.15</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub8_9">Модальная страница</a></td><td data-label="№">8.9</td><td data-label="Категория">Навигация</td></tr>
+<tr><td data-label="Термин"><a href="#sub1_4">Модификаторы доступа</a></td><td data-label="№">1.4</td><td data-label="Категория">Ключевые слова и модификаторы C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_8">Наследование</a></td><td data-label="№">2.8</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub9_4">Неявный и явный стиль</a></td><td data-label="№">9.4</td><td data-label="Категория">Стили, ресурсы и темы</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_13">Обобщения (generics)</a></td><td data-label="№">2.13</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub11_13">Отложенное выполнение</a></td><td data-label="№">11.13</td><td data-label="Категория">LINQ-операторы</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_6">Папка Platforms/</a></td><td data-label="№">13.6</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub13_5">Платформенный partial-класс</a></td><td data-label="№">13.5</td><td data-label="Категория">Платформенная специфика</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_2">Поле</a></td><td data-label="№">2.2</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_11">Полиморфизм</a></td><td data-label="№">2.11</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_11">Присоединённое свойство (attached property)</a></td><td data-label="№">3.11</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_10">Разметочное расширение (markup extension)</a></td><td data-label="№">3.10</td><td data-label="Категория">XAML-синтаксис</td></tr>
+<tr><td data-label="Термин"><a href="#sub4_7">Режимы привязки (BindingMode)</a></td><td data-label="№">4.7</td><td data-label="Категория">MVVM и привязка данных</td></tr>
+<tr><td data-label="Термин"><a href="#sub2_3">Свойство (property)</a></td><td data-label="№">2.3</td><td data-label="Категория">ООП-концепции C#</td></tr>
+<tr><td data-label="Термин"><a href="#sub3_12">Синтаксис элемента-свойства</a></td><td data-label="№">3.12</td><td data-label="Категория">XAML-синтаксис</td></tr>
+</tbody></table>
+<a class="back" href="#toc_top">↑ Оглавление</a>
+</article></main>
+<script src="../Site.js"></script>
+<script src="Reference.js"></script>
+</body></html>

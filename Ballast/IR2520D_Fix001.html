@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Электронный балласт на IR2520D</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+#pins th:first-child{width:12%}
+#pins th:nth-child(2){width:19%}
+#limits th:first-child{width:41%}
+#limits td:not(:first-child){font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:24%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Электронный балласт на IR2520D</h1>
+<p>Контроллер полумоста для люминесцентных ламп</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#operation">Принцип работы</a><a href="#pins">Выводы</a><a href="#limits">Пороги и частоты</a><a href="#sources">Документация</a></div>
+<section id="operation"><h2>Принцип работы</h2>
+<p>IR2520D управляет двумя внешними MOSFET полумоста. На выходе полумоста резонансный контур задаёт ток лампы. Встроенный генератор меняет частоту в зависимости от напряжения на входе VCO.</p>
+<p class="note">В сетевом балласте есть опасное напряжение. Конденсатор шины может сохранять заряд после отключения питания. Значение 600 В в паспорте относится к драйверу полумоста.</p>
+<ol>
+<li><strong>Запуск.</strong> Пока питание VCC ниже порога включения, выходы LO и HO удерживаются в низком состоянии. После достижения порога начинается переключение полумоста.</li>
+<li><strong>Прогрев и зажигание.</strong> Напряжение на CVCO растёт, частота уменьшается. Сначала прогреваются электроды. При приближении к резонансу напряжение на лампе возрастает и начинается разряд.</li>
+<li><strong>Рабочий режим.</strong> При VCO около 4,8 В включается контроль коммутации и тока. Частота снижается до минимума, заданного резистором RFMIN. При нарушении переключения при нулевом напряжении контроллер повышает частоту.</li>
+<li><strong>Защита.</strong> Контроллер оценивает отношение пикового тока к среднему по сигналу VS. При срабатывании защиты оба выхода блокируются. Для выхода из аварийного режима питание VCC должно опуститься ниже порога отключения и снова превысить порог включения.</li>
+</ol>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="pins"><h2>Назначение выводов</h2>
+<p>IR2520D выпускается в корпусе PDIP-8, IR2520DS — в SOIC-8. Нумерация одинакова.</p>
+<table><thead><tr><th scope="col">№</th><th scope="col">Имя</th><th scope="col">Функция</th></tr></thead><tbody>
+<tr><td>1</td><th scope="row">VCC</th><td>Питание контроллера.</td></tr>
+<tr><td>2</td><th scope="row">COM</th><td>Общий вывод питания и сигналов.</td></tr>
+<tr><td>3</td><th scope="row">FMIN</th><td>Задание минимальной частоты резистором RFMIN.</td></tr>
+<tr><td>4</td><th scope="row">VCO</th><td>Вход управления частотой. Конденсатор CVCO задаёт скорость изменения частоты.</td></tr>
+<tr><td>5</td><th scope="row">LO</th><td>Управление затвором нижнего ключа.</td></tr>
+<tr><td>6</td><th scope="row">VS</th><td>Средняя точка полумоста и общий вывод плавающего драйвера верхнего ключа.</td></tr>
+<tr><td>7</td><th scope="row">HO</th><td>Управление затвором верхнего ключа относительно VS.</td></tr>
+<tr><td>8</td><th scope="row">VB</th><td>Питание плавающего драйвера. Напряжение питания верхнего плеча измеряется между VB и VS.</td></tr>
+</tbody></table>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="limits"><h2>Пороги и частоты</h2>
+<p>Значения из паспорта PD60212 Rev. C, с. 3–4. Для частот указаны условия RFMIN = 82 кОм, температура 25 °C. В таблице приведены пределы и типичные значения при условиях измерения изготовителя.</p>
+<table><thead><tr><th scope="col">Параметр</th><th scope="col">Мин.</th><th scope="col">Тип.</th><th scope="col">Макс.</th></tr></thead><tbody>
+<tr><td>Включение при росте VCC, В</td><td>11,4</td><td>12,6</td><td>13,8</td></tr>
+<tr><td>Отключение при снижении VCC, В</td><td>9,0</td><td>10,0</td><td>11,0</td></tr>
+<tr><td>Переход в рабочий режим по VCO, В</td><td>—</td><td>4,8</td><td>—</td></tr>
+<tr><td>Аварийное отключение по VCO, В</td><td>0,74</td><td>0,82</td><td>0,91</td></tr>
+<tr><td>Частота при VCO = 0 В, кГц</td><td>67</td><td>86</td><td>96</td></tr>
+<tr><td>Частота при VCO = 6 В, кГц</td><td>29,6</td><td>34</td><td>38,2</td></tr>
+</tbody></table>
+<p>Встроенный ограничитель VCC имеет номинальное напряжение пробоя 15,6 В. В таблице характеристик при токе 10 мА указано типичное напряжение ограничения 15,4 В. Эти значения относятся к разным условиям.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="sources"><h2>Документация изготовителя</h2>
+<ul>
+<li><a href="https://www.infineon.com/assets/row/public/documents/24/49/ir2520d.pdf" target="_blank" rel="noopener">IR2520D и IR2520DS · паспорт PD60212 Rev. C</a>. Типовая схема на с. 1, выводы на с. 4, диаграмма состояний на с. 6, описание работы на с. 7–10.</li>
+<li><a href="https://www.infineon.com/assets/row/public/documents/24/42/an-1065.pdf" target="_blank" rel="noopener">AN-1065 · балласт для компактных люминесцентных ламп</a>. Примеры для сети 120 В и ламп 18, 32 и 42 Вт.</li>
+<li><a href="https://www.infineon.com/assets/row/public/documents/24/42/an-1157.pdf" target="_blank" rel="noopener">AN-1157 · пассивная коррекция коэффициента мощности</a>. Влияние формы тока на работу лампы.</li>
+</ul>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>

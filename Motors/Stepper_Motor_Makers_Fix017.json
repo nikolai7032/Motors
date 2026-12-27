@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Sanyo Denki",
+    "country": "Япония",
+    "series": "SANMOTION F2",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://products.sanyodenki.com/en/sanmotion/stepping/f2/SH2141-5541/",
+    "brand": "Sanyo"
+  },
+  {
+    "name": "Oriental Motor",
+    "country": "Япония",
+    "series": "PKP · 42 мм",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://catalog.orientalmotor.com/item/2-phase-bipolar-stepper-motors/shop-pkp-series-2-phase-bipolar-stepper-motors/pkp244d15a-1",
+    "brand": "Oriental Motor"
+  },
+  {
+    "name": "MinebeaMitsumi",
+    "country": "Япония",
+    "series": "GT56",
+    "status": "Найден технический лист",
+    "drawing": "Не проверено",
+    "curve": "Есть",
+    "url": "https://product.minebeamitsumi.com/en/product/category/rotary/steppingmotor/hybrid/parts/GT56Series.pdf#page=4",
+    "brand": null
+  },
+  {
+    "name": "Nidec (Nidec Servo, Copal)",
+    "country": "Япония",
+    "series": "Stepping Motors",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.nidec.com/en/products/small-precision-motors/stepping-motors/",
+    "brand": null
+  },
+  {
+    "name": "Shinano Kenshi (Plexmotion)",
+    "country": "Япония",
+    "series": "Plexmotion",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Не проверено",
+    "url": "https://www.plexmotion.com/english/products/sp-en/products/",
+    "brand": null
+  },
+  {
+    "name": "Tamagawa Seiki",
+    "country": "Япония",
+    "series": "Step Motor",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.tamagawa-seiki.com/products/stepmotor/about/",
+    "brand": null
+  },
+  {
+    "name": "NPM (группа Mabuchi)",
+    "country": "Япония",
+    "series": "Stepping",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.pulsemotor.com/products/stepping/",
+    "brand": null
+  },
+  {
+    "name": "Nanotec",
+    "country": "Германия",
+    "series": "ST4209 · NEMA 17",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.nanotec.com/fileadmin/files/Baureihenuebersichten/Schrittmotoren/Product_Overview_ST4209.pdf",
+    "brand": "Nanotec"
+  },
+  {
+    "name": "Phytron",
+    "country": "Германия",
+    "series": "VSS / VSH",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.phytron.eu/products/motors-actuators/vss-vsh/",
+    "brand": null
+  },
+  {
+    "name": "Faulhaber",
+    "country": "Германия / Швейцария",
+    "series": "AM",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.faulhaber.com/en/products/stepper-motors/am/",
+    "brand": null
+  },
+  {
+    "name": "Sonceboz",
+    "country": "Швейцария",
+    "series": "Приборные приводы",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://sonceboz.com/products/automotive/instrument-clusters/",
+    "brand": null
+  },
+  {
+    "name": "JVL",
+    "country": "Дания",
+    "series": "MIS231",
+    "status": "Найден чертёж",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.jvl.dk/files/downloads-1/cad%20drawings/pdf/MIS231Q8EPH466.pdf",
+    "brand": null
+  },
+  {
+    "name": "McLennan",
+    "country": "Великобритания",
+    "series": "Каталог поставщика",
+    "status": "Предложение поставщика",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.mclennan.co.uk/products/stepper-motor-products",
+    "brand": null
+  },
+  {
+    "name": "Portescap",
+    "country": "США / Швейцария",
+    "series": "20M020D",
+    "status": "Найден технический лист",
+    "drawing": "Есть",
+    "curve": "Не проверено",
+    "url": "https://www.portescap.com/-/media/project/automation-specialty/portescap/portescap/pdf/specification-pdfs/specifications_20m020d.pdf?rev=cb83259baa724f96a127b56a5c5327d4",
+    "brand": null
+  },
+  {
+    "name": "Lin Engineering",
+    "country": "США",
+    "series": "NEMA 8, 11, 14, 17 и 23",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.linengineering.com/products/stepper-motors/hybrid-stepper-motors/4418-series",
+    "brand": "Lin Engineering"
+  },
+  {
+    "name": "Applied Motion Products",
+    "country": "США",
+    "series": "HT24-105D",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.applied-motion.com/s/product/step-motor-high-torqueht24105d/01t5i000000xzeEAAQ",
+    "brand": null
+  },
+  {
+    "name": "Kollmorgen",
+    "country": "США",
+    "series": "PMX",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.kollmorgen.com/en-us/products/motors/stepper/pmx-series",
+    "brand": null
+  },
+  {
+    "name": "ElectroCraft",
+    "country": "США",
+    "series": "TP23",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://electrocraft.com/products/stepper/tp23/",
+    "brand": null
+  },
+  {
+    "name": "Haydon Kerk",
+    "country": "США",
+    "series": "Size 17",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.haydonkerkpittman.com/products/linear-actuators/hybrid-stepper/size-17",
+    "brand": null
+  },
+  {
+    "name": "Anaheim Automation",
+    "country": "США",
+    "series": "17Y",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://anaheimautomation.com/stepper/stepper-motors/high-torque-square-stepper-motors/17y",
+    "brand": null
+  },
+  {
+    "name": "MOONS'",
+    "country": "Китай",
+    "series": "NEMA 8, 11, 14, 17 и 23",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.moonsindustries.com/series/nema-17-standard-hybrid-stepper-motors-b020105",
+    "brand": "MOONS'"
+  },
+  {
+    "name": "StepperOnline (OMC)",
+    "country": "Китай",
+    "series": "E Series · NEMA 17",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.omc-stepperonline.com/nema-17-stepper-motor",
+    "brand": "StepperOnline"
+  },
+  {
+    "name": "LDO Motors",
+    "country": "Китай",
+    "series": "42STH",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://ldomotors.com/products/show/42mm-hybrid-stepper-series",
+    "brand": null
+  },
+  {
+    "name": "Leadshine",
+    "country": "Китай",
+    "series": "57CM26",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.leadshine.com/product-detail/57CM26.html",
+    "brand": null
+  },
+  {
+    "name": "Wantai",
+    "country": "Китай",
+    "series": "Серия 42",
+    "status": "Предложение поставщика",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://www.wantmotor.com/showroom/42-series-integrated-open-loop-stepper-motor.html",
+    "brand": null
+  },
+  {
+    "name": "Changzhou Fulling",
+    "country": "Китай",
+    "series": "FL42STD",
+    "status": "Каталог найден",
+    "drawing": "Не проверено",
+    "curve": "Есть",
+    "url": "https://www.fullingmotor.com/en/product/8_175",
+    "brand": null
+  },
+  {
+    "name": "Changzhou Leili",
+    "country": "Китай",
+    "series": "08BY25T",
+    "status": "Каталог найден",
+    "drawing": "Есть",
+    "curve": "Не проверено",
+    "url": "https://www.leili-motor.net/08by25t-pm-stepper-motor.html",
+    "brand": null
+  },
+  {
+    "name": "Constar",
+    "country": "Китай",
+    "series": "Профиль компании",
+    "status": "Выпуск не подтверждён",
+    "drawing": "Не проверено",
+    "curve": "Не проверено",
+    "url": "https://en.constarmotion.com/about",
+    "brand": null
+  },
+  {
+    "name": "Autonics",
+    "country": "Корея",
+    "series": "Ai-M",
+    "status": "Найден технический лист",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.autonics.com/glb/data/manual/en/Ai-M_Standard_type",
+    "brand": null
+  },
+  {
+    "name": "SOYO",
+    "country": "Китай",
+    "series": "Каталог Pololu",
+    "status": "Выпуск не подтверждён",
+    "drawing": "Есть",
+    "curve": "Есть",
+    "url": "https://www.pololu.com/brands/soyo",
+    "brand": "SOYO"
+  }
+]

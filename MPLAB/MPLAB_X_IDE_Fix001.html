@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Справочник MPLAB X IDE 6.35</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(25px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0 0}
+h2{font-size:21px;line-height:1.3;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+ol,ul{padding-left:1.5em}
+li+li{margin-top:8px}
+a{text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#contents ol{columns:2;column-gap:35px;margin-bottom:0}
+#contents li{break-inside:avoid;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border:1px solid var(--line)}
+thead th:first-child{width:26%}
+#glossary thead th:first-child,#plugins thead th:first-child{width:36%}
+.filter{display:block;font-weight:600;margin:12px 0 6px}
+input{width:100%;font:inherit;padding:10px 12px;margin-bottom:14px;border:1px solid var(--line);border-radius:8px}
+.links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
+@media(max-width:670px){
+ section{padding:14px}
+ #contents ol{columns:1}
+ table,tbody,tr,th,td{display:block}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tbody tr[hidden]{display:none}
+ tbody tr{border:1px solid var(--line);border-radius:8px;margin:12px 0;overflow:hidden}
+ tbody th,tbody td{border:0;padding:9px 10px}
+ tbody td+td{border-top:1px solid var(--line)}
+ td::before{display:block;content:attr(data-label);font-size:13px;font-weight:600;color:var(--accent);margin-bottom:3px}
+ #glossary td::before{content:none}
+}
+@media print{.links,.filter,#term,#empty{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Справочник MPLAB X IDE 6.35</h1>
+<small>Nikolajs Levcuks · 06.12.2026</small>
+<p>Состав среды, плагины, отличия от Microchip Studio, русско-английский словарь меню и терминов</p></div></header>
+<main class="wrap">
+<section id="contents"><h2>Оглавление</h2><ol>
+<li><a href="#overview">Общие сведения</a></li>
+<li><a href="#components">Состав и встроенные возможности</a></li>
+<li><a href="#plugins">Плагины и дополнения</a></li>
+<li><a href="#studio">Отличия от Microchip Studio</a></li>
+<li><a href="#glossary">Русско-английский словарь меню и терминов</a></li>
+<li><a href="#sources">Источники</a></li></ol></section>
+<section id="overview"><h2>Общие сведения</h2>
+<p>MPLAB X IDE — бесплатная среда разработки Microchip для её микроконтроллеров и цифровых сигнальных контроллеров. Работает в Windows, Linux и macOS. Справочник описывает версию 6.35 от 24 июля 2026 года (страница MPLAB X IDE).</p><ul><li><strong>Основа.</strong> Среда написана на Java на базе платформы NetBeans. Расширения поставляются как модули NetBeans с суффиксом .nbm и устанавливаются через окно Plugins (Plugins in the MPLAB X IDE).</li>
+<li><strong>Семейства кристаллов.</strong> 8-разрядные PIC и AVR, 16-разрядные PIC24 и dsPIC, 32-разрядные PIC32 и SAM. Поддержка AVR появилась в версии 5.05 (Microchip), импорт проектов Atmel Studio 7 и поддержка SAM — в версии 5.35 (Microchip).</li>
+<li><strong>Язык интерфейса.</strong> Только английский. Меню, сообщения и встроенная справка не локализованы; русской версии нет.</li>
+<li><strong>Старые программаторы.</strong> Версия 6.20 — последняя с поддержкой PICkit 3, ICD 3 и REAL ICE; начиная с 6.25 они не поддерживаются (блог Microchip).</li>
+<li><strong>Преемник.</strong> Для новых проектов Microchip рекомендует MPLAB Tools for VS Code. Проекты MPLAB X он распознаёт по папке с расширением .X и предлагает импортировать (MPLAB Development Ecosystem).</li></ul>
+<div class="links"><a href="#contents">К оглавлению</a><a href="#components">Состав и встроенные возможности →</a></div></section>
+<section id="components"><h2>Состав и встроенные возможности</h2>
+<p>В среду встроены редактор, управление проектами, отладка и программирование; компиляторы и часть инструментов ставятся отдельно или как плагины. Связь инструментов с IDE описана в разделе Development Tools Ecosystem and MPLAB X IDE.</p><table><thead><tr><th scope="col">Компонент</th><th scope="col">Что делает</th><th scope="col">Как подключён</th></tr></thead><tbody>
+<tr><th scope="row">Редактор</th><td>Подсветка синтаксиса, автодополнение, переход по ссылкам к объявлениям и include, серым показаны неактивные блоки #ifdef</td><td>Встроен</td></tr>
+<tr><th scope="row">Управление проектами</th><td>Несколько проектов и конфигураций, импорт проектов MPLAB 8, встроенное сравнение файлов (Diff), локальная история</td><td>Встроен</td></tr>
+<tr><th scope="row">Отладчики и программаторы</th><td>PICkit, SNAP, ICD, ICE; одновременная отладка нескольких целей из одной установки</td><td>Встроены</td></tr>
+<tr><th scope="row">Симулятор</th><td>Программная отладка без железа</td><td>Встроен</td></tr>
+<tr><th scope="row">I/O View</th><td>Обзор регистров устройства, проверка и изменение состояния выводов, контекстная справка по даташиту</td><td>Встроен</td></tr>
+<tr><th scope="row">Dashboard</th><td>Сводка по проекту и использованию памяти по данным компилятора</td><td>Встроен</td></tr>
+<tr><th scope="row">MPLAB Data Visualizer</th><td>Графики переменных и потоковых данных в реальном времени, вывод терминала</td><td>Встроена поддержка, включается кнопкой на панели</td></tr>
+<tr><th scope="row">Компиляторы MPLAB XC8, XC16, XC32</th><td>Сборка проектов; Compiler Advisor сравнивает расход памяти при разных оптимизациях</td><td>Устанавливаются отдельно, IDE их находит</td></tr>
+<tr><th scope="row">MPLAB Code Configurator (MCC)</th><td>Графическая настройка периферии и генерация кода на C</td><td>Плагин, ставится через Tools &gt; Plugins</td></tr>
+<tr><th scope="row">MPLAB IPE</th><td>Отдельное приложение для программирования устройств, в том числе в производстве</td><td>Использует ядро IDE и драйверы программаторов</td></tr>
+<tr><th scope="row">CI/CD Wizard</th><td>Создание файлов проекта для сборки в Docker и Jenkins</td><td>Встроен, начиная с 6.0</td></tr>
+<tr><th scope="row">MPLAB Discover</th><td>Примеры проектов и материалы Microchip внутри окна IDE</td><td>Кнопка на панели</td></tr>
+</tbody></table>
+<div class="links"><a href="#overview">← Общие сведения</a><a href="#contents">К оглавлению</a><a href="#plugins">Плагины и дополнения →</a></div></section>
+<section id="plugins"><h2>Плагины и дополнения</h2>
+<p>Плагины управляются в окне Tools &gt; Plugins: там устанавливаются плагины Microchip и сторонних авторов, просматриваются уже установленные, настраиваются и обновляются (Plugins in the MPLAB X IDE). Microchip предлагает после установки IDE регулярно открывать это окно для проверки обновлений (страница MPLAB).</p><table><thead><tr><th scope="col">Плагин</th><th scope="col">Назначение</th></tr></thead><tbody>
+<tr><th scope="row">MPLAB Code Configurator (MCC)</th><td>Генератор кода для периферии. Содержимое выбирается в MCC Content Manager: MCC Melody (PIC, AVR, dsPIC), MCC Classic, MPLAB Harmony (основной вариант для 32-разрядных кристаллов)</td></tr>
+<tr><th scope="row">MPLAB Data Visualizer</th><td>Графики переменных, функций и данных по питанию во время работы программы</td></tr>
+<tr><th scope="row">MPLAB Discover</th><td>Примеры проектов и материалы в окне IDE</td></tr>
+<tr><th scope="row">Application Launcher</th><td>Запуск любых настраиваемых приложений из IDE</td></tr>
+<tr><th scope="row">Code Profiler</th><td>Профилирование функций с временными метками; работает с MPLAB REAL ICE, поэтому в версиях после 6.20 для него нет поддерживаемого оборудования</td></tr>
+<tr><th scope="row">Halt Notifier</th><td>Уведомление по почте об остановке программы</td></tr>
+<tr><th scope="row">PC-lint</th><td>Проверка исходного кода на ошибки и соответствие MISRA</td></tr>
+<tr><th scope="row">Data Monitor and Control Interface (DMCI)</th><td>Окно мониторинга и управления данными при отладке</td></tr>
+<tr><th scope="row">MPLAB X SDK</th><td>Набор для разработки собственных плагинов: документация, примеры, библиотеки MDBCore API</td></tr>
+</tbody></table><p>Вне IDE с ней связаны облачная среда MPLAB Xpress (в неё тоже входит MCC), MPLAB Device Blocks for Simulink и MPLAB PowerSmart Development Suite. MPLAB Tools for VS Code дают те же MCC и Data Visualizer в редакторе VS Code (MPLAB Code Configurator).</p>
+<div class="links"><a href="#components">← Состав и встроенные возможности</a><a href="#contents">К оглавлению</a><a href="#studio">Отличия от Microchip Studio →</a></div></section>
+<section id="studio"><h2>Отличия от Microchip Studio</h2>
+<p>Microchip Studio (ранее Atmel Studio) — среда только для AVR и SAM, а MPLAB X IDE охватывает все семейства Microchip и продолжает развиваться. Для Microchip Studio на сайте указано, что он не рекомендуется для новых проектов и не поддерживает часть новых изделий (Microchip Studio).</p><p>Кристаллы PIC в Microchip Studio не поддерживаются. Для работы с AVR в старой среде Microchip отмечает, что переход на MPLAB Tools for VS Code для этих проектов проходит естественнее, чем миграция в MPLAB X IDE (Microchip Development Tools).</p><table><thead><tr><th scope="col">Параметр</th><th scope="col">MPLAB X IDE</th><th scope="col">Microchip Studio</th></tr></thead><tbody>
+<tr><th scope="row">Кристаллы</th><td>PIC, PIC24, dsPIC, PIC32, AVR, SAM</td><td>AVR и SAM (описание)</td></tr>
+<tr><th scope="row">Основа</th><td>NetBeans, Java</td><td>Оболочка Visual Studio</td></tr>
+<tr><th scope="row">ОС</th><td>Windows, Linux, macOS</td><td>Только Windows</td></tr>
+<tr><th scope="row">Текущая версия</th><td>6.35 от 24.07.2026</td><td>7.0.2594 от 20.06.2022 (загрузка)</td></tr>
+<tr><th scope="row">Компиляторы</th><td>MPLAB XC8, XC16, XC32; для AVR также AVR-GCC и IAR</td><td>AVR-GCC, ARM-GCC; XC8 подключается как интеграция (руководство XC8)</td></tr>
+<tr><th scope="row">Генератор кода</th><td>MCC (Melody, Classic), Harmony</td><td>Atmel START; MCC тоже может работать с этой средой (описание MCC)</td></tr>
+<tr><th scope="row">Термины</th><td>Main Project, Configuration Bits</td><td>Startup Project, Fuses (сравнение)</td></tr>
+<tr><th scope="row">Перенос проектов</th><td>Импорт проектов Studio 7 с версии 5.35</td><td>—</td></tr>
+</tbody></table>
+<div class="links"><a href="#plugins">← Плагины и дополнения</a><a href="#contents">К оглавлению</a><a href="#glossary">Русско-английский словарь меню и терминов →</a></div></section>
+<section id="glossary"><h2>Русско-английский словарь меню и терминов</h2>
+<p>Интерфейс среды английский, поэтому в словаре первым стоит английский вариант, за ним — перевод.</p><label class="filter" for="term">Поиск по словарю</label>
+<input id="term" type="search" placeholder="Например, Breakpoint или точка останова" autocomplete="off">
+<p id="empty" role="status" hidden>Термины не найдены.</p>
+<table><thead><tr><th scope="col">Английский</th><th scope="col">Русский</th></tr></thead><tbody>
+<tr><th scope="row">File / Edit / View</th><td>Файл / Правка / Вид</td></tr>
+<tr><th scope="row">Navigate</th><td>Переход по коду</td></tr>
+<tr><th scope="row">Source</th><td>Исходный код (форматирование, комментарии)</td></tr>
+<tr><th scope="row">Refactor</th><td>Рефакторинг</td></tr>
+<tr><th scope="row">Production</th><td>Сборка и программирование</td></tr>
+<tr><th scope="row">Debug</th><td>Отладка</td></tr>
+<tr><th scope="row">Team</th><td>Команда (системы контроля версий)</td></tr>
+<tr><th scope="row">Tools</th><td>Сервис (плагины, настройки, пакеты)</td></tr>
+<tr><th scope="row">Window / Help</th><td>Окно / Справка</td></tr>
+<tr><th scope="row">New Project</th><td>Новый проект</td></tr>
+<tr><th scope="row">Open Project / Close Project</th><td>Открыть проект / Закрыть проект</td></tr>
+<tr><th scope="row">Project Properties</th><td>Свойства проекта</td></tr>
+<tr><th scope="row">Main Project</th><td>Главный проект (в Studio — Startup Project)</td></tr>
+<tr><th scope="row">Set as Main Project</th><td>Сделать главным проектом</td></tr>
+<tr><th scope="row">Configuration</th><td>Конфигурация проекта</td></tr>
+<tr><th scope="row">Build / Clean and Build</th><td>Собрать / Очистить и собрать</td></tr>
+<tr><th scope="row">Make and Program Device</th><td>Собрать и запрограммировать устройство</td></tr>
+<tr><th scope="row">Run Project / Debug Project</th><td>Запустить проект / Отладка проекта</td></tr>
+<tr><th scope="row">Pause / Continue</th><td>Пауза / Продолжить</td></tr>
+<tr><th scope="row">Step Over / Step Into / Step Out</th><td>Шаг без захода в функцию / шаг с заходом / выход из функции</td></tr>
+<tr><th scope="row">Reset</th><td>Сброс</td></tr>
+<tr><th scope="row">Breakpoint</th><td>Точка останова</td></tr>
+<tr><th scope="row">Watch / Variables / Call Stack</th><td>Окно слежения / Переменные / Стек вызовов</td></tr>
+<tr><th scope="row">Configuration Bits</th><td>Биты конфигурации (в Studio — Fuses)</td></tr>
+<tr><th scope="row">Hardware Tool</th><td>Аппаратный инструмент (программатор или отладчик)</td></tr>
+<tr><th scope="row">Compiler Toolchain</th><td>Набор инструментов компилятора</td></tr>
+<tr><th scope="row">Device / Family</th><td>Устройство / Семейство</td></tr>
+<tr><th scope="row">Device Family Pack (DFP)</th><td>Пакет поддержки семейства устройств</td></tr>
+<tr><th scope="row">Simulator</th><td>Симулятор</td></tr>
+<tr><th scope="row">Output</th><td>Окно вывода (журнал сборки и отладки)</td></tr>
+<tr><th scope="row">Projects / Files / Classes / Dashboard</th><td>Проекты / Файлы / Классы / Сводка</td></tr>
+<tr><th scope="row">I/O View</th><td>Окно регистров и выводов устройства</td></tr>
+<tr><th scope="row">Plugins</th><td>Плагины</td></tr>
+<tr><th scope="row">Live Parsing</th><td>Фоновый разбор кода в редакторе</td></tr>
+<tr><th scope="row">IPE (Integrated Programming Environment)</th><td>Интегрированная среда программирования</td></tr>
+</tbody></table>
+<div class="links"><a href="#studio">← Отличия от Microchip Studio</a><a href="#contents">К оглавлению</a><a href="#sources">Источники →</a></div></section>
+<section id="sources"><h2>Источники</h2>
+<ol><li><a href="https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide" target="_blank" rel="noopener">MPLAB X IDE — Microchip</a></li>
+<li><a href="https://microchip.com/mplabx" target="_blank" rel="noopener">MPLAB X IDE Features</a></li>
+<li><a href="https://www.mouser.com/new/microchip/microchip-mplab-x-ide" target="_blank" rel="noopener">Описание MPLAB X IDE на Mouser</a></li>
+<li><a href="https://gallery.microchip.com/packages/mplab-x-sdk/6.0.0" target="_blank" rel="noopener">MPLAB X SDK 6.0 (CI/CD Wizard, Compiler Advisor)</a></li>
+<li><a href="https://onlinedocs.microchip.com/oxy/GUID-D79ACEBE-41BD-43EF-8E1B-9462847AE13E-en-US-12/GUID-8588DFB5-E337-4696-AE6D-C11AE0E6C20A.html" target="_blank" rel="noopener">Development Tools Ecosystem and MPLAB X IDE</a></li>
+<li><a href="https://onlinedocs.microchip.com/oxy/GUID-D79ACEBE-41BD-43EF-8E1B-9462847AE13E-en-US-12/GUID-95B0C2F3-716D-4E0C-A472-0EB5F7C1359A.html" target="_blank" rel="noopener">Plugin Toolbars</a></li>
+<li><a href="https://developerhelp.microchip.com/xwiki/bin/view/software-tools/x/plugins/" target="_blank" rel="noopener">Plugins in the MPLAB X IDE</a></li>
+<li><a href="https://developerhelp.microchip.com/xwiki/bin/view/software-tools/x/plugins/microchip-plugins" target="_blank" rel="noopener">Microchip Plugins available in the MPLAB X IDE</a></li>
+<li><a href="https://gallery.microchip.com/packages/mplab-x-sdk/" target="_blank" rel="noopener">MPLAB X SDK</a></li>
+<li><a href="https://www.microchip.com/EN-US/TOOLS-RESOURCES/CONFIGURE/MPLAB-CODE-CONFIGURATOR" target="_blank" rel="noopener">MPLAB Code Configurator</a></li>
+<li><a href="https://www.microchip.com/mplab/microchip-studio" target="_blank" rel="noopener">Microchip Studio</a></li>
+<li><a href="https://developerhelp.microchip.com/xwiki/bin/view/software-tools/x/migrate/studio" target="_blank" rel="noopener">Migrating from Atmel Studio IDE to the MPLAB X IDE</a></li>
+<li><a href="https://onlinedocs.microchip.com/oxy/GUID-110F0CCA-ADE7-4A57-93D5-5220700D56BC-en-US-4/GUID-E07C8C69-ED6A-4973-ACB7-D96054E4A9AE.html" target="_blank" rel="noopener">Microchip Development Tools</a></li>
+<li><a href="https://www.microchip.com/en-us/about/media-center/blog/2024/discontinued-ide-support-for-gen3-tools?utm_bu=devtools" target="_blank" rel="noopener">MPLAB X IDE v6.25: прекращение поддержки старых отладчиков</a></li></ol>
+<div class="links"><a href="#glossary">← Русско-английский словарь меню и терминов</a><a href="#contents">К оглавлению</a></div></section>
+</main>
+<script src="../Site.js"></script>
+<script>
+for(const table of document.querySelectorAll('table')){
+ const labels=Array.from(table.tHead.rows[0].cells,cell=>cell.textContent);
+ for(const row of table.tBodies[0].rows){
+  for(const cell of row.cells)cell.dataset.label=labels[cell.cellIndex];
+ }
+}
+const search=document.getElementById('term');
+const entries=Array.from(document.querySelectorAll('#glossary tbody tr'));
+function filterTerms(){
+ const query=search.value.trim().toLowerCase();
+ let found=false;
+ for(const entry of entries){
+  entry.hidden=!entry.textContent.toLowerCase().includes(query);
+  if(!entry.hidden)found=true;
+ }
+ document.getElementById('empty').hidden=found;
+}
+search.addEventListener('input',filterTerms);
+filterTerms();
+</script>
+</body></html>

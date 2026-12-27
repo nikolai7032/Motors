@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Калькулятор соединений резисторов и конденсаторов</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:980px;margin:auto;padding:0 16px}
+header .wrap{padding-block:20px}
+h1{font-size:clamp(23px,4vw,30px);line-height:1.2;margin:0 0 6px}
+main{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;padding-block:20px;align-items:start}
+section{min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+h2{font-size:20px;margin:0 0 14px}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+legend{font-size:14px;font-weight:600;margin-bottom:6px;padding:0}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices label{display:flex;align-items:center;gap:6px;padding:10px 8px;cursor:pointer;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.choices label:has(:checked){background:var(--soft);border-color:var(--accent)}
+input[type=radio]{margin:0;accent-color:var(--accent)}
+.row{display:grid;grid-template-columns:2.5em minmax(0,1fr) minmax(76px,100px) 38px;align-items:center;gap:8px;margin:9px 0}
+input,select,button{padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;min-width:0}
+button{cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row button{padding:7px;line-height:1.5;font-size:18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.actions button{flex:1}
+#calculate{background:var(--accent);color:var(--bg);font-weight:600}
+#calculate:hover{background:var(--soft);color:var(--text)}
+#error{color:#a53631;margin:10px 0 0}
+:root[data-theme=dark] #error{color:#ffb1ac}
+input[aria-invalid=true]{border-color:#d94b47}
+figure{margin:0}
+img{display:block;width:100%;height:auto;filter:invert(1);border-radius:8px}
+:root[data-theme=dark] img{filter:none}
+figcaption{margin:10px 0 16px;text-align:center;font-size:15px}
+#formula{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center;font-size:18px}
+#result{margin-top:20px}
+dl{margin:0}
+dl div{display:flex;align-items:baseline;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding:9px 0}
+dt{font-weight:600}
+dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+#mark{margin:12px 0 0}
+@media(max-width:800px){main{grid-template-columns:1fr}.wrap{padding-inline:12px}section{padding:14px}}
+@media(max-width:420px){.row{grid-template-columns:2em minmax(0,1fr) 80px 34px;gap:5px}.choices label{padding:8px 5px;font-size:13px}.actions button{font-size:14px;padding:9px 6px}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Калькулятор соединений резисторов и конденсаторов</h1><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<section><h2>Параметры элементов</h2>
+<form id="calculator" novalidate>
+<fieldset><legend>Тип элемента</legend><div class="choices">
+<label><input type="radio" name="type" value="resistor" checked>Резистор</label>
+<label><input type="radio" name="type" value="capacitor">Конденсатор</label>
+</div></fieldset>
+<fieldset><legend>Соединение</legend><div class="choices">
+<label><input type="radio" name="mode" value="parallel" checked>Параллельное</label>
+<label><input type="radio" name="mode" value="series">Последовательное</label>
+</div></fieldset>
+<div id="elements"></div>
+<button type="button" id="add">+ Добавить элемент</button>
+<p id="error" role="alert" hidden></p>
+<div class="actions"><button id="calculate" type="submit">Рассчитать</button><button type="button" id="reset">Сбросить</button></div>
+</form>
+</section>
+<section>
+<h2>Схема соединения</h2>
+<figure><img id="diagram" alt=""><figcaption id="caption"></figcaption></figure>
+<div id="formula"></div>
+<div id="result" aria-live="polite" hidden>
+<h2 id="quantity"></h2>
+<dl id="values"></dl>
+<p id="mark"></p>
+</div>
+</section>
+</main>
+<script src="../Site.js"></script>
+<script>
+const diagrams = {"capacitor_parallel": "data:image/png;base64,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", "capacitor_series": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtoAAADqCAYAAACcC+K3AAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjksIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvJkbTWQAAAAlwSFlzAAAewgAAHsIBbtB1PgAABS1JREFUeJzt3TFuq0AUQFGI/k7oxnvxYr0Xu2MtpE6KX+V6ED5HomVe86QrhGBdluVYAACAP/U1ewAAALgioQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0AAAGhDQAAAaENAAABoQ0nMcZYjuP47zXGeNt9gL9jv+EzCW0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAj8mz3Ab2OM2SPAFNu2XfIswH7Du7xer9kj/HC60H4+n7NHgMt7PB6zRwAi9ptPtq7r7BF+8OoIAAAEhDYAAASENgAABIQ2AAAEhDYAAASENgAABIQ2AAAETvcd7dvtNnsEmGLbtrd9//Z+vy/7vr/lLMB+w6c6XWif7Y8+cEX7vts1uCj7Defh1REAAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAisy7Ics4cAAICr8UQbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAAC37BRi/CNBqAuAAAAAElFTkSuQmCC", "resistor_parallel": "data:image/png;base64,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", "resistor_series": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtoAAADqCAYAAACcC+K3AAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjksIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvJkbTWQAAAAlwSFlzAAAewgAAHsIBbtB1PgAABatJREFUeJzt3cFtIzkQQFFqMIACoU5WLnasci7ySR2ITt7znlYD7B+2pfciKBBdwD8QzcMY43sAAAD/q1+rBwAAgGcktAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAICC0AQAgILQBACAgtAEAIPB79QCw2vF4HHPO1WO8pG3bxv1+Xz0GT8x+r2O/QWjDmHOO6/W6eoyXdD6fx9fX1+oxeGL2ex37Da6OAABAQmgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAwH+04QEfHx/jdrutHuNHOZ1O43K5rB4D/pP9/nP2Gx4jtOEBt9vNwwvwpOw3UHF1BAAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACu3uw5u3tbfUIvJg55+oRXpazp+YbW8fZs8LeHp/aXWhfr9fVIwB/yefn5+oRgIj9ZoXD4bB6hH9xdQQAAAJCGwAAAkIbAAACQhsAAAJCGwAAAkIbAAACQhsAAAK7+4/2+XxePQIvZs7pf6+LvL+/j23bVo/BE7Pf69hv2GFo7+1FH6CzbZudhydlv8HVEQAASAhtAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAI7O7BGtij0+m0eoQfx5nxU/hW/5wzg8cIbXjA5XJZPQIQsd9AxdURAAAICG0AAAgIbQAACAhtAAAICG0AAAgIbQAACAhtAAAIHMYY36uHgJWOx+OYc64e4yVt2zbu9/vqMXhi9nsd+w1CGwAAEq6OAABAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEBAaAMAQEBoAwBAQGgDAEDgHzr+aULq9rRiAAAAAElFTkSuQmCC"};
+const units = {
+ resistor: [['Ом',1],['кОм',1e3],['МОм',1e6]],
+ capacitor: [['пФ',1e-12],['нФ',1e-9],['мкФ',1e-6],['Ф',1]]
+};
+const byId = id => document.getElementById(id);
+const form = byId('calculator');
+const elements = byId('elements');
+const type = () => form.elements.type.value;
+const mode = () => form.elements.mode.value;
+const isSum = () => (type()==='resistor') === (mode()==='series');
+function updateDiagram(){
+ const name = type()+'_'+mode();
+ const symbol = type()==='resistor'?'R':'C';
+ const caption = (mode()==='parallel'?'Параллельное':'Последовательное')+
+  (type()==='resistor'?' соединение резисторов':' соединение конденсаторов');
+ byId('diagram').src = diagrams[name];
+ byId('diagram').alt = caption;
+ byId('caption').textContent = caption;
+ byId('formula').textContent = isSum()
+  ? symbol+' = '+symbol+'₁ + '+symbol+'₂ + …'
+  : '1/'+symbol+' = 1/'+symbol+'₁ + 1/'+symbol+'₂ + …';
+}
+function clearResult(){
+ byId('result').hidden = true;
+ byId('error').hidden = true;
+ for(const input of elements.querySelectorAll('input'))input.removeAttribute('aria-invalid');
+}
+function setUnits(select){
+ select.replaceChildren(...units[type()].map(([label],i)=>new Option(label,i)));
+ select.selectedIndex = type()==='resistor'?0:2;
+}
+function numberRows(){
+ Array.from(elements.children).forEach((row,i)=>{
+  const label = (type()==='resistor'?'R':'C')+(i+1);
+  row.querySelector('label').textContent=label;
+  row.querySelector('select').setAttribute('aria-label','Единица для '+label);
+  const remove=row.querySelector('button');
+  remove.disabled=elements.children.length===1;
+  remove.setAttribute('aria-label','Удалить '+label);
+ });
+}
+let nextId=0;
+function addElement(){
+ const row=document.createElement('div');
+ row.className='row';
+ const label=document.createElement('label');
+ const input=document.createElement('input');
+ input.type='text';
+ input.inputMode='decimal';
+ input.placeholder='0,0';
+ input.id='value'+(++nextId);
+ label.htmlFor=input.id;
+ const select=document.createElement('select');
+ setUnits(select);
+ const remove=document.createElement('button');
+ remove.type='button';
+ remove.textContent='×';
+ remove.onclick=()=>{
+  row.remove();
+  numberRows();
+  clearResult();
+ };
+ row.append(label,input,select,remove);
+ elements.append(row);
+ numberRows();
+ clearResult();
+ return input;
+}
+function reset(){
+ elements.replaceChildren();
+ addElement();
+ updateDiagram();
+}
+function format(value){
+ return Number(value.toPrecision(8)).toString().replace('.',',');
+}
+function marking(value){
+ const base=type()==='capacitor'?value/1e-12:value;
+ if(base<1||base>=1e11)return '';
+ let multiplier=0;
+ let digits=Math.round(base);
+ while(digits>=100 && multiplier<9){
+  multiplier++;
+  digits=Math.round(base/10**multiplier);
+ }
+ if(digits>=100)return '';
+ const exact=Math.abs(digits*10**multiplier-base)<=base*1e-12;
+ const code=String(digits).padStart(2,'0')+multiplier;
+ return (exact?'Код маркировки':'Ближайший код маркировки')+' — '+code;
+}
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ clearResult();
+ const values=[];
+ for(const row of elements.children){
+  const input=row.querySelector('input');
+  const raw=input.value.trim().replace(',','.');
+  const factor=units[type()][row.querySelector('select').selectedIndex][1];
+  const value=Number(raw)*factor;
+  if(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw)||!Number.isFinite(value)||value<=0){
+   input.setAttribute('aria-invalid','true');
+   byId('error').textContent='Введите положительное число для '+row.querySelector('label').textContent+'.';
+   byId('error').hidden=false;
+   input.focus();
+   return;
+  }
+  values.push(value);
+ }
+ const answer=isSum()?values.reduce((sum,v)=>sum+v,0):1/values.reduce((sum,v)=>sum+1/v,0);
+ if(!Number.isFinite(answer)||answer<=0){
+  byId('error').textContent='Значение вне диапазона расчёта.';
+  byId('error').hidden=false;
+  return;
+ }
+ byId('quantity').textContent=type()==='resistor'?'Общее сопротивление':'Общая ёмкость';
+ const list=byId('values');
+ list.replaceChildren();
+ const output=type()==='resistor'?units.resistor:[...units.capacitor].reverse();
+ for(const [label,factor] of output){
+  const row=document.createElement('div');
+  const unit=document.createElement('dt');
+  const value=document.createElement('dd');
+  unit.textContent=label;
+  value.textContent=format(answer/factor);
+  row.append(unit,value);
+  list.append(row);
+ }
+ const code=marking(answer);
+ byId('mark').textContent=code;
+ byId('mark').hidden=!code;
+ byId('result').hidden=false;
+});
+form.addEventListener('input',event=>{
+ clearResult();
+ if(event.target.name==='type'){
+  for(const select of elements.querySelectorAll('select'))setUnits(select);
+  numberRows();
+ }
+ if(event.target.type==='radio')updateDiagram();
+});
+byId('add').onclick=()=>addElement().focus();
+byId('reset').onclick=reset;
+reset();
+</script>
+</body></html>

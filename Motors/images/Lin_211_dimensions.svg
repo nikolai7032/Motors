@@ -1,0 +1,4135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 612 300.36" style="enable-background:new 0 0 612 300.36;" xml:space="preserve">
+<style type="text/css">
+	
+		.st0{clip-path:url(#SVGID_2_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st1{clip-path:url(#SVGID_4_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st2{clip-path:url(#SVGID_6_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st3{clip-path:url(#SVGID_8_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st4{clip-path:url(#SVGID_10_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st5{clip-path:url(#SVGID_12_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st6{clip-path:url(#SVGID_14_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st7{clip-path:url(#SVGID_16_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st8{clip-path:url(#SVGID_18_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st9{clip-path:url(#SVGID_20_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st10{clip-path:url(#SVGID_22_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st11{clip-path:url(#SVGID_24_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st12{clip-path:url(#SVGID_26_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st13{clip-path:url(#SVGID_28_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st14{clip-path:url(#SVGID_30_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st15{clip-path:url(#SVGID_32_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st16{clip-path:url(#SVGID_34_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st17{clip-path:url(#SVGID_36_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st18{clip-path:url(#SVGID_38_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st19{clip-path:url(#SVGID_40_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st20{clip-path:url(#SVGID_42_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st21{clip-path:url(#SVGID_44_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st22{clip-path:url(#SVGID_46_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st23{clip-path:url(#SVGID_48_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st24{clip-path:url(#SVGID_50_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st25{clip-path:url(#SVGID_52_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st26{clip-path:url(#SVGID_54_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st27{clip-path:url(#SVGID_56_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st28{clip-path:url(#SVGID_58_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st29{clip-path:url(#SVGID_60_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st30{clip-path:url(#SVGID_62_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st31{clip-path:url(#SVGID_64_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st32{clip-path:url(#SVGID_66_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st33{clip-path:url(#SVGID_68_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st34{clip-path:url(#SVGID_70_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st35{clip-path:url(#SVGID_72_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st36{clip-path:url(#SVGID_74_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st37{clip-path:url(#SVGID_76_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st38{clip-path:url(#SVGID_78_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st39{clip-path:url(#SVGID_80_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st40{clip-path:url(#SVGID_82_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st41{clip-path:url(#SVGID_84_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st42{clip-path:url(#SVGID_86_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st43{clip-path:url(#SVGID_88_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st44{clip-path:url(#SVGID_90_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st45{clip-path:url(#SVGID_92_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st46{clip-path:url(#SVGID_94_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st47{clip-path:url(#SVGID_96_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st48{clip-path:url(#SVGID_98_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st49{clip-path:url(#SVGID_100_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st50{clip-path:url(#SVGID_102_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st51{clip-path:url(#SVGID_104_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st52{clip-path:url(#SVGID_106_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st53{clip-path:url(#SVGID_108_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st54{clip-path:url(#SVGID_110_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st55{clip-path:url(#SVGID_112_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st56{clip-path:url(#SVGID_114_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st57{clip-path:url(#SVGID_116_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st58{clip-path:url(#SVGID_118_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st59{clip-path:url(#SVGID_120_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st60{clip-path:url(#SVGID_122_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st61{clip-path:url(#SVGID_124_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st62{clip-path:url(#SVGID_126_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st63{clip-path:url(#SVGID_128_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st64{clip-path:url(#SVGID_130_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st65{clip-path:url(#SVGID_132_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st66{clip-path:url(#SVGID_134_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st67{clip-path:url(#SVGID_136_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st68{clip-path:url(#SVGID_138_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st69{clip-path:url(#SVGID_140_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st70{clip-path:url(#SVGID_142_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st71{clip-path:url(#SVGID_144_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st72{clip-path:url(#SVGID_146_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st73{clip-path:url(#SVGID_148_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st74{clip-path:url(#SVGID_150_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st75{clip-path:url(#SVGID_152_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st76{clip-path:url(#SVGID_154_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st77{clip-path:url(#SVGID_156_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st78{clip-path:url(#SVGID_158_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st79{clip-path:url(#SVGID_160_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st80{clip-path:url(#SVGID_162_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st81{clip-path:url(#SVGID_164_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st82{clip-path:url(#SVGID_166_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st83{clip-path:url(#SVGID_168_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st84{clip-path:url(#SVGID_170_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st85{clip-path:url(#SVGID_172_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st86{clip-path:url(#SVGID_174_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st87{clip-path:url(#SVGID_176_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st88{clip-path:url(#SVGID_178_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st89{clip-path:url(#SVGID_180_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st90{clip-path:url(#SVGID_182_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st91{clip-path:url(#SVGID_184_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st92{clip-path:url(#SVGID_186_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st93{clip-path:url(#SVGID_188_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st94{clip-path:url(#SVGID_190_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st95{clip-path:url(#SVGID_192_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st96{clip-path:url(#SVGID_194_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st97{clip-path:url(#SVGID_196_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st98{clip-path:url(#SVGID_198_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st99{clip-path:url(#SVGID_200_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st100{clip-path:url(#SVGID_202_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st101{clip-path:url(#SVGID_204_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st102{clip-path:url(#SVGID_206_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st103{clip-path:url(#SVGID_208_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st104{clip-path:url(#SVGID_210_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st105{clip-path:url(#SVGID_212_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st106{clip-path:url(#SVGID_214_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st107{clip-path:url(#SVGID_216_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st108{clip-path:url(#SVGID_218_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st109{clip-path:url(#SVGID_220_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st110{clip-path:url(#SVGID_222_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st111{clip-path:url(#SVGID_224_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st112{clip-path:url(#SVGID_226_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st113{clip-path:url(#SVGID_228_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st114{clip-path:url(#SVGID_230_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st115{clip-path:url(#SVGID_232_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st116{clip-path:url(#SVGID_234_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st117{clip-path:url(#SVGID_236_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st118{clip-path:url(#SVGID_238_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st119{clip-path:url(#SVGID_240_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st120{clip-path:url(#SVGID_242_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st121{clip-path:url(#SVGID_244_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st122{clip-path:url(#SVGID_246_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st123{clip-path:url(#SVGID_248_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st124{clip-path:url(#SVGID_250_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st125{clip-path:url(#SVGID_252_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st126{clip-path:url(#SVGID_254_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st127{clip-path:url(#SVGID_256_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st128{clip-path:url(#SVGID_258_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st129{clip-path:url(#SVGID_260_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st130{clip-path:url(#SVGID_262_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st131{clip-path:url(#SVGID_264_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st132{clip-path:url(#SVGID_266_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st133{clip-path:url(#SVGID_268_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st134{clip-path:url(#SVGID_270_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st135{clip-path:url(#SVGID_272_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st136{clip-path:url(#SVGID_274_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st137{clip-path:url(#SVGID_276_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st138{clip-path:url(#SVGID_278_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st139{clip-path:url(#SVGID_280_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st140{clip-path:url(#SVGID_282_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st141{clip-path:url(#SVGID_284_);}
+	.st142{clip-path:url(#SVGID_286_);}
+	.st143{clip-path:url(#SVGID_288_);}
+	
+		.st144{clip-path:url(#SVGID_290_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st145{clip-path:url(#SVGID_292_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st146{clip-path:url(#SVGID_294_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st147{clip-path:url(#SVGID_296_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st148{clip-path:url(#SVGID_298_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st149{clip-path:url(#SVGID_300_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st150{clip-path:url(#SVGID_302_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st151{clip-path:url(#SVGID_304_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st152{clip-path:url(#SVGID_306_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st153{clip-path:url(#SVGID_308_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st154{clip-path:url(#SVGID_310_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st155{clip-path:url(#SVGID_312_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st156{clip-path:url(#SVGID_314_);}
+	.st157{clip-path:url(#SVGID_316_);}
+	.st158{clip-path:url(#SVGID_318_);}
+	
+		.st159{clip-path:url(#SVGID_320_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st160{clip-path:url(#SVGID_322_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st161{clip-path:url(#SVGID_324_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st162{clip-path:url(#SVGID_326_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st163{clip-path:url(#SVGID_328_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st164{clip-path:url(#SVGID_330_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st165{clip-path:url(#SVGID_332_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st166{clip-path:url(#SVGID_334_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st167{clip-path:url(#SVGID_336_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st168{clip-path:url(#SVGID_338_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st169{clip-path:url(#SVGID_340_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st170{clip-path:url(#SVGID_342_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st171{clip-path:url(#SVGID_344_);}
+	.st172{clip-path:url(#SVGID_346_);}
+	.st173{clip-path:url(#SVGID_348_);}
+	.st174{clip-path:url(#SVGID_350_);}
+	.st175{clip-path:url(#SVGID_352_);}
+	.st176{clip-path:url(#SVGID_354_);}
+	.st177{clip-path:url(#SVGID_356_);}
+	
+		.st178{clip-path:url(#SVGID_358_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st179{clip-path:url(#SVGID_360_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st180{clip-path:url(#SVGID_362_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st181{clip-path:url(#SVGID_364_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st182{clip-path:url(#SVGID_366_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st183{clip-path:url(#SVGID_368_);}
+	.st184{clip-path:url(#SVGID_370_);}
+	.st185{clip-path:url(#SVGID_372_);}
+	.st186{clip-path:url(#SVGID_374_);}
+	.st187{clip-path:url(#SVGID_376_);}
+	.st188{clip-path:url(#SVGID_378_);}
+	.st189{clip-path:url(#SVGID_380_);}
+	
+		.st190{clip-path:url(#SVGID_382_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st191{clip-path:url(#SVGID_384_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st192{clip-path:url(#SVGID_386_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st193{clip-path:url(#SVGID_388_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st194{clip-path:url(#SVGID_390_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st195{clip-path:url(#SVGID_392_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st196{clip-path:url(#SVGID_394_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st197{clip-path:url(#SVGID_396_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st198{clip-path:url(#SVGID_398_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st199{clip-path:url(#SVGID_400_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st200{clip-path:url(#SVGID_402_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st201{clip-path:url(#SVGID_404_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st202{clip-path:url(#SVGID_406_);}
+	.st203{clip-path:url(#SVGID_408_);}
+	
+		.st204{clip-path:url(#SVGID_410_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st205{clip-path:url(#SVGID_412_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st206{clip-path:url(#SVGID_414_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st207{clip-path:url(#SVGID_416_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st208{clip-path:url(#SVGID_418_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st209{clip-path:url(#SVGID_420_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st210{clip-path:url(#SVGID_422_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st211{clip-path:url(#SVGID_424_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st212{clip-path:url(#SVGID_426_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st213{clip-path:url(#SVGID_428_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st214{clip-path:url(#SVGID_430_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st215{clip-path:url(#SVGID_432_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st216{clip-path:url(#SVGID_434_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st217{fill:none;}
+	
+		.st218{clip-path:url(#SVGID_436_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st219{clip-path:url(#SVGID_438_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st220{clip-path:url(#SVGID_440_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st221{clip-path:url(#SVGID_442_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st222{clip-path:url(#SVGID_444_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st223{clip-path:url(#SVGID_446_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st224{clip-path:url(#SVGID_448_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st225{clip-path:url(#SVGID_450_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st226{clip-path:url(#SVGID_452_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st227{clip-path:url(#SVGID_454_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st228{clip-path:url(#SVGID_456_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st229{clip-path:url(#SVGID_458_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st230{clip-path:url(#SVGID_460_);}
+	.st231{clip-path:url(#SVGID_462_);}
+	.st232{clip-path:url(#SVGID_464_);}
+	.st233{clip-path:url(#SVGID_466_);}
+	.st234{clip-path:url(#SVGID_468_);}
+	.st235{clip-path:url(#SVGID_470_);}
+	.st236{clip-path:url(#SVGID_472_);}
+	
+		.st237{clip-path:url(#SVGID_474_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st238{clip-path:url(#SVGID_476_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st239{clip-path:url(#SVGID_478_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st240{clip-path:url(#SVGID_480_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st241{clip-path:url(#SVGID_482_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st242{clip-path:url(#SVGID_484_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st243{clip-path:url(#SVGID_486_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st244{clip-path:url(#SVGID_488_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st245{clip-path:url(#SVGID_490_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st246{clip-path:url(#SVGID_492_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st247{clip-path:url(#SVGID_494_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st248{clip-path:url(#SVGID_496_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st249{clip-path:url(#SVGID_498_);fill:#626365;}
+	.st250{clip-path:url(#SVGID_500_);fill:#626365;}
+	
+		.st251{clip-path:url(#SVGID_502_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st252{clip-path:url(#SVGID_504_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st253{clip-path:url(#SVGID_506_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st254{clip-path:url(#SVGID_508_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st255{clip-path:url(#SVGID_510_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st256{clip-path:url(#SVGID_512_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st257{clip-path:url(#SVGID_514_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st258{clip-path:url(#SVGID_516_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st259{clip-path:url(#SVGID_518_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st260{clip-path:url(#SVGID_520_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st261{clip-path:url(#SVGID_522_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st262{clip-path:url(#SVGID_524_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st263{clip-path:url(#SVGID_526_);}
+	.st264{clip-path:url(#SVGID_528_);}
+	.st265{clip-path:url(#SVGID_530_);}
+	
+		.st266{clip-path:url(#SVGID_532_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st267{clip-path:url(#SVGID_534_);fill-rule:evenodd;clip-rule:evenodd;fill:#231F20;}
+	
+		.st268{clip-path:url(#SVGID_536_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st269{clip-path:url(#SVGID_538_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st270{clip-path:url(#SVGID_540_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st271{clip-path:url(#SVGID_542_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st272{clip-path:url(#SVGID_544_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st273{clip-path:url(#SVGID_546_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st274{clip-path:url(#SVGID_548_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st275{clip-path:url(#SVGID_550_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st276{clip-path:url(#SVGID_552_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st277{clip-path:url(#SVGID_554_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st278{clip-path:url(#SVGID_556_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st279{clip-path:url(#SVGID_558_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st280{clip-path:url(#SVGID_560_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st281{clip-path:url(#SVGID_562_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st282{clip-path:url(#SVGID_564_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st283{clip-path:url(#SVGID_566_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st284{clip-path:url(#SVGID_568_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st285{clip-path:url(#SVGID_570_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st286{clip-path:url(#SVGID_572_);fill:none;stroke:#231F20;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st287{clip-path:url(#SVGID_574_);}
+	.st288{clip-path:url(#SVGID_576_);}
+	.st289{clip-path:url(#SVGID_578_);}
+	.st290{clip-path:url(#SVGID_580_);}
+	.st291{clip-path:url(#SVGID_582_);}
+	.st292{clip-path:url(#SVGID_584_);}
+	.st293{clip-path:url(#SVGID_586_);}
+	.st294{clip-path:url(#SVGID_588_);}
+	.st295{clip-path:url(#SVGID_590_);}
+	.st296{clip-path:url(#SVGID_592_);}
+	.st297{clip-path:url(#SVGID_594_);}
+	.st298{clip-path:url(#SVGID_596_);}
+	
+		.st299{clip-path:url(#SVGID_598_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st300{clip-path:url(#SVGID_600_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st301{clip-path:url(#SVGID_602_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st302{clip-path:url(#SVGID_604_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st303{clip-path:url(#SVGID_606_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st304{clip-path:url(#SVGID_608_);fill-rule:evenodd;clip-rule:evenodd;fill:#626365;}
+	
+		.st305{clip-path:url(#SVGID_610_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st306{clip-path:url(#SVGID_612_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st307{clip-path:url(#SVGID_614_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st308{clip-path:url(#SVGID_616_);fill:none;stroke:#626365;stroke-width:0.719;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st309{clip-path:url(#SVGID_618_);}
+	.st310{clip-path:url(#SVGID_620_);}
+	.st311{clip-path:url(#SVGID_622_);}
+	.st312{clip-path:url(#SVGID_624_);fill:#FFFFFF;}
+	.st313{clip-path:url(#SVGID_626_);fill:#FFFFFF;}
+	.st314{clip-path:url(#SVGID_628_);}
+	.st315{clip-path:url(#SVGID_630_);}
+	.st316{clip-path:url(#SVGID_632_);}
+	.st317{clip-path:url(#SVGID_634_);}
+	.st318{clip-path:url(#SVGID_636_);fill:#FFFFFF;}
+	.st319{clip-path:url(#SVGID_638_);}
+	.st320{clip-path:url(#SVGID_640_);}
+	.st321{clip-path:url(#SVGID_642_);}
+	.st322{clip-path:url(#SVGID_644_);}
+	.st323{clip-path:url(#SVGID_646_);}
+	.st324{clip-path:url(#SVGID_648_);}
+	.st325{clip-path:url(#SVGID_650_);fill:#FFFFFF;}
+	.st326{clip-path:url(#SVGID_652_);}
+	.st327{clip-path:url(#SVGID_654_);fill:#626365;}
+	.st328{clip-path:url(#SVGID_656_);fill:#626365;}
+	.st329{clip-path:url(#SVGID_658_);fill:#FFFFFF;}
+	.st330{clip-path:url(#SVGID_660_);fill:#FFFFFF;}
+	.st331{clip-path:url(#SVGID_662_);fill:#626365;}
+	.st332{font-family:'ArialMT';}
+	.st333{font-size:9.25px;}
+</style>
+<g>
+	<defs>
+		<rect id="SVGID_1_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st0" d="M98.3,152.5l0.36-4.44c6.45-34.29,53.85-33.47,59.04,1.08l0.18,2.22v2.22l-0.18,2.28
+		c-1.48,12.99-11.55,23.88-24.54,25.92l-2.22,0.3l-2.22,0.18c-13.91,0.34-26.54-9.43-29.58-23.04l-0.48-2.28L98.3,152.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_3_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_4_">
+		<use xlink:href="#SVGID_3_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st1" d="M159.32,152.5l-0.06-2.28l-0.3-2.34l-0.42-2.22c-2.94-13.05-14.12-23.11-27.54-24.18l-2.28-0.18h-2.34
+		c-14.33,0.92-26.25,11.3-28.92,25.44l-0.36,2.28l-0.12,2.34v2.28l0.12,2.34c1.72,14.28,12.71,25.56,27,27.42l2.28,0.18l2.34,0.12
+		c14.55-0.45,26.49-10.24,29.82-24.36l0.42-2.22l0.3-2.34L159.32,152.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_5_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_6_">
+		<use xlink:href="#SVGID_5_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st2" d="M118.94,152.5l0.06-1.32l0.3-1.2c1.55-5.68,7.83-8.3,13.08-5.7l1.08,0.66l0.96,0.78
+		c4.3,4.29,3.83,10.68-0.96,14.28l-1.08,0.66l-1.14,0.48l-1.26,0.36c-5,1.21-10.34-2.55-10.98-7.8L118.94,152.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_7_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_8_">
+		<use xlink:href="#SVGID_7_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st3" d="M99.14,185.26l-0.18-0.78l-0.18-0.72c-1.38-3.27-6.27-2.86-7.02,0.72l-0.06,0.78l0.06,0.72
+		c0.75,3.58,5.64,3.99,7.02,0.72L99.14,185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_9_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_10_">
+		<use xlink:href="#SVGID_9_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st4" d="M164.54,119.74l-0.06-0.78l-0.18-0.72c-1.75-3.2-6.06-2.84-7.08,0.72l-0.06,0.78l0.06,0.78
+		c0.99,3.59,5.38,3.93,7.08,0.72l0.18-0.72L164.54,119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_11_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_12_">
+		<use xlink:href="#SVGID_11_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st5" d="M164.54,185.26l-0.06-0.78l-0.18-0.72c-1.59-3.22-6.14-2.94-7.08,0.72l-0.06,0.78l0.06,0.72
+		c0.94,3.66,5.49,3.94,7.08,0.72l0.18-0.72L164.54,185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_13_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_14_">
+		<use xlink:href="#SVGID_13_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st6" d="M99.14,119.74l-0.18-0.78l-0.18-0.72c-1.45-3.14-6.1-2.91-7.02,0.72l-0.06,0.78l0.06,0.78
+		c0.9,3.68,5.64,3.85,7.02,0.72l0.18-0.72L99.14,119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_15_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_16_">
+		<use xlink:href="#SVGID_15_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st7" d="M158,119.74l0.06-0.66l0.24-0.66c1.46-2.27,4.54-1.92,5.34,0.66l0.06,0.66l-0.06,0.72
+		c-0.73,2.54-3.94,2.85-5.34,0.66l-0.24-0.66L158,119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_17_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_18_">
+		<use xlink:href="#SVGID_17_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st8" d="M158,185.26l0.06-0.72l0.24-0.66c1.38-2.24,4.62-1.91,5.34,0.66l0.06,0.72l-0.06,0.66
+		c-0.8,2.58-3.88,2.93-5.34,0.66l-0.24-0.66L158,185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_19_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_20_">
+		<use xlink:href="#SVGID_19_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st9" d="M92.48,185.26l0.18-0.72c0.7-3.26,5.63-2.62,5.58,0.72l-0.06,0.66l-0.3,0.66c-1.06,2.29-4.83,1.83-5.22-0.66
+		L92.48,185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_21_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_22_">
+		<use xlink:href="#SVGID_21_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st10" d="M92.48,119.74l0.36-1.32c1.44-2.29,4.48-1.91,5.34,0.66l0.06,0.66l-0.06,0.72l-0.3,0.66l-0.36,0.48
+		l-0.48,0.54l-0.66,0.24l-0.66,0.18H95l-0.66-0.18l-0.54-0.24l-0.6-0.54l-0.36-0.48l-0.18-0.66L92.48,119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_23_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_24_">
+		<use xlink:href="#SVGID_23_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st11" d="M92.72,152.5l0.06-2.46l0.3-2.52l0.36-2.34c3.32-15.81,17.33-27.68,33.48-28.08h2.46l2.4,0.12
+		c16.29,1.84,29.01,14.07,31.44,30.3l0.24,2.52l0.12,2.46l-0.12,2.46l-0.24,2.46c-2.37,16.21-15.14,28.58-31.44,30.3l-2.4,0.18
+		h-2.46c-16.32-0.57-30.04-12.13-33.48-28.08l-0.36-2.4l-0.3-2.46L92.72,152.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_25_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_26_">
+		<use xlink:href="#SVGID_25_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st12" d="M95.54,112.84h65.22c3.37-0.03,6.61,2.66,6.96,6.06l0.06,0.96"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_27_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_28_">
+		<use xlink:href="#SVGID_27_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st13" x1="88.46" y1="185.14" x2="88.46" y2="119.86"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_29_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_30_">
+		<use xlink:href="#SVGID_29_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st14" d="M167.78,185.14l-0.06,0.96l-0.18,0.96c-0.76,2.64-3.09,4.56-5.76,5.04l-1.02,0.06H95.54
+		c-3,0.08-6.04-2.18-6.78-5.1l-0.24-0.96l-0.06-0.96"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_31_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_32_">
+		<use xlink:href="#SVGID_31_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st15" x1="167.78" y1="119.86" x2="167.78" y2="185.14"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_33_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_34_">
+		<use xlink:href="#SVGID_33_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st16" d="M88.46,119.86l0.06-0.96c0.46-3.1,2.9-5.54,6-6l1.02-0.06"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_35_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_36_">
+		<use xlink:href="#SVGID_35_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st17" x1="95.54" y1="192.16" x2="93.56" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_37_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_38_">
+		<use xlink:href="#SVGID_37_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st18" x1="162.68" y1="192.16" x2="160.76" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_39_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_40_">
+		<use xlink:href="#SVGID_39_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st19" d="M88.46,117.94l0.06-0.96c0.48-2.2,1.92-3.65,4.14-4.08l0.9-0.06"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_41_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_42_">
+		<use xlink:href="#SVGID_41_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st20" x1="167.78" y1="117.94" x2="167.78" y2="119.86"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_43_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_44_">
+		<use xlink:href="#SVGID_43_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st21" x1="167.78" y1="185.14" x2="167.78" y2="187.06"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_45_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_46_">
+		<use xlink:href="#SVGID_45_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st22" d="M93.56,192.16l-0.9-0.06c-2.13-0.37-3.82-2.05-4.14-4.2l-0.06-0.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_47_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_48_">
+		<use xlink:href="#SVGID_47_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st23" x1="93.56" y1="112.84" x2="95.54" y2="112.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_49_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_50_">
+		<use xlink:href="#SVGID_49_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st24" x1="160.76" y1="112.84" x2="162.68" y2="112.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_51_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_52_">
+		<use xlink:href="#SVGID_51_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st25" x1="88.46" y1="187.06" x2="88.46" y2="185.14"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_53_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_54_">
+		<use xlink:href="#SVGID_53_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st26" x1="88.46" y1="119.86" x2="88.46" y2="117.94"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_55_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_56_">
+		<use xlink:href="#SVGID_55_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st27" d="M162.68,112.84l0.9,0.06c1.96,0.3,3.96,2.11,4.14,4.08l0.06,0.96"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_57_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_58_">
+		<use xlink:href="#SVGID_57_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st28" d="M167.78,187.06l-0.06,0.84c-0.08,2.01-2.22,3.91-4.14,4.2l-0.9,0.06"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_59_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_60_">
+		<use xlink:href="#SVGID_59_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st29" points="161.78,117.1 162.32,117.34 162.86,117.7 163.28,118.24 163.58,118.9 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_61_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_62_">
+		<use xlink:href="#SVGID_61_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st30" points="92.66,118.9 93.02,118.24 93.38,117.7 93.86,117.34 94.52,117.1 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_63_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_64_">
+		<use xlink:href="#SVGID_63_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st31" points="94.52,187.9 93.86,187.66 93.38,187.18 93.02,186.7 92.66,186.1 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_65_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_66_">
+		<use xlink:href="#SVGID_65_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st32" points="163.58,186.1 163.28,186.7 162.86,187.18 162.32,187.66 161.78,187.9 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_67_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_68_">
+		<use xlink:href="#SVGID_67_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st33" x1="150.08" y1="198.58" x2="150.08" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_69_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_70_">
+		<use xlink:href="#SVGID_69_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st34" points="106.16,192.16 106.16,198.58 150.08,198.58 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_71_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_72_">
+		<use xlink:href="#SVGID_71_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st35" x1="140.54" y1="240.1" x2="140.54" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_73_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_74_">
+		<use xlink:href="#SVGID_73_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st36" x1="144.5" y1="240.1" x2="144.5" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_75_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_76_">
+		<use xlink:href="#SVGID_75_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st37" x1="111.74" y1="240.1" x2="111.74" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_77_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_78_">
+		<use xlink:href="#SVGID_77_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st38" x1="115.7" y1="240.1" x2="115.7" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_79_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_80_">
+		<use xlink:href="#SVGID_79_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st39" x1="127.22" y1="198.58" x2="127.22" y2="231.4"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_81_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_82_">
+		<use xlink:href="#SVGID_81_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st40" x1="123.26" y1="198.58" x2="123.26" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_83_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_84_">
+		<use xlink:href="#SVGID_83_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st41" x1="132.98" y1="198.58" x2="132.98" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_85_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_86_">
+		<use xlink:href="#SVGID_85_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st42" x1="129.02" y1="198.58" x2="129.02" y2="234.52"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_87_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_88_">
+		<use xlink:href="#SVGID_87_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st43" x1="115.7" y1="198.58" x2="115.7" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_89_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_90_">
+		<use xlink:href="#SVGID_89_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st44" x1="111.74" y1="198.58" x2="111.74" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_91_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_92_">
+		<use xlink:href="#SVGID_91_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st45" x1="144.5" y1="198.58" x2="144.5" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_93_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_94_">
+		<use xlink:href="#SVGID_93_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st46" x1="140.54" y1="198.58" x2="140.54" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_95_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_96_">
+		<use xlink:href="#SVGID_95_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st47" points="123.26,264.34 123.32,264.34 127.1,264.34 127.22,264.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_97_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_98_">
+		<use xlink:href="#SVGID_97_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st48" points="129.02,264.34 129.08,264.34 132.86,264.34 132.98,264.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_99_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_100_">
+		<use xlink:href="#SVGID_99_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st49" points="111.74,264.34 111.8,264.34 115.58,264.34 115.7,264.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_101_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_102_">
+		<use xlink:href="#SVGID_101_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st50" points="140.54,264.34 140.6,264.34 144.38,264.34 144.5,264.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_103_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_104_">
+		<use xlink:href="#SVGID_103_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st51" x1="127.22" y1="238.6" x2="127.22" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_105_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_106_">
+		<use xlink:href="#SVGID_105_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st52" x1="123.26" y1="240.1" x2="123.26" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_107_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_108_">
+		<use xlink:href="#SVGID_107_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st53" x1="132.98" y1="240.1" x2="132.98" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_109_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_110_">
+		<use xlink:href="#SVGID_109_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st54" x1="129.02" y1="241.72" x2="129.02" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_111_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_112_">
+		<use xlink:href="#SVGID_111_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st55" d="M128.12,145.36l2.16,0.36c6.7,2.42,6.59,11.7-0.54,13.68l-1.08,0.18h-1.08c-7.83-1-8.97-11.1-1.62-13.86
+		l1.08-0.18L128.12,145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_113_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_114_">
+		<use xlink:href="#SVGID_113_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st56" d="M128.12,146.8l0.96,0.18l1.02,0.18c5.36,2.11,4.67,9.94-1.02,10.86l-0.96,0.12l-1.02-0.12
+		c-5.52-0.96-6.41-8.7-0.9-10.86l0.9-0.18L128.12,146.8"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_115_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_116_">
+		<use xlink:href="#SVGID_115_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st57" points="102.74,240.1 126.62,240.1 127.04,238.3 129.14,241.9 129.62,240.1 153.5,240.1 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_117_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_118_">
+		<use xlink:href="#SVGID_117_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st58" points="102.74,232.9 126.62,232.9 127.04,231.1 129.14,234.7 129.62,232.9 153.5,232.9 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_119_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_120_">
+		<use xlink:href="#SVGID_119_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st59" points="394.99,122.68 394.99,122.86 394.99,135.7 394.99,137.62 394.99,139.54 394.99,182.14 
+		394.99,182.26 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_121_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_122_">
+		<use xlink:href="#SVGID_121_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st60" points="396.42,183.7 396.42,183.58 396.42,121.42 396.42,121.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_123_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_124_">
+		<use xlink:href="#SVGID_123_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st61" x1="394.99" y1="122.68" x2="396.42" y2="121.3"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_125_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_126_">
+		<use xlink:href="#SVGID_125_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st62" x1="394.99" y1="182.26" x2="396.42" y2="183.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_127_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_128_">
+		<use xlink:href="#SVGID_127_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st63" points="420.79,171.7 420.79,130.78 421.39,130.78 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_129_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_130_">
+		<use xlink:href="#SVGID_129_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st64" x1="421.38" y1="171.7" x2="420.78" y2="171.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_131_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_132_">
+		<use xlink:href="#SVGID_131_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st65" points="421.38,192.16 421.38,192.1 421.38,186.1 421.38,185.14 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_133_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_134_">
+		<use xlink:href="#SVGID_133_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st66" points="421.38,119.86 421.38,118.9 421.38,112.9 421.38,112.84 400.68,112.84 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_135_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_136_">
+		<use xlink:href="#SVGID_135_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st67" x1="400.68" y1="192.16" x2="421.38" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_137_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_138_">
+		<use xlink:href="#SVGID_137_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st68" x1="421.38" y1="130.78" x2="421.38" y2="119.86"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_139_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_140_">
+		<use xlink:href="#SVGID_139_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st69" x1="421.38" y1="185.14" x2="421.38" y2="171.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_141_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_142_">
+		<use xlink:href="#SVGID_141_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st70" points="400.68,112.84 400.68,112.9 400.68,192.1 400.68,192.16 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_143_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_144_">
+		<use xlink:href="#SVGID_143_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st71" x1="396.42" y1="121.3" x2="400.68" y2="121.3"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_145_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_146_">
+		<use xlink:href="#SVGID_145_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st72" x1="396.42" y1="183.7" x2="400.68" y2="183.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_147_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_148_">
+		<use xlink:href="#SVGID_147_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st73" x1="420.79" y1="171.34" x2="421.39" y2="171.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_149_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_150_">
+		<use xlink:href="#SVGID_149_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st74" x1="421.38" y1="133.66" x2="420.78" y2="133.66"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_151_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_152_">
+		<use xlink:href="#SVGID_151_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st75" points="421.38,112.84 421.38,112.9 421.38,118.9 421.38,119.86 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_153_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_154_">
+		<use xlink:href="#SVGID_153_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st76" x1="421.38" y1="171.34" x2="421.38" y2="185.14"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_155_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_156_">
+		<use xlink:href="#SVGID_155_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st77" x1="421.38" y1="119.86" x2="421.38" y2="133.66"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_157_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_158_">
+		<use xlink:href="#SVGID_157_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st78" points="421.38,185.14 421.38,186.1 421.38,192.1 421.38,192.16 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_159_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_160_">
+		<use xlink:href="#SVGID_159_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st79" x1="421.38" y1="112.84" x2="469.8" y2="112.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_161_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_162_">
+		<use xlink:href="#SVGID_161_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st80" x1="420.79" y1="171.34" x2="420.79" y2="133.66"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_163_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_164_">
+		<use xlink:href="#SVGID_163_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st81" x1="470.41" y1="171.34" x2="470.41" y2="133.66"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_165_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_166_">
+		<use xlink:href="#SVGID_165_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st82" x1="421.38" y1="192.16" x2="469.8" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_167_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_168_">
+		<use xlink:href="#SVGID_167_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st83" points="469.8,185.14 469.8,171.34 470.41,171.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_169_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_170_">
+		<use xlink:href="#SVGID_169_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st84" points="470.41,133.66 469.8,133.66 469.8,119.86 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_171_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_172_">
+		<use xlink:href="#SVGID_171_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st85" x1="470.41" y1="132.04" x2="470.41" y2="172.96"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_173_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_174_">
+		<use xlink:href="#SVGID_173_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st86" x1="469.8" y1="132.04" x2="470.41" y2="132.04"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_175_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_176_">
+		<use xlink:href="#SVGID_175_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st87" x1="470.41" y1="172.96" x2="469.8" y2="172.96"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_177_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_178_">
+		<use xlink:href="#SVGID_177_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st88" points="486.91,192.16 489.67,192.16 489.67,183.82 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_179_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_180_">
+		<use xlink:href="#SVGID_179_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st89" x1="486.91" y1="191.26" x2="486.91" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_181_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_182_">
+		<use xlink:href="#SVGID_181_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st90" points="482.04,117.94 482.04,116.98 482.04,112.9 482.04,112.84 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_183_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_184_">
+		<use xlink:href="#SVGID_183_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st91" x1="486.91" y1="126.1" x2="486.91" y2="126.88"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_185_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_186_">
+		<use xlink:href="#SVGID_185_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st92" x1="489.67" y1="175.3" x2="486.9" y2="178.12"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_187_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_188_">
+		<use xlink:href="#SVGID_187_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st93" x1="489.67" y1="121.18" x2="489.67" y2="112.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_189_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_190_">
+		<use xlink:href="#SVGID_189_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st94" points="482.04,192.16 482.04,192.1 482.04,187.9 482.04,187.06 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_191_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_192_">
+		<use xlink:href="#SVGID_191_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st95" x1="486.91" y1="192.16" x2="482.05" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_193_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_194_">
+		<use xlink:href="#SVGID_193_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st96" x1="482.04" y1="178.12" x2="486.9" y2="178.12"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_195_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_196_">
+		<use xlink:href="#SVGID_195_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st97" x1="482.04" y1="187.06" x2="482.04" y2="178.12"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_197_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_198_">
+		<use xlink:href="#SVGID_197_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st98" points="489.67,129.7 489.67,127.18 489.67,121.18 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_199_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_200_">
+		<use xlink:href="#SVGID_199_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st99" x1="486.91" y1="126.88" x2="489.67" y2="129.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_201_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_202_">
+		<use xlink:href="#SVGID_201_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st100" points="486.91,126.88 482.05,126.88 482.05,117.94 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_203_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_204_">
+		<use xlink:href="#SVGID_203_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st101" points="489.67,112.84 486.9,112.84 486.9,113.68 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_205_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_206_">
+		<use xlink:href="#SVGID_205_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st102" points="489.67,183.82 489.67,182.68 489.67,175.42 489.67,175.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_207_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_208_">
+		<use xlink:href="#SVGID_207_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st103" x1="482.04" y1="112.84" x2="486.9" y2="112.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_209_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_210_">
+		<use xlink:href="#SVGID_209_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st104" x1="486.91" y1="178.12" x2="486.91" y2="178.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_211_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_212_">
+		<use xlink:href="#SVGID_211_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st105" x1="489.67" y1="129.7" x2="489.67" y2="175.3"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_213_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_214_">
+		<use xlink:href="#SVGID_213_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st106" x1="469.8" y1="192.16" x2="482.04" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_215_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_216_">
+		<use xlink:href="#SVGID_215_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st107" points="482.04,112.84 469.8,112.84 469.8,112.9 469.8,117.94 469.8,132.04 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_217_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_218_">
+		<use xlink:href="#SVGID_217_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st108" points="469.8,172.96 469.8,187.06 469.8,192.1 469.8,192.16 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_219_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_220_">
+		<use xlink:href="#SVGID_219_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st109" points="486.67,113.56 486.67,113.74 486.67,126.22 486.67,126.28 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_221_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_222_">
+		<use xlink:href="#SVGID_221_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st110" x1="482.04" y1="113.56" x2="486.66" y2="113.56"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_223_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_224_">
+		<use xlink:href="#SVGID_223_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st111" x1="482.04" y1="126.28" x2="486.66" y2="126.28"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_225_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_226_">
+		<use xlink:href="#SVGID_225_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st112" points="487.68,115.12 487.68,115.48 487.68,120.34 487.68,124.66 487.45,125.2 487.08,125.8 
+		486.66,126.28 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_227_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_228_">
+		<use xlink:href="#SVGID_227_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st113" points="486.67,113.56 487.08,113.98 487.45,114.58 487.68,115.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_229_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_230_">
+		<use xlink:href="#SVGID_229_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st114" points="486.67,178.72 486.67,178.78 486.67,191.38 486.67,191.44 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_231_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_232_">
+		<use xlink:href="#SVGID_231_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st115" x1="482.04" y1="178.72" x2="486.66" y2="178.72"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_233_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_234_">
+		<use xlink:href="#SVGID_233_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st116" x1="482.04" y1="191.44" x2="486.66" y2="191.44"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_235_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_236_">
+		<use xlink:href="#SVGID_235_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st117" points="487.68,180.34 487.68,180.64 487.68,185.56 487.68,189.82 487.45,190.42 487.08,190.96 
+		486.66,191.44 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_237_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_238_">
+		<use xlink:href="#SVGID_237_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st118" points="486.67,178.72 487.08,179.2 487.45,179.8 487.68,180.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_239_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_240_">
+		<use xlink:href="#SVGID_239_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st119" points="472.68,198.58 482.64,198.58 482.64,192.16 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_241_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_242_">
+		<use xlink:href="#SVGID_241_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st120" x1="470.41" y1="198.58" x2="470.41" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_243_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_244_">
+		<use xlink:href="#SVGID_243_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st121" x1="470.41" y1="198.58" x2="472.68" y2="198.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_245_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_246_">
+		<use xlink:href="#SVGID_245_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st122" x1="474.18" y1="240.1" x2="474.18" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_247_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_248_">
+		<use xlink:href="#SVGID_247_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st123" x1="478.14" y1="198.58" x2="478.14" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_249_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_250_">
+		<use xlink:href="#SVGID_249_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st124" x1="474.18" y1="198.58" x2="474.18" y2="232.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_251_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_252_">
+		<use xlink:href="#SVGID_251_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st125" points="474.18,264.34 474.3,264.34 478.08,264.34 478.14,264.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_253_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_254_">
+		<use xlink:href="#SVGID_253_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st126" x1="478.14" y1="240.1" x2="478.14" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_255_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_256_">
+		<use xlink:href="#SVGID_255_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st127" points="516.3,145.36 516.3,145.54 516.3,159.46 516.3,159.58 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_257_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_258_">
+		<use xlink:href="#SVGID_257_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st128" points="517.75,158.14 517.75,155.32 517.75,154.42 517.75,146.98 517.75,146.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_259_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_260_">
+		<use xlink:href="#SVGID_259_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st129" x1="517.75" y1="158.14" x2="516.31" y2="159.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_261_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_262_">
+		<use xlink:href="#SVGID_261_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st130" x1="517.75" y1="146.8" x2="516.31" y2="145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_263_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_264_">
+		<use xlink:href="#SVGID_263_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st131" points="345.25,145.36 345.25,145.54 345.25,159.46 345.25,159.58 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_265_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_266_">
+		<use xlink:href="#SVGID_265_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st132" points="343.8,146.8 343.8,146.98 343.8,158.02 343.8,158.14 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_267_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_268_">
+		<use xlink:href="#SVGID_267_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st133" x1="489.67" y1="145.36" x2="516.3" y2="145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_269_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_270_">
+		<use xlink:href="#SVGID_269_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st134" x1="489.67" y1="159.58" x2="516.3" y2="159.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_271_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_272_">
+		<use xlink:href="#SVGID_271_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st135" x1="343.8" y1="146.8" x2="345.24" y2="145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_273_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_274_">
+		<use xlink:href="#SVGID_273_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st136" x1="343.8" y1="158.14" x2="345.24" y2="159.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_275_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_276_">
+		<use xlink:href="#SVGID_275_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st137" x1="345.25" y1="145.36" x2="394.99" y2="145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_277_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_278_">
+		<use xlink:href="#SVGID_277_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st138" x1="345.25" y1="159.58" x2="394.99" y2="159.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_279_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_280_">
+		<use xlink:href="#SVGID_279_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st139" points="465.18,240.1 474.66,240.1 475.14,238.3 477.25,241.9 477.66,240.1 487.14,240.1 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_281_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_282_">
+		<use xlink:href="#SVGID_281_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st140" points="465.18,232.9 474.66,232.9 475.14,231.1 477.25,234.7 477.66,232.9 487.14,232.9 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_283_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_284_">
+		<use xlink:href="#SVGID_283_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st141" d="M136.69,69.11h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.84,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.7-0.86h0.51L136.69,69.11L136.69,69.11z M131.67,69.11h-0.79v-5.05
+		c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.84,0.41v-0.77c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.71-0.86h0.51
+		L131.67,69.11L131.67,69.11z M124.13,69.11h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.71-0.86h0.51v6.48H124.13z M126.61,68.2h0.9v0.9h-0.9V68.2z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_285_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_286_">
+		<use xlink:href="#SVGID_285_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st142" d="M140.57,69.99h-1.75v-0.66h0.96V62.4h-0.96v-0.66h1.75V69.99z M119.1,69.99v-8.25h1.75v0.66h-0.96v6.94h0.96
+		V70h-1.75V69.99z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_287_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_288_">
+		<use xlink:href="#SVGID_287_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st143" d="M107.05,51.87h7.05v7.05h-7.05V51.87z M113.31,52.67h-5.47v5.46h5.47V52.67z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_289_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_290_">
+		<use xlink:href="#SVGID_289_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st144" x1="95.54" y1="60.7" x2="88.46" y2="60.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_291_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_292_">
+		<use xlink:href="#SVGID_291_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st145" points="95.54,59.26 88.46,60.7 95.54,62.08 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_293_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_294_">
+		<use xlink:href="#SVGID_293_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st146" points="95.54,59.26 88.46,60.7 95.54,62.08 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_295_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_296_">
+		<use xlink:href="#SVGID_295_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st147" points="95.54,59.26 88.46,60.7 95.54,62.08 95.54,59.26 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_297_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_298_">
+		<use xlink:href="#SVGID_297_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st148" x1="160.76" y1="60.7" x2="167.78" y2="60.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_299_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_300_">
+		<use xlink:href="#SVGID_299_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st149" points="160.76,62.08 167.78,60.7 160.76,59.26 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_301_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_302_">
+		<use xlink:href="#SVGID_301_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st150" points="160.76,62.08 167.78,60.7 160.76,59.26 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_303_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_304_">
+		<use xlink:href="#SVGID_303_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st151" points="160.76,62.08 167.78,60.7 160.76,59.26 160.76,62.08 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_305_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_306_">
+		<use xlink:href="#SVGID_305_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st152" x1="95.54" y1="60.7" x2="105.74" y2="60.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_307_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_308_">
+		<use xlink:href="#SVGID_307_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st153" x1="155.27" y1="60.7" x2="160.76" y2="60.7"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_309_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_310_">
+		<use xlink:href="#SVGID_309_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st154" x1="167.78" y1="115.42" x2="167.78" y2="53.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_311_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_312_">
+		<use xlink:href="#SVGID_311_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st155" x1="88.46" y1="115.42" x2="88.46" y2="53.5"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_313_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_314_">
+		<use xlink:href="#SVGID_313_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st156" d="M137.82,99.6h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.84,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.71-0.86h0.51L137.82,99.6L137.82,99.6z M130.04,98.1l0.76-0.07
+		c0.07,0.36,0.19,0.62,0.37,0.78c0.18,0.16,0.42,0.24,0.7,0.24c0.24,0,0.46-0.06,0.64-0.17s0.33-0.26,0.45-0.45
+		c0.12-0.19,0.22-0.44,0.3-0.76s0.12-0.64,0.12-0.97c0-0.03,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.61
+		c-0.27,0.16-0.57,0.24-0.89,0.24c-0.54,0-0.99-0.19-1.36-0.58s-0.56-0.9-0.56-1.53c0-0.65,0.19-1.18,0.58-1.58s0.87-0.6,1.45-0.6
+		c0.42,0,0.8,0.11,1.15,0.34c0.35,0.23,0.61,0.55,0.79,0.97s0.27,1.02,0.27,1.82c0,0.82-0.09,1.48-0.27,1.97
+		c-0.18,0.49-0.45,0.86-0.8,1.12s-0.77,0.38-1.24,0.38c-0.51,0-0.92-0.14-1.24-0.42C130.29,99.01,130.1,98.61,130.04,98.1
+		 M123,99.04c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6s0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.46-0.39,0.82-0.7,1.08s-0.7,0.38-1.17,0.38C123.84,99.71,123.35,99.48,123,99.04
+		 M133.29,95.25c0-0.46-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.88-0.4s-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12
+		c0,0.41,0.12,0.75,0.37,1c0.25,0.26,0.55,0.39,0.92,0.39s0.67-0.13,0.91-0.39C133.17,96.07,133.29,95.71,133.29,95.25
+		 M123.58,94.23c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.37,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C124.09,93.77,123.8,93.92,123.58,94.23
+		 M127.84,98.69h0.9v0.9h-0.9C127.84,99.59,127.84,98.69,127.84,98.69z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_315_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_316_">
+		<use xlink:href="#SVGID_315_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st157" d="M141.15,100.54h-1.75v-0.66h0.96v-6.94h-0.96v-0.66h1.75V100.54z M119.81,100.54v-8.25h1.75v0.66h-0.96v6.94
+		h0.96v0.66h-1.75V100.54z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_317_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_318_">
+		<use xlink:href="#SVGID_317_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st158" d="M146.42,90.8h-0.57c0.88-1.41,1.32-2.82,1.32-4.23c0-0.55-0.06-1.1-0.19-1.64c-0.1-0.44-0.24-0.86-0.42-1.27
+		c-0.11-0.26-0.35-0.7-0.71-1.32h0.57c0.55,0.74,0.96,1.48,1.22,2.22c0.23,0.64,0.34,1.31,0.34,2.01c0,0.79-0.15,1.56-0.46,2.3
+		C147.22,89.6,146.85,90.24,146.42,90.8 M133.25,90.8c-0.44-0.55-0.81-1.2-1.11-1.94c-0.3-0.74-0.45-1.51-0.45-2.3
+		c0-0.7,0.11-1.37,0.34-2.01c0.26-0.74,0.67-1.48,1.22-2.22h0.57c-0.35,0.61-0.59,1.05-0.71,1.31c-0.18,0.41-0.32,0.83-0.42,1.27
+		c-0.13,0.55-0.19,1.1-0.19,1.66c0,1.41,0.44,2.82,1.32,4.23C133.82,90.8,133.25,90.8,133.25,90.8z M139.28,88.9l2.5-3.37l-2.2-3.09
+		h1.02l1.17,1.66c0.24,0.34,0.42,0.61,0.52,0.79c0.14-0.24,0.31-0.48,0.51-0.74l1.3-1.71h0.93l-2.27,3.04l2.45,3.41h-1.06l-1.63-2.3
+		c-0.09-0.13-0.19-0.28-0.28-0.43c-0.14,0.23-0.25,0.4-0.31,0.48l-1.62,2.25L139.28,88.9L139.28,88.9z M137.1,88.9v-1.55h-2.8v-0.73
+		l2.95-4.18h0.65v4.18h0.87v0.73h-0.87v1.55H137.1z M137.1,86.62v-2.91l-2.02,2.91H137.1z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_319_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_320_">
+		<use xlink:href="#SVGID_319_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st159" x1="102.5" y1="91.36" x2="95.36" y2="91.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_321_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_322_">
+		<use xlink:href="#SVGID_321_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st160" points="102.5,89.98 95.36,91.36 102.5,92.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_323_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_324_">
+		<use xlink:href="#SVGID_323_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st161" points="102.5,89.98 95.36,91.36 102.5,92.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_325_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_326_">
+		<use xlink:href="#SVGID_325_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st162" points="102.5,89.98 95.36,91.36 102.5,92.8 102.5,89.98 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_327_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_328_">
+		<use xlink:href="#SVGID_327_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st163" x1="153.74" y1="91.36" x2="160.88" y2="91.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_329_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_330_">
+		<use xlink:href="#SVGID_329_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st164" points="153.74,92.8 160.88,91.36 153.74,89.98 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_331_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_332_">
+		<use xlink:href="#SVGID_331_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st165" points="153.74,92.8 160.88,91.36 153.74,89.98 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_333_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_334_">
+		<use xlink:href="#SVGID_333_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st166" points="153.74,92.8 160.88,91.36 153.74,89.98 153.74,92.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_335_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_336_">
+		<use xlink:href="#SVGID_335_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st167" x1="102.5" y1="91.36" x2="107.24" y2="91.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_337_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_338_">
+		<use xlink:href="#SVGID_337_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st168" x1="151.52" y1="91.36" x2="153.74" y2="91.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_339_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_340_">
+		<use xlink:href="#SVGID_339_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st169" x1="160.88" y1="107.86" x2="160.88" y2="84.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_341_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_342_">
+		<use xlink:href="#SVGID_341_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st170" x1="95.36" y1="107.86" x2="95.36" y2="84.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_343_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_344_">
+		<use xlink:href="#SVGID_343_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st171" d="M47.33,222.08l-0.79,0.06c-0.07-0.31-0.17-0.54-0.3-0.68c-0.22-0.23-0.48-0.34-0.79-0.34
+		c-0.25,0-0.47,0.07-0.67,0.21c-0.25,0.18-0.45,0.45-0.59,0.8s-0.22,0.85-0.22,1.49c0.19-0.29,0.42-0.51,0.7-0.65
+		c0.28-0.14,0.56-0.21,0.87-0.21c0.53,0,0.98,0.2,1.35,0.58c0.37,0.39,0.56,0.89,0.56,1.51c0,0.41-0.09,0.78-0.26,1.13
+		c-0.18,0.35-0.42,0.61-0.72,0.8c-0.31,0.19-0.65,0.28-1.04,0.28c-0.66,0-1.2-0.24-1.62-0.73s-0.63-1.29-0.63-2.4
+		c0-1.25,0.23-2.15,0.69-2.72c0.4-0.49,0.94-0.74,1.63-0.74c0.51,0,0.92,0.14,1.25,0.43C47.07,221.19,47.26,221.58,47.33,222.08
+		 M39.39,223.46c-0.33-0.12-0.57-0.29-0.73-0.52s-0.24-0.49-0.24-0.8c0-0.47,0.17-0.87,0.51-1.19s0.79-0.48,1.35-0.48
+		c0.56,0,1.02,0.16,1.36,0.49s0.52,0.73,0.52,1.2c0,0.3-0.08,0.56-0.24,0.78s-0.4,0.39-0.72,0.51c0.4,0.13,0.7,0.34,0.91,0.63
+		c0.21,0.29,0.31,0.63,0.31,1.03c0,0.55-0.19,1.02-0.59,1.39c-0.39,0.38-0.9,0.56-1.54,0.56s-1.15-0.19-1.54-0.57
+		s-0.59-0.85-0.59-1.41c0-0.42,0.11-0.77,0.32-1.05C38.7,223.75,39,223.56,39.39,223.46 M31.25,226.4
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.83,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96c0.1,0.38,0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C32.09,227.07,31.6,226.85,31.25,226.4
+		 M48.25,225.27l0.83-0.07c0.06,0.4,0.2,0.71,0.43,0.91c0.22,0.2,0.5,0.31,0.81,0.31c0.38,0,0.7-0.14,0.97-0.43
+		c0.26-0.29,0.4-0.67,0.4-1.15c0-0.45-0.13-0.81-0.38-1.07c-0.25-0.26-0.59-0.39-1-0.39c-0.26,0-0.49,0.06-0.69,0.17
+		c-0.21,0.12-0.37,0.27-0.49,0.45l-0.74-0.1l0.63-3.32h3.21v0.76h-2.58l-0.35,1.73c0.39-0.27,0.79-0.4,1.22-0.4
+		c0.56,0,1.04,0.2,1.43,0.59s0.58,0.89,0.58,1.51c0,0.58-0.17,1.09-0.51,1.52c-0.42,0.52-0.98,0.78-1.7,0.78
+		c-0.59,0-1.07-0.16-1.44-0.49C48.51,226.25,48.3,225.81,48.25,225.27 M39.24,222.11c0,0.31,0.1,0.56,0.29,0.75
+		c0.2,0.19,0.45,0.29,0.77,0.29c0.31,0,0.56-0.1,0.75-0.29c0.19-0.19,0.29-0.43,0.29-0.71c0-0.29-0.1-0.54-0.3-0.73
+		c-0.2-0.2-0.45-0.3-0.75-0.3s-0.55,0.1-0.75,0.29C39.33,221.61,39.24,221.84,39.24,222.11 M31.83,221.59
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.12s-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C32.34,221.13,32.05,221.29,31.83,221.59 M44.09,224.87
+		c0,0.27,0.06,0.53,0.17,0.78c0.12,0.25,0.28,0.44,0.49,0.57c0.21,0.13,0.43,0.2,0.66,0.2c0.33,0,0.62-0.13,0.86-0.4
+		c0.24-0.27,0.36-0.64,0.36-1.1c0-0.45-0.12-0.8-0.36-1.05c-0.24-0.26-0.54-0.39-0.9-0.39s-0.66,0.13-0.91,0.39
+		C44.21,224.11,44.09,224.45,44.09,224.87 M38.98,225.1c0,0.23,0.05,0.45,0.16,0.66s0.27,0.38,0.48,0.49
+		c0.21,0.12,0.44,0.17,0.68,0.17c0.38,0,0.69-0.12,0.94-0.37c0.25-0.24,0.37-0.55,0.37-0.93c0-0.38-0.13-0.7-0.38-0.95
+		s-0.57-0.37-0.95-0.37c-0.37,0-0.68,0.12-0.93,0.37C39.1,224.42,38.98,224.73,38.98,225.1 M36.09,226.06h0.9v0.9h-0.9V226.06z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_345_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_346_">
+		<use xlink:href="#SVGID_345_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st172" d="M28.87,226.18c-0.6,0.63-1.36,0.94-2.29,0.94c-0.45,0-0.88-0.09-1.28-0.28l-0.97,1.73l-0.63-0.36l0.98-1.74
+		c-0.41-0.31-0.72-0.7-0.94-1.16c-0.22-0.46-0.33-0.95-0.33-1.47c0-0.93,0.29-1.7,0.88-2.32c0.6-0.63,1.36-0.94,2.28-0.94
+		c0.45,0,0.87,0.09,1.27,0.28l0.97-1.73l0.62,0.35l-0.98,1.75c0.41,0.31,0.72,0.69,0.95,1.15c0.23,0.46,0.34,0.95,0.34,1.46
+		C29.76,224.78,29.46,225.56,28.87,226.18 M56.85,220.75h0.71v5.39h-0.71V220.75z M27.5,221.51c-0.29-0.12-0.6-0.19-0.92-0.19
+		c-0.72,0-1.31,0.24-1.77,0.72c-0.46,0.48-0.69,1.08-0.69,1.81c0,0.82,0.31,1.48,0.93,1.99L27.5,221.51z M29.05,223.85
+		c0-0.81-0.31-1.47-0.94-1.98l-2.45,4.33c0.29,0.12,0.6,0.19,0.92,0.19c0.72,0,1.32-0.24,1.78-0.73
+		C28.82,225.18,29.05,224.58,29.05,223.85 M54.54,223.09h5.32v0.71h-5.32V223.09z M54.54,226.02h5.32v0.71h-5.32V226.02z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_347_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_348_">
+		<use xlink:href="#SVGID_347_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st173" d="M83.33,226.96h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76c0.33-0.3,0.57-0.58,0.7-0.86h0.51V226.96z M75.94,226.4c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.83,0.7-1.08s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38
+		C76.79,227.07,76.3,226.85,75.94,226.4 M70.91,226.4c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.47,0.39-0.83,0.7-1.08s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96
+		s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38
+		C71.75,227.07,71.26,226.85,70.91,226.4 M63.35,226.4c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.47,0.39-0.83,0.7-1.08s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6s0.3,0.58,0.4,0.96
+		s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38
+		C64.19,227.07,63.7,226.85,63.35,226.4 M76.53,221.59c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12
+		c0.25,0.35,0.56,0.53,0.92,0.53s0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12s-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52
+		C77.04,221.13,76.75,221.29,76.53,221.59 M71.49,221.59c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12
+		c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12s-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C72,221.13,71.71,221.29,71.49,221.59 M63.93,221.59c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12s-0.13-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C64.44,221.13,64.15,221.29,63.93,221.59 M68.19,226.06h0.9v0.9h-0.9V226.06z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_349_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_350_">
+		<use xlink:href="#SVGID_349_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st174" d="M50.68,215.74l0.76-0.07c0.06,0.36,0.19,0.62,0.37,0.78s0.42,0.24,0.7,0.24c0.24,0,0.46-0.06,0.64-0.17
+		s0.33-0.26,0.45-0.45s0.22-0.44,0.29-0.75c0.08-0.32,0.12-0.64,0.12-0.97c0-0.04,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.62
+		c-0.27,0.16-0.57,0.23-0.89,0.23c-0.53,0-0.99-0.19-1.36-0.58s-0.56-0.9-0.56-1.53c0-0.66,0.19-1.18,0.58-1.58
+		c0.39-0.4,0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34s0.61,0.55,0.79,0.97s0.27,1.02,0.27,1.82c0,0.83-0.09,1.48-0.27,1.97
+		s-0.45,0.86-0.8,1.12c-0.35,0.25-0.77,0.38-1.24,0.38c-0.51,0-0.92-0.14-1.24-0.42C50.94,216.64,50.74,216.25,50.68,215.74
+		 M45.98,217.23h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77c0.44-0.21,0.83-0.46,1.16-0.76
+		c0.33-0.3,0.57-0.58,0.71-0.86h0.51L45.98,217.23L45.98,217.23z M42.13,216.47v0.76h-4.27c-0.01-0.19,0.02-0.38,0.09-0.55
+		c0.11-0.29,0.28-0.58,0.52-0.86s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95
+		c0-0.31-0.11-0.58-0.34-0.8c-0.22-0.21-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.82-0.08
+		c0.06-0.61,0.27-1.07,0.63-1.39s0.85-0.48,1.47-0.48c0.62,0,1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28
+		c0,0.26-0.05,0.51-0.16,0.76s-0.28,0.51-0.53,0.79s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81
+		c-0.13,0.14-0.25,0.29-0.33,0.43L42.13,216.47L42.13,216.47z M55.65,211.62v-0.76h4.18v0.62c-0.41,0.44-0.82,1.02-1.22,1.74
+		c-0.4,0.73-0.72,1.47-0.94,2.24c-0.16,0.54-0.26,1.13-0.3,1.78h-0.82c0.01-0.51,0.11-1.12,0.3-1.84s0.47-1.41,0.82-2.08
+		c0.36-0.67,0.74-1.23,1.14-1.69h-3.16V211.62z M53.92,212.89c0-0.46-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.88-0.4
+		c-0.35,0-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.75,0.37,1c0.25,0.26,0.56,0.39,0.92,0.39
+		c0.37,0,0.67-0.13,0.9-0.39C53.81,213.7,53.92,213.35,53.92,212.89 M48.48,216.33h0.9v0.9h-0.9V216.33z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_351_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_352_">
+		<use xlink:href="#SVGID_351_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st175" d="M64.2,211.03h0.71v5.38H64.2V211.03z M61.9,213.37h5.32v0.71H61.9V213.37z M61.9,216.3h5.32v0.7H61.9V216.3z
+		"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_353_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_354_">
+		<use xlink:href="#SVGID_353_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st176" d="M82.66,215.53l0.79-0.11c0.09,0.45,0.25,0.77,0.46,0.97c0.22,0.2,0.49,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.94-0.39c0.26-0.26,0.39-0.58,0.39-0.96c0-0.37-0.12-0.66-0.36-0.9c-0.24-0.24-0.54-0.35-0.91-0.35
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.7c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.4-0.45,0.4-0.82
+		c0-0.29-0.1-0.53-0.3-0.72c-0.2-0.19-0.45-0.29-0.76-0.29c-0.31,0-0.57,0.1-0.77,0.29c-0.21,0.2-0.34,0.49-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.07,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		s0.24,0.54,0.24,0.83c0,0.28-0.07,0.53-0.22,0.76s-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55s0.32,0.63,0.32,1.04
+		c0,0.57-0.21,1.04-0.62,1.43s-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51C82.93,216.5,82.72,216.07,82.66,215.53
+		 M78.26,216.68c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84s0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83
+		c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C79.11,217.34,78.62,217.12,78.26,216.68 M70.7,216.68
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83
+		c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C71.54,217.34,71.06,217.12,70.7,216.68 M78.85,211.87
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.13,1.76,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C79.36,211.41,79.07,211.56,78.85,211.87
+		 M71.29,211.87c-0.27,0.39-0.41,1.12-0.41,2.18s0.13,1.76,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C71.79,211.41,71.5,211.56,71.29,211.87
+		 M75.54,216.33h0.9v0.9h-0.9V216.33z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_355_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_356_">
+		<use xlink:href="#SVGID_355_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st177" d="M86.89,227.84h-1.75v-0.66h0.96v-6.94h-0.96v-0.66h1.75V227.84z M19.66,227.84v-8.25h1.75v0.66h-0.96v6.94
+		h0.96v0.66h-1.75V227.84z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_357_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_358_">
+		<use xlink:href="#SVGID_357_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st178" x1="113.06" y1="187.72" x2="115.88" y2="181.18"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_359_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_360_">
+		<use xlink:href="#SVGID_359_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st179" points="114.44,188.2 115.88,181.18 111.8,187.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_361_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_362_">
+		<use xlink:href="#SVGID_361_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st180" points="114.44,188.2 115.88,181.18 111.8,187.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_363_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_364_">
+		<use xlink:href="#SVGID_363_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st181" points="114.44,188.2 115.88,181.18 111.8,187.12 114.44,188.2 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_365_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_366_">
+		<use xlink:href="#SVGID_365_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st182" points="113.06,187.72 99.92,218.74 91.34,218.74 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_367_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_368_">
+		<use xlink:href="#SVGID_367_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st183" d="M285.74,80.53l0.76-0.07c0.06,0.36,0.19,0.62,0.37,0.78c0.18,0.16,0.41,0.24,0.7,0.24
+		c0.24,0,0.46-0.06,0.64-0.17c0.18-0.11,0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.29-0.75c0.08-0.32,0.12-0.64,0.12-0.97
+		c0-0.04,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.62s-0.57,0.24-0.89,0.24c-0.54,0-0.99-0.19-1.36-0.58s-0.55-0.9-0.55-1.53
+		c0-0.66,0.19-1.18,0.58-1.58c0.39-0.4,0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34c0.35,0.23,0.61,0.55,0.79,0.97
+		c0.18,0.42,0.27,1.02,0.27,1.82c0,0.83-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12c-0.35,0.26-0.77,0.38-1.24,0.38
+		c-0.51,0-0.92-0.14-1.24-0.42C285.99,81.43,285.8,81.04,285.74,80.53 M273.66,81.46c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21
+		s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08
+		s-0.7,0.38-1.17,0.38C274.5,82.13,274.01,81.91,273.66,81.46 M280.63,76.41v-0.76h4.18v0.62c-0.41,0.44-0.82,1.02-1.22,1.74
+		c-0.4,0.73-0.72,1.47-0.94,2.24c-0.16,0.54-0.26,1.13-0.3,1.78h-0.82c0.01-0.51,0.11-1.12,0.3-1.84c0.19-0.72,0.46-1.41,0.82-2.08
+		c0.36-0.67,0.74-1.23,1.14-1.69L280.63,76.41L280.63,76.41z M288.98,77.68c0-0.46-0.12-0.82-0.36-1.08
+		c-0.24-0.27-0.53-0.4-0.87-0.4c-0.35,0-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.74,0.37,1s0.55,0.39,0.92,0.39
+		c0.37,0,0.67-0.13,0.9-0.39S288.98,78.14,288.98,77.68 M274.24,76.66c-0.27,0.39-0.41,1.12-0.41,2.18s0.13,1.77,0.37,2.12
+		c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.53-0.93-0.53C274.75,76.2,274.46,76.35,274.24,76.66 M278.5,81.12h0.9v0.9h-0.9V81.12z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_369_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_370_">
+		<use xlink:href="#SVGID_369_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st184" d="M294.28,75.82h0.71v5.38h-0.71V75.82z M291.97,78.16h5.32v0.71h-5.32V78.16z M291.97,81.09h5.32v0.71h-5.32
+		V81.09z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_371_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_372_">
+		<use xlink:href="#SVGID_371_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st185" d="M308.28,81.46c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.18,0.38C309.12,82.13,308.63,81.91,308.28,81.46
+		 M300.78,81.46c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C301.62,82.13,301.13,81.91,300.78,81.46
+		 M315.22,82.02v-1.55h-2.8v-0.73l2.95-4.18h0.65v4.18h0.87v0.73h-0.87v1.55H315.22z M308.86,76.66c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.53-0.93-0.53C309.37,76.2,309.08,76.35,308.86,76.66 M301.36,76.66c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.53-0.93-0.53C301.87,76.2,301.58,76.35,301.36,76.66 M315.22,79.75v-2.91l-2.02,2.91H315.22z M305.56,81.12h0.9
+		v0.9h-0.9V81.12z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_373_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_374_">
+		<use xlink:href="#SVGID_373_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st186" d="M296.31,72.18h-0.79v-5.05c-0.19,0.18-0.44,0.37-0.75,0.55s-0.59,0.32-0.84,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76c0.33-0.3,0.57-0.58,0.7-0.86h0.51L296.31,72.18L296.31,72.18z M286.4,71.62
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.83
+		c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C287.24,72.29,286.76,72.07,286.4,71.62 M284.9,71.42v0.76h-4.27
+		c-0.01-0.19,0.02-0.38,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37
+		c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.79c-0.22-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.12-0.92,0.34
+		c-0.23,0.23-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.26-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.51
+		c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76c-0.11,0.25-0.28,0.51-0.53,0.79c-0.24,0.28-0.65,0.66-1.22,1.14
+		c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43L284.9,71.42L284.9,71.42z M286.99,66.82
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C287.49,66.36,287.2,66.51,286.99,66.82
+		 M291.24,71.28h0.9v0.9h-0.9V71.28z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_375_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_376_">
+		<use xlink:href="#SVGID_375_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st187" d="M301.93,65.98h0.71v5.38h-0.71V65.98z M299.62,68.32h5.32v0.71h-5.32V68.32z M299.62,71.25h5.32v0.71h-5.32
+		V71.25z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_377_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_378_">
+		<use xlink:href="#SVGID_377_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st188" d="M315.99,71.62c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.15,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C316.83,72.29,316.34,72.07,315.99,71.62
+		 M310.77,72.18h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77c0.44-0.21,0.83-0.46,1.16-0.76
+		c0.33-0.3,0.57-0.58,0.71-0.86h0.51v6.48H310.77z M316.57,66.82c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12
+		c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C317.08,66.36,316.79,66.51,316.57,66.82 M313.27,71.28h0.9v0.9h-0.9V71.28z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_379_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_380_">
+		<use xlink:href="#SVGID_379_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st189" d="M319.75,83.31H318v-0.66h0.96v-6.94H318v-0.66h1.75V83.31z M269.29,83.31v-8.25h1.75v0.66h-0.96v6.94h0.96
+		v0.66h-1.75V83.31z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_381_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_382_">
+		<use xlink:href="#SVGID_381_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st190" x1="393.54" y1="74.68" x2="400.68" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_383_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_384_">
+		<use xlink:href="#SVGID_383_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st191" points="393.54,76.06 400.68,74.68 393.54,73.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_385_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_386_">
+		<use xlink:href="#SVGID_385_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st192" points="393.54,76.06 400.68,74.68 393.54,73.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_387_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_388_">
+		<use xlink:href="#SVGID_387_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st193" points="393.54,76.06 400.68,74.68 393.54,73.24 393.54,76.06 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_389_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_390_">
+		<use xlink:href="#SVGID_389_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st194" x1="350.88" y1="74.68" x2="343.8" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_391_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_392_">
+		<use xlink:href="#SVGID_391_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st195" points="350.88,73.24 343.8,74.68 350.88,76.06 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_393_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_394_">
+		<use xlink:href="#SVGID_393_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st196" points="350.88,73.24 343.8,74.68 350.88,76.06 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_395_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_396_">
+		<use xlink:href="#SVGID_395_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st197" points="350.88,73.24 343.8,74.68 350.88,76.06 350.88,73.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_397_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_398_">
+		<use xlink:href="#SVGID_397_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st198" x1="393.54" y1="74.68" x2="350.88" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_399_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_400_">
+		<use xlink:href="#SVGID_399_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st199" x1="400.68" y1="108.28" x2="400.68" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_401_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_402_">
+		<use xlink:href="#SVGID_401_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st200" x1="343.8" y1="142.36" x2="343.8" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_403_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_404_">
+		<use xlink:href="#SVGID_403_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st201" x1="322.56" y1="74.68" x2="343.8" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_405_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_406_">
+		<use xlink:href="#SVGID_405_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st202" d="M437.73,104.35c-0.33-0.12-0.57-0.29-0.73-0.52c-0.16-0.22-0.24-0.49-0.24-0.8c0-0.47,0.17-0.86,0.51-1.18
+		s0.79-0.48,1.35-0.48s1.02,0.16,1.36,0.49c0.34,0.33,0.52,0.73,0.52,1.2c0,0.3-0.08,0.56-0.24,0.78s-0.4,0.39-0.72,0.51
+		c0.4,0.13,0.7,0.34,0.9,0.63c0.21,0.29,0.31,0.63,0.31,1.03c0,0.55-0.2,1.02-0.59,1.39c-0.39,0.38-0.9,0.56-1.54,0.56
+		s-1.15-0.19-1.54-0.57s-0.59-0.85-0.59-1.41c0-0.42,0.11-0.77,0.32-1.06C437.04,104.65,437.34,104.45,437.73,104.35 M432.11,107.29
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83
+		c-0.15,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C432.96,107.96,432.47,107.74,432.11,107.29 M424.67,107.29
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.83
+		c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C425.52,107.96,425.03,107.74,424.67,107.29 M437.58,103.01
+		c0,0.31,0.1,0.56,0.29,0.75c0.2,0.19,0.45,0.29,0.77,0.29c0.3,0,0.55-0.1,0.75-0.29s0.29-0.43,0.29-0.71c0-0.29-0.1-0.54-0.3-0.73
+		c-0.2-0.2-0.45-0.3-0.75-0.3s-0.55,0.1-0.75,0.29C437.67,102.51,437.58,102.74,437.58,103.01 M432.7,102.49
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.56,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.13-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C433.21,102.02,432.92,102.18,432.7,102.49
+		 M425.26,102.49c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C425.77,102.02,425.48,102.18,425.26,102.49
+		 M437.32,105.99c0,0.23,0.05,0.45,0.16,0.66c0.11,0.21,0.27,0.38,0.48,0.49c0.21,0.12,0.44,0.17,0.68,0.17
+		c0.38,0,0.69-0.12,0.94-0.37c0.25-0.24,0.37-0.55,0.37-0.93s-0.13-0.7-0.38-0.95s-0.57-0.38-0.95-0.38c-0.37,0-0.68,0.12-0.93,0.37
+		S437.32,105.62,437.32,105.99 M429.52,106.95h0.9v0.9h-0.9V106.95z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_407_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_408_">
+		<use xlink:href="#SVGID_407_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st203" d="M443.2,109.29h-1.75v-0.66h0.96v-6.94h-0.96v-0.66h1.75V109.29z M421.64,109.29v-8.25h1.75v0.66h-0.96v6.94
+		h0.96v0.66h-1.75V109.29z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_409_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_410_">
+		<use xlink:href="#SVGID_409_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st204" x1="407.76" y1="100.24" x2="400.68" y2="100.24"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_411_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_412_">
+		<use xlink:href="#SVGID_411_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st205" points="407.76,98.8 400.68,100.24 407.76,101.62 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_413_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_414_">
+		<use xlink:href="#SVGID_413_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st206" points="407.76,98.8 400.68,100.24 407.76,101.62 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_415_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_416_">
+		<use xlink:href="#SVGID_415_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st207" points="407.76,98.8 400.68,100.24 407.76,101.62 407.76,98.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_417_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_418_">
+		<use xlink:href="#SVGID_417_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st208" x1="387.96" y1="100.24" x2="394.98" y2="100.24"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_419_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_420_">
+		<use xlink:href="#SVGID_419_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st209" points="387.96,101.62 394.98,100.24 387.96,98.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_421_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_422_">
+		<use xlink:href="#SVGID_421_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st210" points="387.96,101.62 394.98,100.24 387.96,98.8 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_423_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_424_">
+		<use xlink:href="#SVGID_423_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st211" points="387.96,101.62 394.98,100.24 387.96,98.8 387.96,101.62 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_425_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_426_">
+		<use xlink:href="#SVGID_425_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st212" x1="407.76" y1="100.24" x2="414.9" y2="100.24"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_427_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_428_">
+		<use xlink:href="#SVGID_427_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st213" x1="387.96" y1="100.24" x2="380.82" y2="100.24"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_429_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_430_">
+		<use xlink:href="#SVGID_429_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st214" x1="400.68" y1="108.28" x2="400.68" y2="93.04"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_431_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_432_">
+		<use xlink:href="#SVGID_431_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st215" x1="394.98" y1="118.24" x2="394.98" y2="93.04"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_433_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_434_">
+		<use xlink:href="#SVGID_433_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st216" x1="418.74" y1="100.24" x2="414.9" y2="100.24"/>
+</g>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<g>
+	<defs>
+		<rect id="SVGID_435_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_436_">
+		<use xlink:href="#SVGID_435_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st218" x1="407.76" y1="74.68" x2="400.68" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_437_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_438_">
+		<use xlink:href="#SVGID_437_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st219" points="407.76,73.3 400.68,74.68 407.76,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_439_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_440_">
+		<use xlink:href="#SVGID_439_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st220" points="407.76,73.3 400.68,74.68 407.76,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_441_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_442_">
+		<use xlink:href="#SVGID_441_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st221" points="407.76,73.3 400.68,74.68 407.76,76.12 407.76,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_443_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_444_">
+		<use xlink:href="#SVGID_443_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st222" x1="482.64" y1="74.68" x2="489.66" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_445_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_446_">
+		<use xlink:href="#SVGID_445_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st223" points="482.64,76.12 489.66,74.68 482.64,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_447_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_448_">
+		<use xlink:href="#SVGID_447_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st224" points="482.64,76.12 489.66,74.68 482.64,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_449_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_450_">
+		<use xlink:href="#SVGID_449_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st225" points="482.64,76.12 489.66,74.68 482.64,73.3 482.64,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_451_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_452_">
+		<use xlink:href="#SVGID_451_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st226" x1="407.76" y1="74.68" x2="423" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_453_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_454_">
+		<use xlink:href="#SVGID_453_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st227" x1="467.28" y1="74.68" x2="482.64" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_455_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_456_">
+		<use xlink:href="#SVGID_455_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st228" x1="489.66" y1="108.28" x2="489.66" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_457_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_458_">
+		<use xlink:href="#SVGID_457_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st229" x1="400.68" y1="108.28" x2="400.68" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_459_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_460_">
+		<use xlink:href="#SVGID_459_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st230" d="M425.68,237.96v0.76h-4.27c-0.01-0.19,0.03-0.38,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.79
+		c-0.23-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.81-0.08c0.05-0.61,0.26-1.07,0.63-1.39
+		c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76
+		c-0.11,0.25-0.28,0.51-0.53,0.79c-0.24,0.28-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43
+		L425.68,237.96L425.68,237.96z M429.08,238.72v-1.55h-2.8v-0.73l2.95-4.18h0.65v4.18h0.87v0.73h-0.87v1.55H429.08z M434.11,237.03
+		l0.83-0.07c0.06,0.4,0.21,0.71,0.43,0.91s0.5,0.31,0.81,0.31c0.38,0,0.7-0.14,0.97-0.43s0.4-0.67,0.4-1.15
+		c0-0.45-0.13-0.81-0.38-1.07c-0.25-0.26-0.59-0.39-1-0.39c-0.26,0-0.49,0.06-0.69,0.17c-0.21,0.12-0.37,0.27-0.49,0.45l-0.74-0.1
+		l0.63-3.32h3.21v0.76h-2.58l-0.35,1.74c0.39-0.27,0.79-0.41,1.22-0.41c0.56,0,1.04,0.2,1.43,0.59c0.39,0.39,0.58,0.89,0.58,1.51
+		c0,0.58-0.17,1.09-0.51,1.52c-0.41,0.52-0.98,0.78-1.7,0.78c-0.59,0-1.07-0.16-1.44-0.49
+		C434.37,238.01,434.16,237.57,434.11,237.03 M429.08,236.45v-2.91l-2.02,2.91H429.08z M432.02,237.82h0.9v0.9h-0.9V237.82z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_461_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_462_">
+		<use xlink:href="#SVGID_461_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st231" d="M442.71,232.52h0.71v5.39h-0.71V232.52z M440.4,234.85h5.32v0.71h-5.32V234.85z M440.4,237.79h5.32v0.7
+		h-5.32V237.79z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_463_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_464_">
+		<use xlink:href="#SVGID_463_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st232" d="M449.21,238.16c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.15,0.47-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38
+		C450.05,238.83,449.56,238.61,449.21,238.16 M456.13,237.03l0.83-0.07c0.06,0.4,0.2,0.71,0.43,0.91c0.22,0.2,0.5,0.31,0.81,0.31
+		c0.38,0,0.7-0.14,0.97-0.43c0.26-0.29,0.4-0.67,0.4-1.15c0-0.45-0.13-0.81-0.38-1.07c-0.25-0.26-0.59-0.39-1-0.39
+		c-0.25,0-0.49,0.06-0.69,0.17c-0.21,0.12-0.37,0.27-0.48,0.45l-0.75-0.1l0.63-3.32h3.21v0.76h-2.58l-0.35,1.74
+		c0.39-0.27,0.79-0.41,1.22-0.41c0.56,0,1.04,0.2,1.43,0.59c0.39,0.39,0.58,0.89,0.58,1.51c0,0.58-0.17,1.09-0.51,1.52
+		c-0.41,0.52-0.98,0.78-1.7,0.78c-0.59,0-1.07-0.16-1.44-0.49C456.4,238.01,456.18,237.57,456.13,237.03 M449.79,233.36
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C450.3,232.89,450.01,233.05,449.79,233.36
+		 M454.05,237.82h0.9v0.9h-0.9V237.82z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_465_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_466_">
+		<use xlink:href="#SVGID_465_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st233" d="M443.04,229.09v0.76h-4.27c-0.01-0.19,0.02-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.8
+		c-0.22-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.34,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.27-1.07,0.63-1.39
+		c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76
+		s-0.28,0.51-0.53,0.79c-0.24,0.28-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43
+		L443.04,229.09L443.04,229.09z M438.01,229.09v0.76h-4.27c-0.01-0.19,0.02-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.8s-0.52-0.32-0.88-0.32
+		c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.27-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48
+		s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76c-0.11,0.25-0.28,0.51-0.53,0.79
+		s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81s-0.25,0.29-0.33,0.43L438.01,229.09L438.01,229.09z M432.92,224.97
+		l-0.79,0.06c-0.07-0.31-0.17-0.54-0.3-0.68c-0.21-0.23-0.48-0.34-0.79-0.34c-0.25,0-0.47,0.07-0.67,0.21
+		c-0.25,0.18-0.45,0.45-0.59,0.8c-0.15,0.35-0.22,0.85-0.23,1.49c0.19-0.29,0.42-0.51,0.7-0.65s0.57-0.21,0.87-0.21
+		c0.53,0,0.98,0.2,1.35,0.58c0.37,0.39,0.56,0.89,0.56,1.51c0,0.4-0.09,0.78-0.26,1.13s-0.41,0.61-0.72,0.8
+		c-0.31,0.18-0.65,0.28-1.04,0.28c-0.66,0-1.2-0.24-1.62-0.73c-0.42-0.49-0.63-1.29-0.63-2.4c0-1.25,0.23-2.16,0.69-2.72
+		c0.4-0.49,0.95-0.74,1.63-0.74c0.51,0,0.92,0.14,1.25,0.43C432.66,224.08,432.85,224.47,432.92,224.97 M429.68,227.76
+		c0,0.27,0.06,0.54,0.17,0.78c0.12,0.25,0.28,0.44,0.49,0.57s0.43,0.2,0.66,0.2c0.33,0,0.62-0.14,0.86-0.4
+		c0.24-0.27,0.36-0.64,0.36-1.1c0-0.45-0.12-0.8-0.36-1.06s-0.54-0.38-0.9-0.38s-0.66,0.13-0.91,0.38
+		C429.81,227,429.68,227.34,429.68,227.76"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_467_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_468_">
+		<use xlink:href="#SVGID_467_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st234" d="M447.49,223.64h0.71v5.39h-0.71V223.64z M445.18,225.98h5.32v0.71h-5.32V225.98z M445.18,228.91h5.32v0.7
+		h-5.32V228.91z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_469_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_470_">
+		<use xlink:href="#SVGID_469_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st235" d="M458.39,228.14l0.79-0.11c0.09,0.45,0.25,0.77,0.46,0.97c0.22,0.2,0.49,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.95-0.39s0.39-0.58,0.39-0.96c0-0.36-0.12-0.66-0.36-0.9c-0.24-0.24-0.54-0.36-0.91-0.36
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.7c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.4-0.45,0.4-0.81
+		c0-0.29-0.1-0.53-0.29-0.72c-0.2-0.19-0.45-0.29-0.76-0.29s-0.57,0.1-0.77,0.29c-0.2,0.19-0.34,0.49-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.07,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		s0.24,0.54,0.24,0.83c0,0.28-0.08,0.53-0.23,0.76c-0.15,0.23-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55
+		c0.21,0.28,0.32,0.63,0.32,1.04c0,0.56-0.21,1.04-0.62,1.43s-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51
+		C458.65,229.12,458.44,228.68,458.39,228.14 M456.33,229.85h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55s-0.59,0.32-0.84,0.41
+		v-0.77c0.44-0.21,0.83-0.46,1.16-0.76c0.33-0.3,0.57-0.58,0.7-0.86h0.51L456.33,229.85L456.33,229.85z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_471_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_472_">
+		<use xlink:href="#SVGID_471_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st236" d="M462.61,239.97h-1.75v-0.66h0.96v-6.94h-0.96v-0.66h1.75V239.97z M419.04,239.97v-8.25h1.75v0.66h-0.96v6.94
+		h0.96v0.66h-1.75V239.97z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_473_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_474_">
+		<use xlink:href="#SVGID_473_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st237" x1="443.4" y1="199.24" x2="443.4" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_475_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_476_">
+		<use xlink:href="#SVGID_475_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st238" points="444.84,199.24 443.4,192.16 441.96,199.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_477_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_478_">
+		<use xlink:href="#SVGID_477_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st239" points="444.84,199.24 443.4,192.16 441.96,199.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_479_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_480_">
+		<use xlink:href="#SVGID_479_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st240" points="444.84,199.24 443.4,192.16 441.96,199.24 444.84,199.24 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_481_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_482_">
+		<use xlink:href="#SVGID_481_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st241" x1="443.4" y1="257.2" x2="443.4" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_483_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_484_">
+		<use xlink:href="#SVGID_483_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st242" points="441.96,257.2 443.4,264.34 444.84,257.2 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_485_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_486_">
+		<use xlink:href="#SVGID_485_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st243" points="441.96,257.2 443.4,264.34 444.84,257.2 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_487_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_488_">
+		<use xlink:href="#SVGID_487_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st244" points="441.96,257.2 443.4,264.34 444.84,257.2 441.96,257.2 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_489_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_490_">
+		<use xlink:href="#SVGID_489_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st245" points="443.4,199.24 443.4,199.36 446.64,201.04 440.16,204.28 443.4,205.84 443.4,220.48 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_491_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_492_">
+		<use xlink:href="#SVGID_491_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st246" x1="443.4" y1="242.26" x2="443.4" y2="257.2"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_493_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_494_">
+		<use xlink:href="#SVGID_493_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st247" x1="473.64" y1="264.34" x2="436.2" y2="264.34"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_495_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_496_">
+		<use xlink:href="#SVGID_495_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st248" x1="482.34" y1="192.16" x2="436.2" y2="192.16"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_497_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_498_">
+		<use xlink:href="#SVGID_497_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st249" d="M568.32,81.36l0.76-0.07c0.07,0.36,0.19,0.62,0.37,0.78c0.18,0.16,0.42,0.24,0.7,0.24
+		c0.24,0,0.46-0.06,0.64-0.17s0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.3-0.76s0.12-0.64,0.12-0.97c0-0.04,0-0.09,0-0.16
+		c-0.16,0.25-0.38,0.46-0.65,0.61c-0.27,0.16-0.57,0.24-0.89,0.24c-0.54,0-0.99-0.19-1.36-0.58s-0.55-0.9-0.55-1.53
+		c0-0.65,0.19-1.18,0.58-1.58s0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34c0.35,0.23,0.61,0.55,0.79,0.97s0.27,1.02,0.27,1.82
+		c0,0.82-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12s-0.77,0.38-1.24,0.38c-0.51,0-0.92-0.14-1.24-0.42
+		C568.57,82.26,568.38,81.86,568.32,81.36 M563.17,81.14l0.79-0.1c0.09,0.45,0.25,0.77,0.47,0.97s0.48,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.94-0.39c0.26-0.26,0.39-0.58,0.39-0.96c0-0.36-0.12-0.66-0.36-0.9s-0.54-0.35-0.91-0.35
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.7c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.41-0.45,0.41-0.82
+		c0-0.29-0.1-0.53-0.3-0.72s-0.45-0.29-0.76-0.29s-0.57,0.1-0.77,0.29c-0.21,0.19-0.34,0.48-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.08,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		s0.23,0.54,0.23,0.83c0,0.28-0.08,0.53-0.22,0.76c-0.15,0.23-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55
+		c0.21,0.28,0.32,0.63,0.32,1.04c0,0.56-0.21,1.04-0.62,1.43s-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51
+		C563.43,82.12,563.22,81.68,563.17,81.14 M556.24,82.29c-0.42-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21c0.26,0.14,0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96c0.1,0.38,0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08
+		s-0.7,0.38-1.17,0.38C557.08,82.96,556.59,82.74,556.24,82.29 M571.56,78.51c0-0.46-0.12-0.82-0.36-1.08s-0.53-0.4-0.87-0.4
+		c-0.35,0-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.75,0.37,1c0.25,0.26,0.55,0.39,0.92,0.39s0.67-0.13,0.91-0.39
+		C571.44,79.32,571.56,78.96,571.56,78.51 M556.82,77.48c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.76,0.37,2.12s0.55,0.53,0.92,0.53
+		c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.13-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52
+		C557.33,77.02,557.04,77.18,556.82,77.48 M561.08,81.95h0.9v0.9h-0.9V81.95z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_499_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_500_">
+		<use xlink:href="#SVGID_499_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st250" d="M575.87,83.79h-1.75v-0.66h0.96V76.2h-0.96v-0.66h1.75V83.79z M552.74,83.79v-8.25h1.75v0.66h-0.96v6.94
+		h0.96v0.66h-1.75V83.79z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_501_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_502_">
+		<use xlink:href="#SVGID_501_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st251" x1="496.74" y1="74.68" x2="489.66" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_503_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_504_">
+		<use xlink:href="#SVGID_503_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st252" points="496.74,73.3 489.66,74.68 496.74,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_505_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_506_">
+		<use xlink:href="#SVGID_505_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st253" points="496.74,73.3 489.66,74.68 496.74,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_507_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_508_">
+		<use xlink:href="#SVGID_507_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st254" points="496.74,73.3 489.66,74.68 496.74,76.12 496.74,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_509_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_510_">
+		<use xlink:href="#SVGID_509_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st255" x1="510.66" y1="74.68" x2="517.74" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_511_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_512_">
+		<use xlink:href="#SVGID_511_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st256" points="510.66,76.12 517.74,74.68 510.66,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_513_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_514_">
+		<use xlink:href="#SVGID_513_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st257" points="510.66,76.12 517.74,74.68 510.66,73.3 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_515_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_516_">
+		<use xlink:href="#SVGID_515_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st258" points="510.66,76.12 517.74,74.68 510.66,73.3 510.66,76.12 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_517_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_518_">
+		<use xlink:href="#SVGID_517_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st259" x1="496.74" y1="74.68" x2="510.66" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_519_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_520_">
+		<use xlink:href="#SVGID_519_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st260" x1="489.66" y1="108.28" x2="489.66" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_521_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_522_">
+		<use xlink:href="#SVGID_521_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st261" x1="517.74" y1="142.36" x2="517.74" y2="67.48"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_523_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_524_">
+		<use xlink:href="#SVGID_523_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st262" x1="543.84" y1="74.68" x2="517.74" y2="74.68"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_525_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_526_">
+		<use xlink:href="#SVGID_525_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st263" d="M201.17,237.26h-0.57c0.88-1.41,1.32-2.82,1.32-4.23c0-0.55-0.06-1.1-0.19-1.64
+		c-0.1-0.44-0.24-0.86-0.42-1.27c-0.11-0.26-0.35-0.71-0.71-1.32h0.57c0.55,0.74,0.96,1.48,1.22,2.22c0.23,0.64,0.34,1.31,0.34,2.01
+		c0,0.79-0.15,1.56-0.46,2.3C201.98,236.06,201.6,236.7,201.17,237.26 M188.13,237.26c-0.44-0.55-0.81-1.2-1.11-1.94
+		s-0.45-1.51-0.45-2.3c0-0.7,0.11-1.37,0.34-2.01c0.26-0.74,0.67-1.48,1.23-2.22h0.57c-0.35,0.61-0.59,1.05-0.7,1.31
+		c-0.18,0.41-0.32,0.83-0.42,1.27c-0.13,0.55-0.19,1.1-0.19,1.66c0,1.41,0.44,2.83,1.32,4.23H188.13z M231.26,234.8
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21c0.26,0.14,0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96c0.1,0.38,0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C232.11,235.47,231.62,235.24,231.26,234.8
+		 M217.68,234.6v0.76h-4.27c-0.01-0.19,0.03-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86s0.59-0.61,1.04-0.98
+		c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.8s-0.52-0.32-0.88-0.32
+		c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.81-0.08c0.05-0.61,0.26-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48
+		s1.11,0.17,1.47,0.51s0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76s-0.28,0.51-0.53,0.79c-0.25,0.27-0.65,0.65-1.22,1.14
+		c-0.48,0.4-0.78,0.67-0.92,0.81s-0.25,0.29-0.34,0.43h3.19V234.6z M240.73,235.36v-1.55h-2.8v-0.73l2.95-4.18h0.65v4.18h0.87v0.73
+		h-0.87v1.55H240.73z M206.27,235.36v-6.46h1.29l1.53,4.57c0.14,0.42,0.24,0.74,0.31,0.96c0.07-0.24,0.19-0.58,0.34-1.04l1.55-4.49
+		h1.15v6.46h-0.82v-5.4l-1.88,5.4h-0.77l-1.87-5.5v5.5L206.27,235.36L206.27,235.36z M194.06,235.36l2.5-3.37l-2.2-3.09h1.02
+		l1.17,1.66c0.24,0.34,0.42,0.61,0.52,0.79c0.14-0.24,0.31-0.48,0.51-0.74l1.3-1.71h0.93l-2.27,3.04l2.45,3.41h-1.06l-1.63-2.3
+		c-0.09-0.13-0.18-0.28-0.28-0.43c-0.14,0.23-0.25,0.4-0.31,0.48l-1.62,2.25h-1.03V235.36z M191.96,235.36v-1.55h-2.8v-0.73
+		l2.95-4.18h0.65v4.18h0.87v0.73h-0.87v1.55H191.96z M243.21,233.67l0.83-0.07c0.06,0.4,0.21,0.71,0.43,0.91
+		c0.22,0.2,0.5,0.3,0.81,0.3c0.38,0,0.71-0.14,0.97-0.43s0.4-0.67,0.4-1.15c0-0.45-0.13-0.81-0.38-1.07c-0.25-0.26-0.59-0.39-1-0.39
+		c-0.25,0-0.49,0.06-0.69,0.18c-0.21,0.12-0.37,0.27-0.48,0.45l-0.74-0.1l0.63-3.32h3.21v0.76h-2.58l-0.35,1.74
+		c0.39-0.27,0.79-0.4,1.22-0.4c0.56,0,1.04,0.2,1.43,0.59s0.58,0.89,0.58,1.51c0,0.59-0.17,1.09-0.51,1.52
+		c-0.41,0.52-0.98,0.78-1.7,0.78c-0.59,0-1.07-0.16-1.44-0.49C243.48,234.65,243.27,234.21,243.21,233.67 M221.07,233.67l0.83-0.07
+		c0.06,0.4,0.21,0.71,0.43,0.91c0.22,0.2,0.49,0.3,0.81,0.3c0.38,0,0.71-0.14,0.97-0.43s0.4-0.67,0.4-1.15
+		c0-0.45-0.13-0.81-0.38-1.07c-0.25-0.26-0.59-0.39-1-0.39c-0.26,0-0.49,0.06-0.69,0.18c-0.21,0.12-0.37,0.27-0.49,0.45l-0.75-0.1
+		l0.63-3.32h3.21v0.76h-2.58l-0.35,1.74c0.39-0.27,0.79-0.4,1.22-0.4c0.56,0,1.04,0.2,1.43,0.59s0.58,0.89,0.58,1.51
+		c0,0.59-0.17,1.09-0.51,1.52c-0.41,0.52-0.98,0.78-1.7,0.78c-0.59,0-1.07-0.16-1.44-0.49
+		C221.33,234.65,221.12,234.21,221.07,233.67 M231.85,229.99c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12
+		c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.17,0.92-0.53c0.25-0.35,0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C232.36,229.53,232.07,229.68,231.85,229.99 M240.73,233.08v-2.91l-2.02,2.91H240.73z
+		 M191.96,233.08v-2.91l-2.02,2.91H191.96z M225.79,235.36l1.71-2.43l-1.58-2.25h0.99l0.72,1.1c0.13,0.21,0.24,0.38,0.33,0.53
+		c0.13-0.19,0.25-0.37,0.36-0.52l0.79-1.11h0.95l-1.62,2.2l1.74,2.47h-0.97l-0.96-1.45l-0.26-0.39l-1.23,1.85L225.79,235.36
+		L225.79,235.36z M236.1,234.45h0.9v0.9h-0.9V234.45z M218.99,234.45h0.9v0.9h-0.9V234.45z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_527_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_528_">
+		<use xlink:href="#SVGID_527_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st264" points="190.14,241.2 190.14,245.14 191.54,242.7 192.15,243.06 189.79,247.19 187.42,243.06 188.04,242.7 
+		189.44,245.15 189.44,241.2 186.68,241.2 186.68,240.49 192.88,240.49 192.88,241.2 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_529_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_530_">
+		<use xlink:href="#SVGID_529_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st265" d="M205.21,246.2c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21c0.26,0.14,0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96
+		c0.1,0.38,0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.47-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.18,0.38
+		C206.05,246.87,205.57,246.64,205.21,246.2 M197.02,245.05l0.79-0.11c0.09,0.45,0.25,0.77,0.46,0.97s0.49,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.94-0.39c0.26-0.26,0.39-0.58,0.39-0.96c0-0.36-0.12-0.66-0.36-0.9c-0.24-0.24-0.54-0.35-0.91-0.35
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.7c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.4-0.45,0.4-0.81
+		c0-0.29-0.1-0.53-0.29-0.72c-0.2-0.19-0.45-0.29-0.76-0.29s-0.57,0.1-0.77,0.29c-0.21,0.19-0.34,0.48-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.08,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		c0.16,0.26,0.24,0.54,0.24,0.83c0,0.28-0.08,0.53-0.22,0.76c-0.15,0.23-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55
+		s0.32,0.63,0.32,1.04c0,0.56-0.21,1.04-0.62,1.43c-0.41,0.39-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51
+		C197.29,246.03,197.07,245.59,197.02,245.05 M230.1,246v0.76h-4.27c-0.01-0.19,0.02-0.38,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.32-0.11-0.58-0.34-0.79
+		c-0.22-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.27-1.07,0.63-1.39
+		c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76
+		s-0.28,0.51-0.53,0.79s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43L230.1,246L230.1,246z
+		 M223.89,246.76h-0.79v-5.05c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77c0.44-0.21,0.83-0.46,1.16-0.76
+		c0.33-0.3,0.57-0.58,0.7-0.86h0.51V246.76z M214.04,246.2c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.46,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21c0.26,0.14,0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96c0.1,0.38,0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84s-0.39,0.82-0.7,1.08s-0.7,0.38-1.17,0.38
+		C214.89,246.87,214.4,246.64,214.04,246.2 M247.08,246.76v-6.46h0.88l3.39,5.07v-5.07h0.82v6.46h-0.88l-3.39-5.07v5.07H247.08z
+		 M244.71,240.3h0.85v6.46h-0.85V240.3z M237.01,246.76v-6.46h1.29l1.53,4.57c0.14,0.43,0.24,0.74,0.31,0.96
+		c0.07-0.23,0.19-0.58,0.34-1.03l1.55-4.49h1.15v6.46h-0.82v-5.41l-1.88,5.41h-0.77l-1.87-5.5v5.5h-0.83V246.76z M233.22,248.55
+		h-1.75v-0.66h0.96v-6.94h-0.96v-0.66h1.75V248.55z M210.69,248.55v-8.25h1.75v0.66h-0.96v6.94h0.96v0.66h-1.75V248.55z
+		 M205.8,241.39c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12s0.55,0.53,0.92,0.53s0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12
+		s-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52S206.01,241.08,205.8,241.39 M214.63,241.39c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12s0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.12s-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C215.14,240.93,214.85,241.08,214.63,241.39 M202.49,245.85h0.9v0.9h-0.9V245.85z M218.83,245.85
+		h0.9v0.9h-0.9V245.85z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_531_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_532_">
+		<use xlink:href="#SVGID_531_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st266" x1="163.64" y1="195.64" x2="161.84" y2="188.8"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_533_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_534_">
+		<use xlink:href="#SVGID_533_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st267" points="165.02,195.28 161.84,188.8 162.26,196 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_535_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_536_">
+		<use xlink:href="#SVGID_535_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st268" points="165.02,195.28 161.84,188.8 162.26,196 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_537_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_538_">
+		<use xlink:href="#SVGID_537_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st269" points="165.02,195.28 161.84,188.8 162.26,196 165.02,195.28 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_539_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_540_">
+		<use xlink:href="#SVGID_539_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st270" points="163.64,195.64 175.22,238.66 183.74,238.66 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_541_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_542_">
+		<use xlink:href="#SVGID_541_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st271" x1="95.36" y1="119.74" x2="104.36" y2="119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_543_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_544_">
+		<use xlink:href="#SVGID_543_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st272" x1="95.36" y1="119.74" x2="86.36" y2="119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_545_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_546_">
+		<use xlink:href="#SVGID_545_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st273" x1="95.36" y1="119.74" x2="95.36" y2="110.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_547_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_548_">
+		<use xlink:href="#SVGID_547_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st274" x1="95.36" y1="119.74" x2="95.36" y2="128.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_549_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_550_">
+		<use xlink:href="#SVGID_549_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st275" x1="160.88" y1="119.74" x2="169.88" y2="119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_551_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_552_">
+		<use xlink:href="#SVGID_551_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st276" x1="160.88" y1="119.74" x2="151.88" y2="119.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_553_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_554_">
+		<use xlink:href="#SVGID_553_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st277" x1="160.88" y1="119.74" x2="160.88" y2="110.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_555_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_556_">
+		<use xlink:href="#SVGID_555_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st278" x1="160.88" y1="119.74" x2="160.88" y2="128.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_557_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_558_">
+		<use xlink:href="#SVGID_557_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st279" x1="160.88" y1="185.26" x2="169.88" y2="185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_559_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_560_">
+		<use xlink:href="#SVGID_559_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st280" x1="160.88" y1="185.26" x2="151.88" y2="185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_561_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_562_">
+		<use xlink:href="#SVGID_561_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st281" x1="160.88" y1="185.26" x2="160.88" y2="176.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_563_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_564_">
+		<use xlink:href="#SVGID_563_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st282" x1="160.88" y1="185.26" x2="160.88" y2="194.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_565_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_566_">
+		<use xlink:href="#SVGID_565_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st283" x1="95.36" y1="185.26" x2="104.36" y2="185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_567_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_568_">
+		<use xlink:href="#SVGID_567_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st284" x1="95.36" y1="185.26" x2="86.36" y2="185.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_569_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_570_">
+		<use xlink:href="#SVGID_569_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st285" x1="95.36" y1="185.26" x2="95.36" y2="176.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_571_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_572_">
+		<use xlink:href="#SVGID_571_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st286" x1="95.36" y1="185.26" x2="95.36" y2="194.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_573_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_574_">
+		<use xlink:href="#SVGID_573_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st287" d="M306.96,203.57l-0.79,0.06c-0.07-0.31-0.17-0.54-0.3-0.68c-0.21-0.23-0.48-0.34-0.79-0.34
+		c-0.25,0-0.47,0.07-0.66,0.21c-0.25,0.18-0.45,0.45-0.59,0.8c-0.14,0.35-0.22,0.85-0.22,1.49c0.19-0.29,0.42-0.51,0.7-0.65
+		s0.57-0.21,0.87-0.21c0.53,0,0.98,0.19,1.35,0.58s0.56,0.89,0.56,1.51c0,0.41-0.09,0.78-0.26,1.13s-0.41,0.62-0.72,0.8
+		c-0.3,0.18-0.65,0.28-1.04,0.28c-0.66,0-1.2-0.24-1.62-0.73c-0.42-0.49-0.63-1.29-0.63-2.4c0-1.25,0.23-2.16,0.69-2.72
+		c0.4-0.49,0.94-0.74,1.63-0.74c0.51,0,0.93,0.14,1.25,0.43C306.7,202.68,306.9,203.07,306.96,203.57 M301.92,203.57l-0.79,0.06
+		c-0.07-0.31-0.17-0.54-0.3-0.68c-0.21-0.23-0.48-0.34-0.79-0.34c-0.25,0-0.47,0.07-0.67,0.21c-0.25,0.18-0.45,0.45-0.59,0.8
+		c-0.14,0.35-0.22,0.85-0.23,1.49c0.19-0.29,0.42-0.51,0.7-0.65s0.57-0.21,0.87-0.21c0.53,0,0.98,0.19,1.35,0.58
+		s0.56,0.89,0.56,1.51c0,0.41-0.09,0.78-0.26,1.13c-0.18,0.35-0.42,0.62-0.72,0.8c-0.31,0.18-0.65,0.28-1.04,0.28
+		c-0.66,0-1.2-0.24-1.62-0.73c-0.42-0.49-0.63-1.29-0.63-2.4c0-1.25,0.23-2.16,0.69-2.72c0.4-0.49,0.94-0.74,1.63-0.74
+		c0.51,0,0.92,0.14,1.25,0.43C301.67,202.68,301.86,203.07,301.92,203.57 M292.89,206.96l0.76-0.07c0.07,0.36,0.19,0.62,0.37,0.78
+		s0.42,0.24,0.7,0.24c0.24,0,0.46-0.05,0.64-0.17c0.18-0.11,0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.3-0.76
+		c0.08-0.32,0.12-0.64,0.12-0.97c0-0.03,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.62c-0.27,0.16-0.57,0.24-0.89,0.24
+		c-0.54,0-0.99-0.19-1.36-0.58s-0.56-0.9-0.56-1.53c0-0.65,0.19-1.18,0.58-1.58c0.39-0.4,0.87-0.6,1.45-0.6
+		c0.42,0,0.8,0.11,1.15,0.34s0.61,0.55,0.79,0.97c0.18,0.42,0.27,1.02,0.27,1.82c0,0.82-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12
+		c-0.35,0.26-0.77,0.38-1.24,0.38c-0.51,0-0.92-0.14-1.24-0.42C293.15,207.86,292.96,207.46,292.89,206.96 M290.72,208.45h-0.79
+		v-5.05c-0.19,0.18-0.44,0.37-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.71-0.86
+		h0.51v6.48H290.72z M280.81,207.89c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.83,0.7-1.08
+		s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53
+		c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C281.66,208.56,281.17,208.34,280.81,207.89
+		 M296.14,204.11c0-0.46-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.88-0.4s-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12
+		c0,0.41,0.12,0.74,0.37,1s0.56,0.39,0.92,0.39c0.37,0,0.67-0.13,0.91-0.39C296.02,204.92,296.14,204.56,296.14,204.11
+		 M281.4,203.08c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.12s-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C281.9,202.62,281.61,202.78,281.4,203.08
+		 M303.72,206.36c0,0.27,0.06,0.54,0.17,0.79c0.12,0.25,0.28,0.44,0.49,0.57s0.43,0.2,0.66,0.2c0.33,0,0.62-0.14,0.86-0.4
+		c0.24-0.27,0.36-0.64,0.36-1.1c0-0.45-0.12-0.8-0.36-1.05c-0.24-0.26-0.54-0.39-0.9-0.39s-0.66,0.13-0.91,0.39
+		C303.85,205.6,303.72,205.94,303.72,206.36 M298.69,206.36c0,0.27,0.06,0.54,0.17,0.79c0.12,0.25,0.28,0.44,0.49,0.57
+		s0.43,0.2,0.66,0.2c0.33,0,0.62-0.14,0.86-0.4c0.24-0.27,0.36-0.64,0.36-1.1c0-0.45-0.12-0.8-0.36-1.05
+		c-0.24-0.26-0.54-0.39-0.9-0.39s-0.66,0.13-0.91,0.39C298.81,205.6,298.69,205.94,298.69,206.36 M285.65,207.55h0.9v0.9h-0.9
+		V207.55z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_575_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_576_">
+		<use xlink:href="#SVGID_575_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="311.04" y="209.37" class="st288" width="2.44" height="0.8"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_577_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_578_">
+		<use xlink:href="#SVGID_577_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st289" d="M338.37,211.19l0.79-0.11c0.09,0.45,0.25,0.77,0.46,0.97c0.22,0.2,0.49,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.94-0.39c0.26-0.26,0.39-0.58,0.39-0.96c0-0.36-0.12-0.66-0.36-0.9c-0.24-0.24-0.54-0.36-0.91-0.36
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.7c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.41-0.45,0.41-0.82
+		c0-0.29-0.1-0.53-0.3-0.72c-0.2-0.19-0.45-0.29-0.76-0.29s-0.57,0.1-0.77,0.29c-0.21,0.19-0.34,0.49-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.08,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		s0.24,0.54,0.24,0.83c0,0.28-0.08,0.53-0.22,0.76c-0.15,0.23-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55
+		c0.21,0.28,0.32,0.63,0.32,1.04c0,0.57-0.21,1.04-0.62,1.44c-0.41,0.39-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51
+		C338.64,212.16,338.42,211.72,338.37,211.19 M333.97,212.33c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.88,0.14,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		c-0.31,0.25-0.7,0.38-1.17,0.38C334.81,213,334.32,212.78,333.97,212.33 M328.93,212.33c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21
+		s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.88,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		s-0.7,0.38-1.17,0.38C329.78,213,329.29,212.78,328.93,212.33 M323.9,212.33c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21
+		s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.88,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		s-0.7,0.38-1.17,0.38C324.74,213,324.25,212.78,323.9,212.33 M316.33,212.33c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21
+		s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.88,0.14,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		c-0.31,0.25-0.7,0.38-1.17,0.38C317.18,213,316.69,212.78,316.33,212.33 M334.55,207.53c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.13-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C335.06,207.06,334.77,207.22,334.55,207.53 M329.52,207.53c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C330.03,207.06,329.73,207.22,329.52,207.53 M324.48,207.53c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12s0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C324.99,207.06,324.7,207.22,324.48,207.53 M316.92,207.53c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C317.42,207.06,317.14,207.22,316.92,207.53 M321.17,211.99h0.9v0.9h-0.9V211.99z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_579_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_580_">
+		<use xlink:href="#SVGID_579_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st290" d="M342.53,203.25v0.76h-4.27c-0.01-0.19,0.02-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.79
+		c-0.23-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.27-1.07,0.63-1.39
+		c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76
+		c-0.11,0.25-0.28,0.51-0.53,0.79s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81s-0.25,0.29-0.33,0.43L342.53,203.25
+		L342.53,203.25z M333.97,203.45c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38
+		C334.81,204.12,334.32,203.9,333.97,203.45 M328.93,203.45c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.46,0.39-0.82,0.7-1.08s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96
+		s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38
+		C329.78,204.12,329.29,203.9,328.93,203.45 M323.9,203.45c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.46,0.39-0.82,0.7-1.08s0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96
+		s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38
+		C324.74,204.12,324.25,203.9,323.9,203.45 M316.33,203.45c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.46,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.83c-0.16,0.46-0.39,0.82-0.7,1.08
+		c-0.31,0.25-0.7,0.38-1.17,0.38C317.18,204.12,316.69,203.9,316.33,203.45 M334.55,198.65c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.13-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C335.06,198.18,334.77,198.34,334.55,198.65 M329.52,198.65c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C330.03,198.18,329.73,198.34,329.52,198.65 M324.48,198.65c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C324.99,198.18,324.7,198.34,324.48,198.65 M316.92,198.65c-0.27,0.39-0.41,1.12-0.41,2.18
+		s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12
+		c-0.25-0.35-0.56-0.52-0.93-0.52C317.42,198.18,317.14,198.34,316.92,198.65 M321.17,203.11h0.9v0.9h-0.9V203.11z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_581_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_582_">
+		<use xlink:href="#SVGID_581_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st291" points="311.82,202.97 311.82,201.2 310.06,201.2 310.06,200.46 311.82,200.46 311.82,198.7 312.57,198.7 
+		312.57,200.46 314.33,200.46 314.33,201.2 312.57,201.2 312.57,202.97 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_583_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_584_">
+		<use xlink:href="#SVGID_583_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st292" d="M307.07,189.47l0.76-0.07c0.06,0.36,0.19,0.62,0.37,0.78s0.42,0.24,0.7,0.24c0.24,0,0.46-0.06,0.64-0.17
+		c0.18-0.11,0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.3-0.76c0.08-0.32,0.12-0.64,0.12-0.97c0-0.04,0-0.09,0-0.16
+		c-0.16,0.25-0.38,0.46-0.65,0.61c-0.27,0.16-0.57,0.24-0.89,0.24c-0.54,0-0.99-0.19-1.36-0.58s-0.56-0.9-0.56-1.53
+		c0-0.65,0.19-1.18,0.58-1.58c0.39-0.4,0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34s0.61,0.55,0.79,0.97
+		c0.18,0.42,0.27,1.02,0.27,1.82c0,0.83-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12c-0.36,0.26-0.77,0.38-1.24,0.38
+		c-0.51,0-0.92-0.14-1.24-0.42C307.33,190.37,307.14,189.98,307.07,189.47 M302.03,189.47l0.76-0.07c0.06,0.36,0.19,0.62,0.37,0.78
+		s0.42,0.24,0.7,0.24c0.24,0,0.46-0.06,0.64-0.17c0.18-0.11,0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.29-0.76
+		c0.08-0.32,0.12-0.64,0.12-0.97c0-0.04,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.61c-0.27,0.16-0.57,0.24-0.89,0.24
+		c-0.54,0-0.99-0.19-1.36-0.58s-0.55-0.9-0.55-1.53c0-0.65,0.19-1.18,0.58-1.58c0.39-0.4,0.87-0.6,1.45-0.6
+		c0.42,0,0.8,0.11,1.15,0.34s0.61,0.55,0.79,0.97c0.18,0.42,0.27,1.02,0.27,1.82c0,0.83-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12
+		c-0.35,0.26-0.77,0.38-1.24,0.38c-0.51,0-0.92-0.14-1.24-0.42C302.29,190.37,302.1,189.98,302.03,189.47 M314.53,190.97v-1.55h-2.8
+		v-0.73l2.95-4.18h0.65v4.18h0.87v0.73h-0.87v1.55H314.53z M296.89,190.97v-1.55h-2.8v-0.73l2.95-4.18h0.65v4.18h0.87v0.73h-0.87
+		v1.55H296.89z M310.32,186.62c0-0.45-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.87-0.4c-0.35,0-0.66,0.14-0.92,0.43
+		s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.75,0.37,1c0.25,0.26,0.55,0.39,0.92,0.39c0.37,0,0.67-0.13,0.9-0.39
+		C310.2,187.43,310.32,187.08,310.32,186.62 M305.28,186.62c0-0.45-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.87-0.4
+		c-0.35,0-0.66,0.14-0.92,0.43s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.75,0.37,1c0.25,0.26,0.55,0.39,0.92,0.39
+		c0.37,0,0.67-0.13,0.9-0.39C305.16,187.43,305.28,187.08,305.28,186.62 M314.53,188.69v-2.91l-2.02,2.91H314.53z M296.89,188.69
+		v-2.91l-2.02,2.91H296.89z M299.83,190.06h0.9v0.9h-0.9V190.06z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_585_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_586_">
+		<use xlink:href="#SVGID_585_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="320.12" y="191.83" class="st293" width="2.44" height="0.8"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_587_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_588_">
+		<use xlink:href="#SVGID_587_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st294" d="M343.62,191.96c-0.33-0.12-0.57-0.29-0.73-0.52c-0.16-0.22-0.24-0.49-0.24-0.8c0-0.47,0.17-0.87,0.51-1.18
+		c0.34-0.32,0.79-0.48,1.35-0.48s1.02,0.16,1.36,0.49s0.52,0.73,0.52,1.2c0,0.3-0.08,0.56-0.24,0.78s-0.4,0.39-0.72,0.51
+		c0.4,0.13,0.7,0.34,0.91,0.63c0.21,0.29,0.31,0.63,0.31,1.03c0,0.55-0.2,1.02-0.59,1.39c-0.39,0.38-0.9,0.56-1.54,0.56
+		s-1.15-0.19-1.54-0.57s-0.58-0.85-0.58-1.41c0-0.42,0.11-0.77,0.32-1.05C342.93,192.26,343.23,192.07,343.62,191.96 M338.13,194.91
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.84
+		c-0.15,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38C338.97,195.58,338.48,195.35,338.13,194.91 M333.09,194.91
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.46,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.84
+		c-0.16,0.46-0.39,0.82-0.7,1.08s-0.7,0.38-1.17,0.38C333.93,195.58,333.45,195.35,333.09,194.91 M325.53,194.91
+		c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.23-1.84c0.16-0.46,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38
+		c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84
+		c-0.16,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38C326.37,195.58,325.88,195.35,325.53,194.91 M343.47,190.62
+		c0,0.31,0.1,0.56,0.29,0.75c0.2,0.19,0.45,0.29,0.77,0.29c0.31,0,0.56-0.1,0.75-0.29c0.2-0.19,0.29-0.43,0.29-0.71
+		c0-0.29-0.1-0.53-0.3-0.73c-0.2-0.2-0.45-0.3-0.75-0.3s-0.55,0.1-0.75,0.29C343.57,190.12,343.47,190.35,343.47,190.62
+		 M338.71,190.1c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C339.22,189.64,338.93,189.79,338.71,190.1
+		 M333.68,190.1c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C334.18,189.64,333.89,189.79,333.68,190.1
+		 M326.11,190.1c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.77,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C326.62,189.64,326.33,189.79,326.11,190.1
+		 M343.21,193.6c0,0.23,0.05,0.45,0.16,0.66c0.11,0.21,0.27,0.38,0.48,0.49c0.21,0.12,0.44,0.17,0.68,0.17
+		c0.38,0,0.69-0.12,0.94-0.36c0.25-0.25,0.37-0.55,0.37-0.93c0-0.38-0.13-0.7-0.38-0.95s-0.57-0.37-0.95-0.37
+		c-0.37,0-0.68,0.12-0.93,0.37C343.33,192.92,343.21,193.23,343.21,193.6 M330.37,194.56h0.9v0.9h-0.9V194.56z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_589_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_590_">
+		<use xlink:href="#SVGID_589_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st295" d="M338.13,185.97c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53
+		c0,0.76-0.08,1.37-0.23,1.84c-0.15,0.46-0.39,0.82-0.7,1.08c-0.31,0.25-0.7,0.38-1.17,0.38
+		C338.97,186.64,338.48,186.41,338.13,185.97 M333.09,185.97c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84
+		c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6
+		c0.17,0.26,0.3,0.58,0.4,0.96s0.14,0.89,0.14,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		c-0.31,0.25-0.7,0.38-1.17,0.38C333.93,186.64,333.45,186.41,333.09,185.97 M325.53,185.97c-0.43-0.54-0.64-1.41-0.64-2.63
+		c0-0.76,0.08-1.38,0.23-1.84c0.16-0.47,0.39-0.82,0.7-1.08c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21
+		s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53c0,0.76-0.08,1.37-0.23,1.84c-0.16,0.46-0.39,0.82-0.7,1.08
+		c-0.31,0.25-0.7,0.38-1.17,0.38C326.37,186.64,325.88,186.41,325.53,185.97 M342.4,184.83l0.83-0.07c0.06,0.41,0.21,0.71,0.43,0.91
+		c0.23,0.2,0.5,0.31,0.81,0.31c0.38,0,0.7-0.14,0.97-0.43s0.4-0.67,0.4-1.15c0-0.45-0.13-0.81-0.38-1.07
+		c-0.25-0.26-0.59-0.39-1-0.39c-0.26,0-0.49,0.06-0.69,0.17c-0.21,0.12-0.37,0.27-0.48,0.45l-0.74-0.1l0.63-3.32h3.21v0.76h-2.58
+		l-0.35,1.73c0.39-0.27,0.79-0.4,1.22-0.4c0.56,0,1.04,0.2,1.43,0.59c0.39,0.39,0.58,0.89,0.58,1.51c0,0.58-0.17,1.09-0.51,1.52
+		c-0.41,0.52-0.98,0.78-1.7,0.78c-0.59,0-1.07-0.16-1.44-0.49C342.67,185.81,342.46,185.38,342.4,184.83 M338.71,181.16
+		c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.76,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C339.22,180.7,338.93,180.85,338.71,181.16
+		 M333.68,181.16c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.76,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C334.18,180.7,333.89,180.85,333.68,181.16
+		 M326.11,181.16c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.76,0.37,2.12c0.25,0.35,0.55,0.53,0.92,0.53c0.36,0,0.67-0.18,0.92-0.53
+		s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.52-0.93-0.52C326.62,180.7,326.33,180.85,326.11,181.16
+		 M330.37,185.62h0.9v0.9h-0.9V185.62z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_591_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_592_">
+		<use xlink:href="#SVGID_591_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st296" points="321.01,185.48 321.01,183.71 319.26,183.71 319.26,182.97 321.01,182.97 321.01,181.21 
+		321.76,181.21 321.76,182.97 323.52,182.97 323.52,183.71 321.76,183.71 321.76,185.48 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_593_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_594_">
+		<use xlink:href="#SVGID_593_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st297" d="M347.38,214.66h-2.21v-1.45h1.21v-15.32h-1.21v-1.45h2.21V214.66z M269.55,214.66v-18.21h2.21v1.45h-1.21
+		v15.32h1.21v1.45L269.55,214.66L269.55,214.66z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_595_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_596_">
+		<use xlink:href="#SVGID_595_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st298" d="M278.29,202.58l0.74-0.83l0.44,0.37l-0.78,0.87c0.25,0.38,0.42,0.7,0.51,0.99c0.12,0.37,0.18,0.79,0.18,1.24
+		c0,0.66-0.13,1.25-0.4,1.77s-0.64,0.91-1.13,1.17c-0.48,0.26-1,0.4-1.54,0.4c-0.4,0-0.77-0.06-1.1-0.17
+		c-0.25-0.09-0.55-0.26-0.89-0.51l-0.74,0.83l-0.44-0.37l0.77-0.87c-0.29-0.44-0.48-0.81-0.58-1.12c-0.1-0.31-0.14-0.68-0.14-1.12
+		c0-0.66,0.13-1.26,0.4-1.77c0.26-0.52,0.64-0.91,1.11-1.18c0.48-0.27,1.01-0.4,1.59-0.4c0.39,0,0.74,0.05,1.03,0.16
+		C277.63,202.14,277.94,202.32,278.29,202.58 M364.84,193.22h-0.57c0.88-1.41,1.32-2.82,1.32-4.23c0-0.55-0.06-1.1-0.19-1.64
+		c-0.1-0.44-0.24-0.86-0.42-1.27c-0.12-0.26-0.35-0.71-0.71-1.32h0.57c0.55,0.74,0.96,1.48,1.22,2.22c0.23,0.64,0.34,1.31,0.34,2.01
+		c0,0.79-0.15,1.56-0.46,2.3C365.65,192.02,365.28,192.66,364.84,193.22 M351.74,193.22c-0.44-0.55-0.81-1.2-1.11-1.94
+		s-0.45-1.51-0.45-2.3c0-0.7,0.11-1.37,0.34-2.01c0.26-0.74,0.67-1.48,1.23-2.22h0.57c-0.35,0.61-0.59,1.05-0.7,1.31
+		c-0.18,0.4-0.32,0.83-0.42,1.27c-0.13,0.55-0.19,1.1-0.19,1.66c0,1.41,0.44,2.82,1.32,4.23H351.74z M357.23,190.56v0.76h-4.27
+		c-0.01-0.19,0.02-0.38,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86s0.58-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37
+		c0.25-0.34,0.37-0.65,0.37-0.95c0-0.31-0.11-0.58-0.34-0.79c-0.22-0.21-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34
+		s-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.27-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52
+		c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76c-0.11,0.25-0.28,0.51-0.53,0.79c-0.24,0.28-0.65,0.65-1.22,1.14
+		c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43L357.23,190.56L357.23,190.56z M357.77,191.32l2.5-3.37l-2.2-3.09
+		h1.02l1.17,1.66c0.24,0.34,0.42,0.61,0.52,0.79c0.14-0.24,0.32-0.48,0.51-0.74l1.3-1.71h0.93l-2.27,3.04l2.45,3.41h-1.06l-1.63-2.3
+		c-0.09-0.13-0.18-0.28-0.28-0.43c-0.14,0.24-0.25,0.4-0.31,0.48l-1.62,2.25h-1.03V191.32z M277.76,203.18
+		c-0.28-0.22-0.52-0.37-0.72-0.45c-0.21-0.08-0.45-0.12-0.73-0.12c-0.64,0-1.17,0.22-1.6,0.65c-0.42,0.43-0.63,1.09-0.63,1.95
+		c0,0.34,0.03,0.64,0.1,0.91c0.05,0.2,0.14,0.44,0.3,0.73L277.76,203.18z M278.49,205.25c0-0.61-0.13-1.15-0.38-1.62l-3.27,3.66
+		c0.23,0.18,0.43,0.31,0.63,0.39c0.25,0.1,0.52,0.15,0.81,0.15c0.64,0,1.17-0.23,1.59-0.68
+		C278.28,206.7,278.49,206.06,278.49,205.25"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_597_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_598_">
+		<use xlink:href="#SVGID_597_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st299" x1="378.96" y1="138.34" x2="378.96" y2="145.36"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_599_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_600_">
+		<use xlink:href="#SVGID_599_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st300" points="377.52,138.34 378.96,145.36 380.34,138.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_601_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_602_">
+		<use xlink:href="#SVGID_601_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st301" points="377.52,138.34 378.96,145.36 380.34,138.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_603_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_604_">
+		<use xlink:href="#SVGID_603_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st302" points="377.52,138.34 378.96,145.36 380.34,138.34 377.52,138.34 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_605_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_606_">
+		<use xlink:href="#SVGID_605_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st303" x1="378.96" y1="166.66" x2="378.96" y2="159.58"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_607_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_608_">
+		<use xlink:href="#SVGID_607_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st304" points="380.34,166.66 378.96,159.58 377.52,166.66 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_609_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_610_">
+		<use xlink:href="#SVGID_609_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st305" points="380.34,166.66 378.96,159.58 377.52,166.66 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_611_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_612_">
+		<use xlink:href="#SVGID_611_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st306" points="380.34,166.66 378.96,159.58 377.52,166.66 380.34,166.66 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_613_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_614_">
+		<use xlink:href="#SVGID_613_"  style="overflow:visible;"/>
+	</clipPath>
+	<line class="st307" x1="378.96" y1="138.34" x2="378.96" y2="131.26"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_615_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_616_">
+		<use xlink:href="#SVGID_615_"  style="overflow:visible;"/>
+	</clipPath>
+	<polyline class="st308" points="378.96,166.66 378.96,196.84 370.02,196.84 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_617_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_618_">
+		<use xlink:href="#SVGID_617_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st309" d="M133.56,57.83v0.76h-4.27c-0.01-0.19,0.03-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.32-0.11-0.58-0.34-0.8
+		c-0.22-0.21-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34s-0.35,0.55-0.35,0.95l-0.82-0.08c0.06-0.61,0.26-1.07,0.63-1.39
+		c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28c0,0.26-0.05,0.51-0.16,0.76
+		s-0.28,0.51-0.53,0.79c-0.25,0.28-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81c-0.13,0.14-0.25,0.29-0.33,0.43H133.56z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_619_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_620_">
+		<use xlink:href="#SVGID_619_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st310" d="M123.05,55.09c-0.33-0.12-0.57-0.29-0.73-0.52c-0.16-0.22-0.24-0.49-0.24-0.8c0-0.47,0.17-0.87,0.51-1.19
+		c0.34-0.32,0.79-0.48,1.35-0.48s1.02,0.16,1.36,0.49c0.34,0.33,0.51,0.73,0.51,1.2c0,0.3-0.08,0.56-0.24,0.78
+		c-0.16,0.22-0.4,0.39-0.71,0.51c0.4,0.13,0.7,0.34,0.9,0.63c0.21,0.29,0.31,0.63,0.31,1.03c0,0.55-0.19,1.02-0.59,1.39
+		c-0.39,0.38-0.9,0.56-1.54,0.56s-1.15-0.19-1.54-0.57s-0.58-0.85-0.58-1.41c0-0.42,0.11-0.77,0.32-1.05
+		C122.35,55.38,122.66,55.19,123.05,55.09"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_621_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_622_">
+		<use xlink:href="#SVGID_621_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st311" d="M120.96,57.83v0.76h-4.27c-0.01-0.19,0.03-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.32-0.11-0.58-0.34-0.8
+		c-0.22-0.21-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34c-0.23,0.23-0.35,0.55-0.35,0.95l-0.82-0.08
+		c0.06-0.61,0.26-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28
+		c0,0.26-0.05,0.51-0.16,0.76s-0.28,0.51-0.53,0.79c-0.25,0.28-0.65,0.65-1.22,1.14c-0.47,0.4-0.78,0.67-0.92,0.81
+		c-0.14,0.14-0.25,0.29-0.33,0.43H120.96z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_623_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_624_">
+		<use xlink:href="#SVGID_623_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st312" d="M122.89,53.74c0,0.31,0.1,0.56,0.29,0.75s0.45,0.29,0.77,0.29c0.31,0,0.56-0.1,0.75-0.29
+		c0.19-0.19,0.29-0.43,0.29-0.71c0-0.29-0.1-0.54-0.3-0.73c-0.2-0.2-0.45-0.3-0.75-0.3s-0.55,0.1-0.75,0.29
+		C122.99,53.24,122.89,53.47,122.89,53.74"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_625_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_626_">
+		<use xlink:href="#SVGID_625_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st313" d="M122.64,56.72c0,0.23,0.05,0.45,0.16,0.66s0.27,0.38,0.48,0.49c0.21,0.12,0.44,0.17,0.68,0.17
+		c0.38,0,0.69-0.12,0.94-0.37c0.25-0.24,0.37-0.55,0.37-0.93s-0.13-0.7-0.38-0.95s-0.57-0.38-0.95-0.38c-0.37,0-0.68,0.12-0.93,0.37
+		C122.76,56.05,122.64,56.35,122.64,56.72"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_627_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_628_">
+		<use xlink:href="#SVGID_627_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="127.31" y="57.68" class="st314" width="0.9" height="0.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_629_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_630_">
+		<use xlink:href="#SVGID_629_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st315" d="M148.72,58.66l2.5-3.37l-2.2-3.09h1.02l1.17,1.66c0.24,0.34,0.42,0.61,0.52,0.79
+		c0.14-0.24,0.31-0.48,0.51-0.74l1.3-1.71h0.93l-2.27,3.04l2.44,3.41h-1.06l-1.63-2.3c-0.09-0.13-0.18-0.28-0.28-0.43
+		c-0.14,0.24-0.25,0.4-0.31,0.49l-1.62,2.25C149.74,58.66,148.72,58.66,148.72,58.66z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_631_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_632_">
+		<use xlink:href="#SVGID_631_"  style="overflow:visible;"/>
+	</clipPath>
+	<polygon class="st316" points="142.64,58.66 145.12,52.2 146.04,52.2 148.69,58.66 147.71,58.66 146.96,56.7 144.26,56.7 
+		143.55,58.66 	"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_633_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_634_">
+		<use xlink:href="#SVGID_633_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st317" d="M135.8,58.66V52.2h1.29l1.53,4.57c0.14,0.43,0.24,0.74,0.31,0.96c0.07-0.24,0.19-0.58,0.34-1.04l1.55-4.49
+		h1.15v6.46h-0.82v-5.4l-1.88,5.4h-0.77l-1.87-5.5v5.5C136.63,58.66,135.8,58.66,135.8,58.66z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_635_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_636_">
+		<use xlink:href="#SVGID_635_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st318" d="M144.51,56.01h2.19l-0.67-1.79c-0.21-0.54-0.36-0.99-0.46-1.34c-0.08,0.41-0.2,0.82-0.35,1.23L144.51,56.01z
+		"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_637_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_638_">
+		<use xlink:href="#SVGID_637_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st319" d="M129.53,89.75h-0.79V84.7c-0.19,0.18-0.44,0.36-0.75,0.55c-0.31,0.18-0.59,0.32-0.83,0.41v-0.77
+		c0.44-0.21,0.83-0.46,1.16-0.76s0.57-0.58,0.71-0.86h0.51v6.48H129.53z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_639_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_640_">
+		<use xlink:href="#SVGID_639_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st320" d="M119.11,88.04l0.79-0.1c0.09,0.45,0.25,0.77,0.46,0.97c0.22,0.2,0.49,0.3,0.8,0.3
+		c0.37,0,0.69-0.13,0.94-0.39c0.26-0.26,0.39-0.58,0.39-0.96c0-0.36-0.12-0.66-0.36-0.9s-0.54-0.35-0.91-0.35
+		c-0.15,0-0.34,0.03-0.56,0.09l0.09-0.69c0.05,0.01,0.1,0.01,0.13,0.01c0.34,0,0.64-0.09,0.91-0.26c0.27-0.18,0.4-0.45,0.4-0.82
+		c0-0.29-0.1-0.53-0.29-0.72c-0.2-0.19-0.45-0.29-0.76-0.29c-0.31,0-0.56,0.1-0.77,0.29s-0.34,0.48-0.4,0.87l-0.79-0.14
+		c0.1-0.53,0.32-0.94,0.66-1.24c0.34-0.29,0.77-0.44,1.28-0.44c0.35,0,0.68,0.08,0.97,0.23c0.3,0.15,0.52,0.36,0.68,0.62
+		s0.24,0.54,0.24,0.83c0,0.28-0.07,0.53-0.22,0.76s-0.37,0.41-0.67,0.55c0.38,0.09,0.68,0.27,0.89,0.55
+		c0.21,0.28,0.32,0.63,0.32,1.04c0,0.56-0.21,1.04-0.62,1.43s-0.93,0.59-1.56,0.59c-0.57,0-1.04-0.17-1.41-0.51
+		C119.38,89.02,119.17,88.58,119.11,88.04"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_641_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_642_">
+		<use xlink:href="#SVGID_641_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st321" d="M118.24,88.99v0.76h-4.27c-0.01-0.19,0.03-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.32-0.11-0.58-0.34-0.8
+		c-0.22-0.21-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34c-0.23,0.23-0.34,0.55-0.35,0.95l-0.82-0.08
+		c0.06-0.61,0.26-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.51c0.36,0.34,0.54,0.77,0.54,1.28
+		c0,0.26-0.05,0.51-0.16,0.76s-0.28,0.51-0.53,0.79s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81s-0.25,0.29-0.34,0.43h3.2
+		V88.99z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_643_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_644_">
+		<use xlink:href="#SVGID_643_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="124.81" y="88.45" class="st322" width="0.9" height="0.9"/>
+</g>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<rect class="st217" width="612" height="300.36"/>
+<g>
+	<defs>
+		<rect id="SVGID_645_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_646_">
+		<use xlink:href="#SVGID_645_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st323" d="M432.27,99.28c-0.43-0.54-0.64-1.41-0.64-2.63c0-0.76,0.08-1.38,0.24-1.84c0.16-0.47,0.39-0.82,0.7-1.08
+		c0.31-0.25,0.7-0.38,1.17-0.38c0.35,0,0.65,0.07,0.91,0.21s0.48,0.34,0.65,0.6c0.17,0.26,0.3,0.58,0.4,0.96s0.15,0.89,0.15,1.53
+		c0,0.76-0.08,1.37-0.23,1.83c-0.15,0.47-0.39,0.83-0.7,1.08s-0.7,0.38-1.17,0.38C433.12,99.95,432.63,99.72,432.27,99.28"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_647_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_648_">
+		<use xlink:href="#SVGID_647_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st324" d="M428.36,99.07v0.76h-4.27c-0.01-0.19,0.03-0.37,0.09-0.55c0.11-0.29,0.28-0.58,0.52-0.86
+		s0.59-0.61,1.04-0.98c0.7-0.58,1.18-1.03,1.42-1.37c0.25-0.34,0.37-0.65,0.37-0.95c0-0.32-0.11-0.58-0.34-0.79
+		c-0.23-0.22-0.52-0.32-0.88-0.32c-0.38,0-0.69,0.11-0.92,0.34c-0.23,0.23-0.35,0.55-0.35,0.95l-0.81-0.08
+		c0.06-0.61,0.27-1.07,0.63-1.39c0.36-0.32,0.85-0.48,1.47-0.48s1.11,0.17,1.47,0.52c0.36,0.34,0.54,0.77,0.54,1.28
+		c0,0.26-0.05,0.51-0.16,0.76c-0.1,0.25-0.28,0.51-0.53,0.79s-0.65,0.65-1.22,1.14c-0.48,0.4-0.78,0.67-0.92,0.81
+		s-0.25,0.28-0.34,0.43L428.36,99.07L428.36,99.07z"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_649_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_650_">
+		<use xlink:href="#SVGID_649_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st325" d="M432.86,94.47c-0.27,0.39-0.41,1.12-0.41,2.18s0.12,1.76,0.37,2.12c0.25,0.35,0.56,0.53,0.92,0.53
+		c0.36,0,0.67-0.18,0.92-0.53s0.37-1.06,0.37-2.11c0-1.06-0.12-1.77-0.37-2.12c-0.25-0.35-0.56-0.53-0.93-0.53
+		C433.37,94.01,433.08,94.16,432.86,94.47"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_651_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_652_">
+		<use xlink:href="#SVGID_651_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="429.55" y="98.93" class="st326" width="0.9" height="0.9"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_653_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_654_">
+		<use xlink:href="#SVGID_653_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st327" d="M560.77,71.69l0.76-0.07c0.07,0.36,0.19,0.62,0.37,0.78c0.18,0.16,0.42,0.24,0.7,0.24
+		c0.24,0,0.46-0.06,0.64-0.17s0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.3-0.76s0.12-0.64,0.12-0.97c0-0.04,0-0.09-0.01-0.16
+		c-0.16,0.25-0.38,0.46-0.65,0.61c-0.28,0.16-0.57,0.24-0.89,0.24c-0.53,0-0.99-0.19-1.36-0.58s-0.56-0.9-0.56-1.53
+		c0-0.65,0.19-1.18,0.58-1.58s0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34s0.61,0.55,0.79,0.97s0.27,1.02,0.27,1.82
+		c0,0.83-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12s-0.77,0.38-1.25,0.38c-0.5,0-0.92-0.14-1.24-0.42
+		C561.03,72.59,560.84,72.2,560.77,71.69"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_655_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_656_">
+		<use xlink:href="#SVGID_655_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st328" d="M553.21,71.69l0.76-0.07c0.06,0.36,0.19,0.62,0.37,0.78c0.18,0.16,0.42,0.24,0.7,0.24
+		c0.24,0,0.46-0.06,0.64-0.17s0.33-0.26,0.45-0.45c0.12-0.19,0.22-0.44,0.29-0.76c0.08-0.32,0.12-0.64,0.12-0.97
+		c0-0.04,0-0.09,0-0.16c-0.16,0.25-0.38,0.46-0.65,0.61C555.62,70.92,555.32,71,555,71c-0.53,0-0.99-0.19-1.36-0.58
+		s-0.55-0.9-0.55-1.53c0-0.65,0.19-1.18,0.58-1.58s0.87-0.6,1.45-0.6c0.42,0,0.8,0.11,1.15,0.34c0.35,0.23,0.61,0.55,0.79,0.97
+		s0.27,1.02,0.27,1.82c0,0.83-0.09,1.48-0.27,1.97s-0.45,0.86-0.8,1.12c-0.36,0.26-0.77,0.38-1.25,0.38c-0.5,0-0.92-0.14-1.24-0.42
+		C553.47,72.59,553.27,72.2,553.21,71.69"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_657_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_658_">
+		<use xlink:href="#SVGID_657_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st329" d="M564.02,68.84c0-0.46-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.88-0.4s-0.66,0.14-0.92,0.43
+		s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.74,0.37,1s0.55,0.39,0.92,0.39s0.67-0.13,0.91-0.39C563.9,69.65,564.02,69.3,564.02,68.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_659_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_660_">
+		<use xlink:href="#SVGID_659_"  style="overflow:visible;"/>
+	</clipPath>
+	<path class="st330" d="M556.46,68.84c0-0.46-0.12-0.82-0.36-1.08c-0.24-0.27-0.53-0.4-0.87-0.4c-0.35,0-0.66,0.14-0.92,0.43
+		s-0.39,0.66-0.39,1.12c0,0.41,0.12,0.74,0.37,1s0.55,0.39,0.92,0.39s0.67-0.13,0.91-0.39C556.34,69.65,556.46,69.3,556.46,68.84"/>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_661_" width="612" height="300.36"/>
+	</defs>
+	<clipPath id="SVGID_662_">
+		<use xlink:href="#SVGID_661_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="558.57" y="72.28" class="st331" width="0.9" height="0.9"/>
+</g>
+<g>
+	<path d="M552.76,90.86c0-0.95,0.25-1.69,0.77-2.23s1.17-0.81,1.98-0.81c0.53,0,1,0.13,1.43,0.38s0.75,0.6,0.97,1.06
+		s0.33,0.96,0.33,1.54s-0.12,1.1-0.35,1.56s-0.57,0.81-1,1.04s-0.89,0.35-1.39,0.35c-0.54,0-1.02-0.13-1.45-0.39
+		s-0.75-0.62-0.96-1.07S552.76,91.36,552.76,90.86z M553.54,90.87c0,0.69,0.19,1.23,0.56,1.63s0.84,0.6,1.4,0.6
+		c0.57,0,1.04-0.2,1.41-0.6s0.55-0.97,0.55-1.71c0-0.47-0.08-0.87-0.24-1.22s-0.39-0.62-0.69-0.81s-0.64-0.29-1.02-0.29
+		c-0.54,0-1,0.18-1.38,0.55S553.54,90.01,553.54,90.87z"/>
+	<path d="M559.22,93.65v-5.73h2.16c0.38,0,0.67,0.02,0.87,0.05c0.28,0.05,0.52,0.14,0.71,0.27s0.34,0.32,0.46,0.55
+		s0.17,0.5,0.17,0.78c0,0.49-0.16,0.9-0.46,1.24s-0.87,0.51-1.68,0.51h-1.47v2.33H559.22z M559.97,90.64h1.48
+		c0.49,0,0.84-0.09,1.04-0.27s0.31-0.44,0.31-0.77c0-0.24-0.06-0.44-0.18-0.62s-0.28-0.28-0.48-0.34c-0.13-0.03-0.36-0.05-0.71-0.05
+		h-1.46L559.97,90.64L559.97,90.64z"/>
+	<path d="M566.01,93.65V88.6h-1.89v-0.68h4.54v0.68h-1.89v5.05H566.01z"/>
+	<path d="M569.57,93.65v-5.73h0.76v5.73H569.57z"/>
+	<path d="M571.43,90.86c0-0.95,0.25-1.69,0.77-2.23s1.17-0.81,1.98-0.81c0.53,0,1,0.13,1.43,0.38s0.75,0.6,0.97,1.06
+		s0.33,0.96,0.33,1.54s-0.12,1.1-0.35,1.56s-0.57,0.81-1,1.04s-0.89,0.35-1.39,0.35c-0.54,0-1.02-0.13-1.45-0.39
+		s-0.75-0.62-0.96-1.07S571.43,91.36,571.43,90.86z M572.21,90.87c0,0.69,0.19,1.23,0.56,1.63s0.84,0.6,1.4,0.6
+		c0.57,0,1.04-0.2,1.41-0.6s0.55-0.97,0.55-1.71c0-0.47-0.08-0.87-0.24-1.22s-0.39-0.62-0.69-0.81s-0.64-0.29-1.02-0.29
+		c-0.54,0-1,0.18-1.38,0.55S572.21,90.01,572.21,90.87z"/>
+	<path d="M577.88,93.65v-5.73h0.78l3.01,4.5v-4.5h0.73v5.73h-0.78l-3.01-4.5v4.5H577.88z"/>
+	<path d="M583.03,93.65l2.2-5.73h0.82l2.34,5.73h-0.86l-0.67-1.73h-2.39l-0.63,1.73H583.03z M584.68,91.3h1.94l-0.6-1.59
+		c-0.18-0.48-0.32-0.88-0.41-1.19c-0.07,0.37-0.18,0.73-0.31,1.09L584.68,91.3z"/>
+	<path d="M588.97,93.65v-5.73h0.76v5.05h2.82v0.68H588.97z"/>
+</g>
+<text transform="matrix(1 0 0 1 440.9619 77.8629)" class="st332 st333">A</text>
+</svg>

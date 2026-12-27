@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Установка тока драйвера</title>
+<style>
+body{font:16px/1.45 system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f4f6f9;color:#17202b}
+main{max-width:720px;margin:auto;padding:16px}
+h1{font-size:22px;margin:8px 0;color:#1f4e79}
+section{background:#fff;border:1px solid #d5dde7;border-radius:10px;padding:14px;margin:12px 0}
+label{display:block;margin:8px 0;font-size:14px}
+select,input{display:block;width:100%;box-sizing:border-box;font:inherit;padding:8px;border:1px solid #aab7c6;border-radius:6px;background:#fff;color:inherit}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+#out{font-size:20px;font-weight:600}
+#warn{color:#a4161a;padding-left:18px}
+small,#src{color:#546373;font-size:13px}
+[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Установка тока шагового драйвера</h1>
+<small>Nikolajs Levcuks · 26.12.2026</small>
+<section>
+<div class="row"><label>Обучение<select id="lf"><option value="">Все</option><option>Да</option><option>Адаптация</option><option>Не заявлено</option><option>Уточнить</option></select></label>
+<label>Драйвер<select id="chip"></select></label></div>
+<label>Что рассчитать<select id="mode"><option value="v">Опорное напряжение по заданному току</option><option value="i">Ток по измеренному опорному напряжению</option></select></label>
+<div class="row">
+<label id="lref" hidden>RREF, кОм<input id="ref" type="number" step="any" min="18" max="132" value="30"></label>
+<label id="ltrq" hidden>TRQ<select id="trq"><option value="1">0 · 100 %</option><option value="0.75">Z · 75 %</option><option value="0.5">1 · 50 %</option></select></label>
+<label id="liset" hidden>Код IS5…IS0<select id="iset"></select></label>
+<label id="lrange" hidden>CURRENT_RANGE<select id="range"><option value="0">00</option><option value="1">01</option><option value="2">10</option><option value="3">11</option></select></label>
+<label id="lscale" hidden>CURRENT_RANGE_SCALE<select id="scale"><option value="0">00 · 25 %</option><option value="1">01 · 50 %</option><option value="2">10 · 75 %</option><option value="3">11 · 100 %</option></select></label>
+<label id="li">Ток, А<input id="i" type="number" step="0.05" min="0" value="1"></label>
+<label id="lv" hidden>Опорное напряжение, В<input id="v" type="number" step="0.05" min="0" value="1"></label>
+<label id="lr">Резистор датчика, Ом<input id="r" type="number" step="0.01" min="0"></label>
+<label id="lcs" hidden>CS (IRUN), 0–31<input id="cs" type="number" step="1" min="0" max="31" value="31"></label>
+<label id="lvs" hidden>Бит vsense<select id="vs"><option value="0.325">0 — 325 мВ</option><option value="0.18">1 — 180 мВ</option></select></label>
+</div>
+</section>
+<section><div id="out"></div><div id="extra"></div><ul id="warn"></ul></section>
+<section id="src"></section>
+<small>Расчёт даёт порог регулирования по формуле datasheet. Тепловой режим платы, допуски резистора и микросхемы не учтены. Сопротивление резистора зависит от конкретной платы.</small>
+</main>
+<script>
+const C=[
+{n:"TB67S289FTG",k:1/0.833,r:null,vmin:0,vmax:3.6,abs:3,f:"IOUT = 0,833 × VREF",s:"Toshiba TB67S289FTG, Rev. 3.5.A (07.04.2026), с. 19 (формула), с. 7 (VREF 0–3,6 В).",lim:"3,0 А"},
+{n:"A4988",k:8,r:0.1,vmin:0,vmax:4,vs:0.5,abs:2,f:"I = VREF / (8 × RS)",s:"Allegro A4988-DS, Rev. 8, с. 9 (формула), с. 2 и 4 (пределы).",lim:"±2 А — абсолютный максимум",u:"https://www.allegromicro.com/-/media/files/datasheets/a4988-datasheet.pdf"},
+{n:"DRV8825",k:5,r:0.1,vmin:1,vmax:3.5,vs:0.8,abs:2.5,f:"I = VREF / (5 × RSENSE)",s:"TI SLVSA73F, с. 4 (пределы), с. 12 и 19 (расчёт тока).",lim:"2,5 А full-scale при 24 В и 25 °C",u:"https://www.ti.com/lit/ds/symlink/drv8825.pdf"},
+{n:"DRV8434S",k:1.32,r:null,vmin:0.05,vmax:3.3,abs:2.5,f:"IFS = VREF / 1,32 (TRQ_DAC = 100 %)",s:"TI SLOSE70 (декабрь 2020): VREF 0,05–3,3 В; KV = 1,32 В/А — типовое значение (таблица электрических характеристик).",lim:"2,5 А full-scale, 1,8 А RMS",u:"https://www.ti.com/lit/ds/symlink/drv8434s.pdf"},
+{n:"TMC2209",tmc:true,r:0.11,vmin:0,vmax:2.5,abs:2,f:"IRMS = (CS+1)/32 × VFS / (RSENSE + 0,02) / √2; VFS уменьшается пропорционально VREF / 2,5 В",s:"ADI TMC2209, Rev. 1.09, гл. 8–9.",lim:"2 А RMS",u:"https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf"},
+{n:"LV8729V",k:5,r:0.22,vmin:0,vmax:3,abs:1.8,f:"IOUT = (VREF / 5) / RF",s:"onsemi ENA1702C, с. 2 (диапазон VREF), с. 8 (формула).",lim:"1,8 А — абсолютный максимум"},
+{n:"LV8702V",k:5,r:0.22,vmin:0,vmax:3,abs:2.5,f:"IOUT = (VREF / 5) / RF",s:"onsemi ENA2121, с. 2 (диапазон VREF), с. 12 (формула). При GAD = H (кроме полного шага) действует режим экономичного управления: фактический ток регулируется микросхемой и может быть ниже расчётного (с. 19–20).",lim:"2,5 А — абсолютный максимум (IO max)"},
+{n:"NJM3776",k:10,r:0.1,vmin:0,vmax:null,abs:null,f:"IM,peak = 0,1 × VR / RS",s:"New JRC NJM3776, с. 6 (формула), с. 8 (вход VR, номинал 5 В).",lim:"ток ограничен внешним силовым мостом"},
+{n:"DRV8428",k:3,r:null,vmin:0.05,vmax:3,abs:1,f:"IFS = VREF / 3",s:"TI SLOSE54C, с. 6, 8, 18. Типовой коэффициент 3 В/А. Уставка full-scale.",lim:"1 А full-scale, 0,7 А RMS",u:"https://www.ti.com/lit/ds/symlink/drv8428.pdf"},
+{n:"DRV8886AT",special:"rref",r:null,f:"IFS = 30 × TRQ / RREF, RREF в кОм",s:"TI SLVSDO1C, с. 7, 17, формула 1 и таблица 5. Коэффициент типовой. TRQ задаёт долю тока.",lim:"2 А full-scale, 1,4 А RMS. При RREF 18–132 кОм и TRQ 100 % расчётная уставка до 1,67 А (30 / 18, типовое значение)",u:"https://www.ti.com/lit/ds/symlink/drv8886at.pdf"},
+{n:"TB67S581FNG",k:5,r:0.22,vmin:1,vmax:3.6,abs:2,f:"IOUT = VREF / (5 × RS)",s:"Toshiba Ver. 1.0.A, с. 17 и 21. Для обеих фаз при одинаковых VREF и RS. По примечанию для нормальной работы рассчитывайте не более 1,8 А на фазу.",lim:"2 А в рабочем диапазоне, 2,5 А абсолютный предел",u:"https://www.pololu.com/file/0J2120/TB67S581FNG_datasheet_en_20230207.pdf"},
+{n:"MP6602",special:"iset",r:null,f:"IPEAK = (IS + 1) × 0,125 А",s:"MPS MP6602 Rev. 1.0, с. 16, таблица 4. IS5…IS0 регистра ISET. Уставка 100 % до масштабирования микрошагом. После сброса 0x09 = 1,25 А.",lim:"0,125–4 А, коды 0x00–0x1F",u:"https://www.pololu.com/file/0J2271/MP6602GV.pdf"},
+{n:"A5984",k:8,r:0.1,vmin:0,vmax:4,abs:2,vs:0.5,f:"ITRIPMAX = VREF / (8 × RS)",s:"Allegro 5984-DS Rev. 4, с. 2, 6, 12. Уставка 100 %. Номинал RS указан для примера.",lim:"±2 А — абсолютный максимум",u:"https://www.allegromicro.com/-/media/files/datasheets/a5984-datasheet.pdf"},
+{n:"TMC5262",special:"range",r:null,f:"IFS = CRS × KIFS / RREF",s:"ADI TMC5262 Rev. 0, с. 74, таблица 21. StealthChop+, RREF = 12 кОм. Уставка полной шкалы до IRUN и IHOLD. После сброса оба поля 00, IFS = 0,375 А. Для диапазонов 01–11 используется масштаб 11.",lim:"0,375–6 А full-scale, тип. 4,25 А RMS при 25 °C",u:"https://www.analog.com/media/en/technical-documentation/data-sheets/tmc5262.pdf"}
+];
+const $=id=>document.getElementById(id);
+const fmt=(x,d=2)=>x.toFixed(d).replace('.',',');
+// значения поля learning
+const L={"DRV8428":"Адаптация","DRV8886AT":"Адаптация","A5984":"Адаптация","MP6602":"Уточнить","TB67S581FNG":"Уточнить","TMC5262":"Уточнить","TB67S289FTG":"Адаптация",A4988:"Не заявлено",DRV8825:"Не заявлено",DRV8434S:"Адаптация",TMC2209:"Да",LV8729V:"Не заявлено",LV8702V:"Адаптация",NJM3776:"Не заявлено"};
+const learn=c=>L[c.n.split(' ')[0]];
+function fill(keep){
+ const f=$('lf').value,list=C.map((c,n)=>[c,n]).filter(([c])=>!f||learn(c)===f),s=$('chip');
+ s.textContent='';
+ const stays=list.some(([,n])=>String(n)===keep);
+ if(!stays&&keep!==null)s.add(new Option('— выберите драйвер —',''));
+ list.forEach(([c,n])=>s.add(new Option(c.n,n)));
+ s.value=stays?keep:s.options[0].value;
+}
+fill(null);
+function num(id){const s=$(id).value;return s===''?NaN:Number(s)}
+for(let n=0;n<32;n++)$('iset').add(new Option('0x'+n.toString(16).toUpperCase().padStart(2,'0')+' · '+fmt((n+1)*0.125,3)+' А',n));
+$('iset').value='9';
+function specialCalc(c,inv){
+ const target=num('i'),out=$('out'),extra=$('extra');
+ if(!inv&&!(target>0)){out.textContent='Укажите ток больше нуля';return}
+ if(c.special==='rref'){
+  const trq=num('trq'),r=inv?num('ref'):30*trq/target;
+  if(!(r>=18&&r<=132)){out.textContent='RREF вне диапазона 18–132 кОм';return}
+  const i=30*trq/r;
+  out.textContent=inv?'IFS = '+fmt(i,3)+' А':'RREF = '+fmt(r,3)+' кОм';
+  extra.textContent='Доля TRQ '+fmt(trq*100,0)+' %. Расчёт по типовому коэффициенту.';
+  return;
+ }
+ if(c.special==='iset'){
+  const n=inv?num('iset'):Math.floor(target*8+1e-8)-1;
+  if(n<0||n>31||(!inv&&target>4)){out.textContent='Укажите ток от 0,125 до 4 А';return}
+  const code='0x'+n.toString(16).toUpperCase().padStart(2,'0');
+  out.textContent=code+' · '+fmt((n+1)*.125,3)+' А';
+  extra.textContent='После сброса 0x09 · 1,25 А. При подборе выбирается ближайшая уставка, не превышающая заданный ток.';
+  return;
+ }
+ const settings=[[0,0,.375],[0,1,.75],[0,2,1.125],[0,3,1.5],[1,3,3],[2,3,4.5],[3,3,6]];
+ const set=inv?settings.find(x=>x[0]===num('range')&&x[1]===num('scale')):settings.filter(x=>x[2]<=target+1e-8).pop();
+ if(!set||(!inv&&target>6)){out.textContent=inv?'Для этого диапазона выберите масштаб 11':'Укажите ток от 0,375 до 6 А';return}
+ const bits=n=>n.toString(2).padStart(2,'0');
+ out.textContent='IFS = '+fmt(set[2],3)+' А';
+ extra.textContent='CURRENT_RANGE = '+bits(set[0])+' · CURRENT_RANGE_SCALE = '+bits(set[1])+' · RMS ≈ '+fmt(set[2]/Math.SQRT2,3)+' А. Уставка полной шкалы. При меньшем токе значения IRUN и IHOLD зависят от выбранного режима.';
+}
+function calc(){
+ const none=$('chip').value==='';
+ ['li','lv','lr','lcs','lvs','lref','ltrq','liset','lrange','lscale'].forEach(id=>{if(none)$(id).hidden=true});
+ $('mode').parentElement.hidden=none;
+ if(none){$('out').textContent='Выберите другой драйвер';['extra','warn','src'].forEach(id=>$(id).textContent='');$('src').hidden=true;return}
+ $('src').hidden=false;
+ const c=C[$('chip').value],inv=$('mode').value==='i';
+ $('li').hidden=inv;$('lv').hidden=!inv;$('lr').hidden=c.r===null;$('lcs').hidden=$('lvs').hidden=!c.tmc;
+ $('src').innerHTML='<b>'+c.f+'</b><br>'+c.s+'<br>Предел: '+c.lim+'.'+(c.u?' <a href="'+c.u+'" target="_blank" rel="noopener">Datasheet</a>':'');
+ $('out').textContent='';$('extra').textContent='';$('warn').textContent='';
+ $('lref').hidden=c.special!=='rref'||!inv;$('ltrq').hidden=c.special!=='rref';
+ $('liset').hidden=c.special!=='iset'||!inv;
+ $('lrange').hidden=$('lscale').hidden=c.special!=='range'||!inv;
+ $('mode').options[0].textContent=c.special?'Настройка по заданному току':'Опорное напряжение по заданному току';
+ $('mode').options[1].textContent=c.special?'Ток по настройке':'Ток по измеренному опорному напряжению';
+ if(c.special){$('lv').hidden=true;specialCalc(c,inv);return}
+
+ const R=c.r===null?null:num('r');
+ let x=num(inv?'v':'i');
+ const cs=num('cs');
+ if(!(x>=0)||(R!==null&&!(R>0))||(c.tmc&&!(Number.isInteger(cs)&&cs>=0&&cs<=31))){$('out').textContent='Недопустимые значения параметров';return}
+ // ток на 1 В опорного напряжения
+ const g=c.tmc?(cs+1)/32*(num('vs')/2.5)/(R+0.02)/Math.SQRT2:1/(c.k*(R===null?1:R));
+ const V=inv?x:x/g, I=inv?g*(c.tmc?Math.min(x,2.5):x):x;
+ const w=[];
+ $('out').textContent=inv?(c.tmc?'IRMS = ':'I = ')+fmt(I)+' А':'VREF = '+fmt(V,3)+' В';
+ if(c.tmc)$('extra').textContent='Амплитуда синусоиды: '+fmt(I*Math.SQRT2)+' А';
+ if(c.vmax!==null&&V>c.vmax+1e-9)w.push(c.tmc?(inv?'Выше 2,5 В ток не растёт: шкала уже 100 %.':'Такой ток не получить при этих RSENSE, CS и vsense: выше 2,5 В шкала не растёт.'):'VREF выше допустимого диапазона ('+fmt(c.vmax)+' В).');
+ if(V<c.vmin-1e-9)w.push('VREF ниже рабочего диапазона ('+fmt(c.vmin)+' В): точность не гарантируется.');
+ if(c.tmc&&V<0.5)w.push('VREF ниже 0,5 В: точность регулирования снижается.');
+ if(c.n==='TB67S581FNG'&&I>1.8)w.push('Требуется проверка теплового режима. Toshiba рекомендует не более 1,8 А на фазу при нормальной работе.');
+ if(c.abs!==null&&I>c.abs+1e-9)w.push('Ток выше предела микросхемы: '+c.lim+'.');
+ if(R!==null){
+  const peak=c.tmc?I*Math.SQRT2:I;
+  $('extra').textContent+=($('extra').textContent?' · ':'')+'Мощность на резисторе при пиковом токе: '+fmt(peak*peak*R)+' Вт';
+  if(c.vs&&peak*R>c.vs+1e-9)w.push('Напряжение на резисторе '+fmt(peak*R)+' В выше предела '+fmt(c.vs)+' В.');
+ }
+ w.forEach(t=>{const li=document.createElement('li');li.textContent=t;$('warn').appendChild(li)});
+}
+$('chip').onchange=()=>{const v=$('chip').value;if(v!==''){if(v!==last){$('r').value=C[v].r??'';last=v}if($('chip').options[0].value==='')$('chip').remove(0)}calc()};
+let last=null;
+$('lf').onchange=()=>{const keep=$('chip').value||last;fill(keep);calc()};
+['mode','i','v','r','cs','vs','ref','trq','iset','range','scale'].forEach(id=>$(id).addEventListener('input',calc));
+$('chip').onchange();
+</script><script src="../Site.js"></script></body></html>
