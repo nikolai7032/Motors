@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Словарь терминов и выражений</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:var(--head);color:var(--headtext)}
+.w{max-width:900px;margin:auto;padding:0 16px}
+header .w{padding-top:18px;padding-bottom:18px}h1{font-size:25px;margin:0;color:var(--headtext)!important}
+input{width:100%;margin:16px 0 0;padding:11px 12px;font-size:16px;border:1px solid var(--line);border-radius:8px}
+nav.r{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0;background:none}nav.r a{color:var(--accent)!important}
+section{background:none!important;border:0}
+h2{font-size:21px;border-bottom:2px solid var(--accent);padding-bottom:6px}
+.t{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;scroll-margin-top:12px}
+.t:target{border:2px solid var(--accent)}.t b{color:var(--accent);margin-right:10px}.t p{margin:4px 0 0}
+</style></head><body>
+<header><div class="w"><h1>Словарь терминов и выражений</h1><small>Nikolajs Levcuks · 29.12.2026 · Fix001</small></div></header>
+<main class="w">
+<input id="q" type="search" placeholder="Поиск в словаре" aria-label="Поиск в словаре">
+<nav class="r"><a href="#r1">Электроника</a><a href="#r2">Шаговые двигатели и драйверы</a><a href="#r3">Проектирование схем и разработка ПО</a><a href="#r4">Разработка приложений</a><a href="#r5">Интернет-радио</a><a href="#r6">Загрузка видео и музыки</a></nav>
+<section id="r1"><h2>Электроника</h2>
+<div class="t" id="t1"><b>PFC</b><i>Power Factor Correction, коррекция коэффициента мощности</i><p>Узел, который делает потребляемый из сети ток близким по форме к напряжению и формирует стабильное напряжение на шине.</p></div>
+<div class="t" id="t2"><b>UVLO</b><i>Undervoltage Lockout, блокировка при пониженном питании</i><p>Запрет работы микросхемы, пока напряжение питания ниже порога.</p></div>
+<div class="t" id="t3"><b>ZVS</b><i>Zero Voltage Switching, переключение при нуле напряжения</i><p>Режим, в котором ключ включается при напряжении на нём, близком к нулю; потери и нагрев меньше.</p></div>
+<div class="t" id="t4"><b>Балласт электронный</b><i>electronic ballast</i><p>Преобразователь для пуска и питания люминесцентной лампы: выпрямитель, корректор мощности и высокочастотный инвертор.</p></div>
+<div class="t" id="t5"><b>Бутстрепный конденсатор</b><i>bootstrap capacitor</i><p>Конденсатор, питающий драйвер верхнего ключа полумоста.</p></div>
+<div class="t" id="t6"><b>Варистор</b><i>MOV, metal oxide varistor</i><p>Нелинейный резистор, ограничивающий импульсные перенапряжения.</p></div>
+<div class="t" id="t7"><b>Диод Шоттки</b><i>Schottky diode</i><p>Диод с малым прямым падением напряжения и быстрым переключением.</p></div>
+<div class="t" id="t8"><b>Заряд конденсаторов шины</b><i>residual charge</i><p>Напряжение, остающееся на конденсаторах после отключения питания.</p></div>
+<div class="t" id="t9"><b>Конденсаторы X и Y</b><i>X / Y safety capacitors</i><p>Помехоподавляющие конденсаторы: X — между фазой и нейтралью, Y — между линией и защитным заземлением.</p></div>
+<div class="t" id="t10"><b>Литцендрат</b><i>Litz wire</i><p>Провод из множества изолированных жил, уменьшающий потери на высокой частоте.</p></div>
+<div class="t" id="t11"><b>Маркировка SMD</b><i>SMD code</i><p>Цифровой код номинала: в трёхзначном третья цифра — число нулей (104 — 100 кОм), в четырёхзначном — четвёртая (6201 — 6,2 кОм). R обозначает запятую (5R10 — 5,1 Ом).</p></div>
+<div class="t" id="t12"><b>Мёртвое время</b><i>dead time</i><p>Пауза между выключением одного ключа полумоста и включением другого, исключающая сквозной ток.</p></div>
+<div class="t" id="t13"><b>Параллельное соединение</b><i>parallel connection</i><p>Элементы подключены к одним и тем же точкам. Ёмкости складываются, для сопротивлений складываются обратные величины.</p></div>
+<div class="t" id="t14"><b>Повышающий преобразователь</b><i>boost converter</i><p>Импульсный преобразователь с выходным напряжением выше входного. На нём строится большинство корректоров мощности.</p></div>
+<div class="t" id="t15"><b>Поджиг</b><i>ignition</i><p>Подача повышенного напряжения для начала разряда в лампе.</p></div>
+<div class="t" id="t16"><b>Полумост</b><i>half-bridge</i><p>Два ключа, включаемые по очереди; средняя точка питает резонансную цепь с лампой.</p></div>
+<div class="t" id="t17"><b>Последовательное соединение</b><i>series connection</i><p>Элементы идут один за другим. Сопротивления складываются, для ёмкостей складываются обратные величины.</p></div>
+<div class="t" id="t18"><b>Предпрогрев</b><i>preheat</i><p>Прогрев электродов лампы на повышенной частоте перед поджигом.</p></div>
+<div class="t" id="t19"><b>Резонансная цепь</b><i>resonant tank</i><p>Дроссель и конденсаторы в выходной цепи, задающие напряжение поджига и ток лампы.</p></div>
+<div class="t" id="t20"><b>Синфазный дроссель</b><i>common-mode choke</i><p>Две обмотки на общем сердечнике, подавляющие помеху, одинаковую в обоих проводах.</p></div>
+<div class="t" id="t21"><b>Стабилитрон</b><i>Zener diode</i><p>Диод, ограничивающий напряжение на заданном уровне в обратном включении.</p></div>
+<div class="t" id="t22"><b>Шина постоянного тока</b><i>DC bus</i><p>Точки после корректора мощности с высоким постоянным напряжением, от них питается инвертор. В описанных балластах около 400 В.</p></div>
+</section>
+<section id="r2"><h2>Шаговые двигатели и драйверы</h2>
+<div class="t" id="t23"><b>Full-scale и RMS</b><i>full-scale / root mean square</i><p>Full-scale — амплитудное значение тока, RMS — действующее. При синусоидальной форме RMS равен амплитуде, делённой на √2.</p></div>
+<div class="t" id="t24"><b>NEMA</b><i>NEMA frame size</i><p>Обозначение присоединительного размера фланца: число соответствует стороне в десятых долях дюйма (NEMA 17 — около 42 мм).</p></div>
+<div class="t" id="t25"><b>STEP/DIR</b><i>step / direction</i><p>Управление двумя сигналами: импульс шага и направление.</p></div>
+<div class="t" id="t26"><b>VREF</b><i>reference voltage</i><p>Опорное напряжение, которым у многих драйверов задаётся ограничение тока.</p></div>
+<div class="t" id="t27"><b>Биполярный двигатель</b><i>bipolar</i><p>Две обмотки без отводов, направление тока в них меняется. Обычно 4 вывода.</p></div>
+<div class="t" id="t28"><b>Индексатор</b><i>indexer / translator</i><p>Встроенный узел драйвера, формирующий последовательность фаз по импульсам STEP.</p></div>
+<div class="t" id="t29"><b>Кривая момента</b><i>torque curve</i><p>Зависимость доступного момента от скорости при указанных напряжении, токе и режиме.</p></div>
+<div class="t" id="t30"><b>Микрошаг</b><i>microstepping</i><p>Деление полного шага плавным изменением токов в фазах.</p></div>
+<div class="t" id="t31"><b>Момент удержания</b><i>holding torque</i><p>Наибольший момент, который выдерживает неподвижный ротор при запитанных обмотках.</p></div>
+<div class="t" id="t32"><b>Обнаружение остановки</b><i>stall detection</i><p>Определение перегрузки или упора по поведению тока или противо-ЭДС без датчика.</p></div>
+<div class="t" id="t33"><b>Потеря шагов</b><i>step loss</i><p>Отставание ротора от задания из-за нехватки момента.</p></div>
+<div class="t" id="t34"><b>Противо-ЭДС</b><i>back EMF</i><p>Напряжение, наводимое в обмотке вращающимся ротором; с ростом скорости уменьшает ток и момент.</p></div>
+<div class="t" id="t35"><b>Разгон и торможение</b><i>acceleration ramp</i><p>Постепенное изменение частоты шагов, чтобы ротор успевал за заданием.</p></div>
+<div class="t" id="t36"><b>Режим спада тока</b><i>decay mode (slow, fast, mixed)</i><p>Способ уменьшения тока в обмотке во время паузы чоппера.</p></div>
+<div class="t" id="t37"><b>Ток фазы</b><i>phase current</i><p>Допустимый ток одной обмотки по паспорту двигателя.</p></div>
+<div class="t" id="t38"><b>Угол шага</b><i>step angle</i><p>Поворот вала за один полный шаг; 1,8° даёт 200 шагов на оборот.</p></div>
+<div class="t" id="t39"><b>Униполярный двигатель</b><i>unipolar</i><p>Обмотки с отводом от середины. Обычно 5 или 6 выводов.</p></div>
+<div class="t" id="t40"><b>Чоппер</b><i>chopper current control</i><p>Импульсное ограничение тока обмотки при напряжении питания выше номинального напряжения двигателя.</p></div>
+<div class="t" id="t41"><b>Шаговый двигатель</b><i>stepper motor</i><p>Двигатель, ротор которого поворачивается на фиксированный угол при каждом переключении фаз.</p></div>
+</section>
+<section id="r3"><h2>Проектирование схем и разработка ПО</h2>
+<div class="t" id="t42"><b>DRC</b><i>Design Rules Check</i><p>Проверка платы на соблюдение зазоров и других правил проектирования.</p></div>
+<div class="t" id="t43"><b>ERC</b><i>Electrical Rules Check</i><p>Проверка схемы на электрические ошибки соединений.</p></div>
+<div class="t" id="t44"><b>Gerber</b><i>Gerber format</i><p>Формат файлов со слоями платы для производства.</p></div>
+<div class="t" id="t45"><b>IDE</b><i>Integrated Development Environment</i><p>Среда разработки: редактор, сборка, отладка и программирование.</p></div>
+<div class="t" id="t46"><b>Микроконтроллер</b><i>microcontroller, MCU</i><p>Микросхема с процессором, памятью и периферией.</p></div>
+<div class="t" id="t47"><b>Отладчик-программатор</b><i>debugger / programmer</i><p>Устройство для записи прошивки и пошаговой отладки, например PICkit.</p></div>
+<div class="t" id="t48"><b>Пад, контактная площадка</b><i>pad</i><p>Металлизированный участок для пайки вывода.</p></div>
+<div class="t" id="t49"><b>Паяльная маска</b><i>solder mask</i><p>Защитное покрытие платы, открытое только в местах пайки.</p></div>
+<div class="t" id="t50"><b>Переходное отверстие</b><i>via</i><p>Металлизированное отверстие, соединяющее проводники разных слоёв.</p></div>
+<div class="t" id="t51"><b>Печатная плата</b><i>PCB, printed circuit board</i><p>Основание с проводящим рисунком, на котором монтируются элементы.</p></div>
+<div class="t" id="t52"><b>Принципиальная схема</b><i>schematic</i><p>Изображение элементов и электрических связей между ними.</p></div>
+<div class="t" id="t53"><b>Прошивка</b><i>firmware</i><p>Программа, записанная в память микроконтроллера.</p></div>
+<div class="t" id="t54"><b>Список цепей</b><i>netlist</i><p>Перечень цепей и подключённых к ним выводов; передаётся из схемы в плату.</p></div>
+<div class="t" id="t55"><b>Футпринт</b><i>footprint, PCB symbol</i><p>Посадочное место элемента на плате: площадки, контур, обозначения.</p></div>
+<div class="t" id="t56"><b>Цепь</b><i>net</i><p>Набор выводов, электрически соединённых между собой.</p></div>
+<div class="t" id="t57"><b>Шелкография</b><i>silkscreen</i><p>Нанесённые краской обозначения и контуры элементов на плате.</p></div>
+</section>
+<section id="r4"><h2>Разработка приложений</h2>
+<div class="t" id="t58"><b>MVVM</b><i>Model–View–ViewModel</i><p>Разделение приложения на данные, интерфейс и связующую модель представления.</p></div>
+<div class="t" id="t59"><b>XAML</b><i>Extensible Application Markup Language</i><p>Язык разметки интерфейса в .NET MAUI.</p></div>
+<div class="t" id="t60"><b>Асинхронный вызов</b><i>async / await</i><p>Выполнение долгой операции без остановки интерфейса.</p></div>
+<div class="t" id="t61"><b>Виджет</b><i>widget</i><p>Во Flutter — элемент описания интерфейса; из виджетов строится весь экран.</p></div>
+<div class="t" id="t62"><b>Пакет</b><i>package (pub, NuGet)</i><p>Подключаемая библиотека из общего каталога.</p></div>
+<div class="t" id="t63"><b>Подпись приложения</b><i>code signing</i><p>Цифровая подпись, подтверждающая издателя и неизменность файла.</p></div>
+<div class="t" id="t64"><b>Привязка данных</b><i>data binding</i><p>Автоматическая связь свойства интерфейса со свойством объекта.</p></div>
+<div class="t" id="t65"><b>Сборка выпуска</b><i>release build</i><p>Оптимизированная версия приложения для распространения.</p></div>
+<div class="t" id="t66"><b>Состояние</b><i>state</i><p>Данные, изменение которых меняет то, что показано на экране.</p></div>
+<div class="t" id="t67"><b>Фреймворк</b><i>framework</i><p>Набор библиотек и правил, на основе которых строится приложение.</p></div>
+</section>
+<section id="r5"><h2>Интернет-радио</h2>
+<div class="t" id="t68"><b>APK</b><i>Android Package</i><p>Установочный файл приложения для Android.</p></div>
+<div class="t" id="t69"><b>Битрейт</b><i>bitrate, кбит/с</i><p>Количество данных в секунду; влияет на качество звука и расход трафика.</p></div>
+<div class="t" id="t70"><b>Плейлист M3U, PLS</b><i>playlist</i><p>Текстовый файл со списком адресов станций или записей.</p></div>
+<div class="t" id="t71"><b>Поток</b><i>stream</i><p>Непрерывная передача звука по сети.</p></div>
+</section>
+<section id="r6"><h2>Загрузка видео и музыки</h2>
+<div class="t" id="t72"><b>Cookies браузера</b><i>browser cookies</i><p>Сохранённые браузером данные входа; нужны для доступа к приватным плейлистам.</p></div>
+<div class="t" id="t73"><b>MP3</b><i>MPEG Audio Layer III</i><p>Формат сжатого звука.</p></div>
+<div class="t" id="t74"><b>MP4</b><i>MPEG-4 Part 14</i><p>Контейнер для видео со звуком.</p></div>
+<div class="t" id="t75"><b>yt-dlp</b><i>командная программа</i><p>Открытая программа для загрузки видео и звука, используемая в DownLoader.</p></div>
+<div class="t" id="t76"><b>Портативная сборка</b><i>portable build</i><p>Программа, работающая без установки.</p></div>
+</section>
+<p>Ещё: <a href="../Programming/Flutter_Dart_Glossary_Fix002.html">словарь Flutter и Dart</a>, <a href="../Programming/MAUI_CSharp_Glossary_Fix002.html">словарь C# и .NET MAUI</a>.</p>
+</main>
+<script src="../Site.js"></script>
+<script>
+const q=document.getElementById('q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase().replace(/ё/g,'е');
+document.querySelectorAll('section').forEach(s=>{let n=0;s.querySelectorAll('.t').forEach(t=>{const ok=t.textContent.toLowerCase().replace(/ё/g,'е').includes(v);t.hidden=!ok;n+=ok});s.hidden=!n})});
+</script>
+</body></html>
