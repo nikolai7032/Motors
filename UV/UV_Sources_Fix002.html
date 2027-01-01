@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Источники UV-C и питание УФ-ламп</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:auto;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+#pins th:first-child{width:12%}
+#pins th:nth-child(2){width:19%}
+#limits th:first-child{width:41%}
+#limits td:not(:first-child){font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:24%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+th[scope="row"]{font-weight:500}
+td{font-variant-numeric:tabular-nums}
+@media(max-width:600px){table{font-size:14px}th,td{padding:7px 4px}}
+</style></head>
+
+<body>
+<header><div class="wrap"><h1>Источники UV-C и питание УФ-ламп</h1>
+<p>Сравнение с Philips TUV 25W и схемы для мощных ламп</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#lamps">Лампы</a><a href="#led">Светодиоды</a><a href="#power">Балласты</a><a href="#schematic">Принципиальная схема</a></div>
+<section id="lamps"><h2>Лампы UV-C около 254 нм</h2>
+<p>Для сравнения взята Philips TUV 25W 1SL/25 с цоколем G13. При потреблении 25 Вт она излучает 7,3 Вт UV-C после 100 часов работы. В таблице мощность излучения указана для всей лампы.</p>
+<table><thead><tr><th scope="col">Лампа и паспорт</th><th scope="col">Пик, нм</th><th scope="col">Питание, Вт</th><th scope="col">UV-C, Вт</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www.signify.com/api/assets/v1/file/Signify/content/928039404005_EU.en_SA.PROF.FP/TUV_25W_1SL_25.pdf">Philips TUV 25W 1SL/25</a><br>G13 · 0,612 А · 48 В</th><td>253,7</td><td>25</td><td>7,3</td></tr>
+<tr><th scope="row"><a href="https://www.assets.signify.com/is/content/Signify/927903204007_EU.en_AA.PROF.FP">Philips TUV PL-L 24W/4P</a><br>2G11 · 0,345 А · 87 В</th><td>253,7</td><td>24</td><td>7,6</td></tr>
+<tr><th scope="row"><a href="https://www.assets.signify.com/is/content/Signify/927972204099_EU.en_AA.PROF.FP">Philips TUV 25W 4P SE</a><br>4 контакта · 0,35 А · 82 В</th><td>253,7</td><td>23</td><td>8,4</td></tr>
+<tr><th scope="row"><a href="https://www.light-sources.com/wp-content/uploads/2015/05/Germicidal_cat_LT_LSI_2008_chinese.pdf#page=8">Light Sources G25T8 HO</a><br>G13 · 0,620 А · 43 В при 50/60 Гц</th><td>254</td><td>25</td><td>7,2</td></tr>
+</tbody></table>
+<p>Для Philips приведены значения после 100 часов. Для G25T8 HO приведены данные каталога 2008 года, поэтому перед закупкой нужна актуальная спецификация. По цоколю и номинальному току эта модель ближе всего к TUV 25W 1SL/25. Совместимость с конкретным балластом проверяется по перечню поддерживаемых ламп.</p>
+<p class="note">UV-C опасен для глаз и кожи. Изготовитель требует закрытый корпус, экранирующий излучение. <a href="https://www.signify.com/global/prof/special-lamps/uv-c-disinfection/air/philips-tuv-t8/928039404005_EU/product">Информация Signify</a></p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="led"><h2>Светодиодные матрицы Violumas</h2>
+<p>У матрицы 255 нм пик близок к 253,7 нм. Её оптическая мощность значительно ниже. Для сравнения указаны типовые параметры при 25 °C. Электрическая мощность относится к матрице, без драйвера и охлаждения.</p>
+<table><thead><tr><th scope="col">Матрица и паспорт</th><th scope="col">Пик, нм</th><th scope="col">Питание, Вт</th><th scope="col">UV-C, Вт</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://violumas.com/wp-content/uploads/2026/01/VC3X3C48L9-255-V2-Rev010926.pdf">VC3X3C48L9-255-V2</a><br>1,5 А · 17,7 В</th><td>255</td><td>26,6</td><td>0,525</td></tr>
+<tr><th scope="row"><a href="https://violumas.com/wp-content/uploads/2026/01/M4X4L9-Series-Rev010926.pdf#page=3">VC4X4C48L9-255-V2</a><br>2 А · 23,6 В</th><td>255</td><td>47,2</td><td>0,865</td></tr>
+<tr><th scope="row"><a href="https://violumas.com/wp-content/uploads/2026/01/M4X4L9-Series-Rev010926.pdf#page=3">VC4X4C48L9-265-V2</a><br>2,8 А · 24,8 В</th><td>265</td><td>69,4</td><td>1,64</td></tr>
+<tr><th scope="row"><a href="https://violumas.com/wp-content/uploads/2026/01/M4X4L9-Series-Rev010926.pdf#page=3">VC4X4C48L9-275-V2</a><br>2,8 А · 24,8 В</th><td>275</td><td>69,4</td><td>1,84</td></tr>
+</tbody></table>
+<p>При 255 нм 14 матриц 3×3 дают в сумме около 7,35 Вт, а 9 матриц 4×4 — около 7,79 Вт. Это расчёт по типовым значениям. Облучённость поверхности зависит от расстояния, оптики и расположения источников. На фактическую мощность влияет температура матриц.</p>
+<p>Для 3×3 на 255 нм изготовитель указывает регулируемый комплект PS-1500A40W-D-220V. Номинальный ток комплекта 1,67 А. Для этой матрицы изготовитель ограничивает ток значением 1,5 А. Для 4×4 на 255 нм указан PS-2000A60W, для 265 и 275 нм — PS-2800A95W. <a href="https://violumas.com/wp-content/uploads/2025/02/Violumas-Driver-Product-Catalog-Rev021025.pdf#page=5">Каталог драйверов</a></p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="power"><h2>Балласты для мощных ламп соляриев</h2>
+<p>Лампы соляриев работают в диапазонах UVA и UVB. Эти схемы приведены для изучения питания мощных люминесцентных ламп. Для подбора нужны тип лампы, число ламп и режим запуска. <a href="https://www.fda.gov/radiation-emitting-products/tanning/tanning-products">Сведения о спектре</a></p>
+<table><thead><tr><th scope="col">Балласт и схема</th><th scope="col">Лампы</th><th scope="col">Питание</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www.fulham.com/PDFs/SpecSheets/SHS-230-4-750-L-2006-222.pdf#page=3">Fulham SHS-230-4-750-L</a></th><td>3 или 4 × F71T12HO, 100 Вт</td><td>230 В · 289 или 383 Вт</td></tr>
+<tr><th scope="row"><a href="https://www.fulham.com/PDFs/SpecSheets/SHGS1-MID-2-200-L-2006-223.PDF#page=5">Fulham SHGS1-MID-2-200-L</a></th><td>1 или 2 × F71T12VHO, 160 Вт</td><td>230 В · 178 или 310 Вт</td></tr>
+<tr><th scope="row"><a href="https://www.fulham.com/PDFs/SpecSheets/SHGS1-MID-2-200-L-2006-223.PDF#page=5">Fulham SHGS1-MID-2-200-L</a></th><td>1 или 2 × F74T12VHO, 200 Вт</td><td>230 В · 182 или 351 Вт</td></tr>
+</tbody></table>
+<p>Для Fulham указана входная мощность всего комплекта при 230 В. В документации SHGS1 схема для одной лампы дана на странице 5, для двух — на странице 6. Для обоих балластов указан мгновенный запуск и рабочая частота 56 кГц.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="schematic"><h2>Принципиальная схема электронного балласта</h2>
+<p>В приложении AN993 компании STMicroelectronics показан балласт для люминесцентной лампы до 58 Вт. Входной каскад на L6561 корректирует коэффициент мощности. Контроллер L6574 управляет полумостом, прогревом и зажиганием. В схеме предусмотрены обратная связь по току и защита при обрыве нагрузки.</p>
+<p><a href="https://www.st.com/resource/en/application_note/cd00004011-electronic-ballast-with-pfc-using-l6574-and-l6561-stmicroelectronics.pdf#page=15">AN993, схема на рис. 13 и монтажная плата на рис. 14</a> · <a href="../Ballast/Ballast_Controllers_Fix001.html">Сравнение IR2520D и IR2153</a></p>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>

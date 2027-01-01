@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Nikolajs Levcuks">
+<title>Сравнение IR2520D и IR2153</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1020px;margin:auto;padding:0 16px}
+header .wrap{padding-block:22px}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+header p{margin:8px 0}
+h2{font-size:21px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+section{padding:20px;margin:18px 0;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+a{text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contents{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+p{margin:12px 0}
+li+li{margin-top:10px}
+ol,ul{padding-left:1.5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--line)}
+#pins th:first-child{width:12%}
+#pins th:nth-child(2){width:44%}
+#limits th:first-child{width:41%}
+#limits td:not(:first-child){font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent);padding-left:12px}
+.back{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:600px){
+ .wrap{padding-inline:12px}
+ section{padding:14px}
+ th,td{padding:7px 5px}
+ #pins th:first-child{width:16%}
+ #pins th:nth-child(2){width:42%}
+ #limits th:first-child{width:44%}
+}
+@media print{.contents,.back{display:none}section{box-shadow:none}tr{break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Сравнение IR2520D и IR2153</h1>
+<p>Управление полумостом в электронном балласте</p><small>Nikolajs Levcuks</small></div></header>
+<main class="wrap">
+<div class="contents" id="contents"><a href="#start">Запуск лампы</a><a href="#pins">Выводы</a><a href="#timing">Частота</a><a href="#sources">Документация</a></div>
+<section id="start"><h2>Запуск лампы</h2>
+<p>Оба контроллера управляют верхним и нижним ключами полумоста. Схемы различаются способом задания частоты и назначением выводов 2–4.</p>
+<p><strong>IR2520D.</strong> Во время прогрева электродов напряжение на конденсаторе CVCO растёт. Частота снижается, контур приближается к резонансу и напряжение на лампе возрастает. После зажигания контроллер корректирует частоту при нарушении коммутации при нулевом напряжении.</p>
+<p><strong>IR2153.</strong> Частоту задают резистор RT и конденсатор CT. В простом балласте прогрев электродов может обеспечивать позистор, включённый параллельно резонансному конденсатору. При нагреве его сопротивление возрастает, и напряжение на лампе увеличивается.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="pins"><h2>Назначение выводов</h2>
+<p class="note">У микросхем разная распиновка. При замене нужно учитывать соединения выводов 2–4 и цепь питания верхнего ключа.</p>
+<table><thead><tr><th scope="col">№</th><th scope="col">IR2520D</th><th scope="col">IR2153</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>VCC · питание</td><td>VCC · питание</td></tr>
+<tr><th scope="row">2</th><td>COM · общий провод</td><td>RT · резистор генератора</td></tr>
+<tr><th scope="row">3</th><td>FMIN · минимальная частота</td><td>CT · конденсатор генератора и вход выключения</td></tr>
+<tr><th scope="row">4</th><td>VCO · управление частотой</td><td>COM · общий провод</td></tr>
+<tr><th scope="row">5</th><td>LO · нижний ключ</td><td>LO · нижний ключ</td></tr>
+<tr><th scope="row">6</th><td>VS · средняя точка</td><td>VS · средняя точка</td></tr>
+<tr><th scope="row">7</th><td>HO · верхний ключ</td><td>HO · верхний ключ</td></tr>
+<tr><th scope="row">8</th><td>VB · питание верхнего плеча</td><td>VB · питание верхнего плеча</td></tr>
+</tbody></table>
+<p>В IR2520D встроен транзистор для заряда конденсатора питания верхнего плеча. В IR2153 используется внешний диод. У варианта IR2153D этот диод встроен.</p>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="timing"><h2>Частота и пороги питания</h2>
+<p>При RFMIN = 82 кОм для IR2520D типовая частота составляет 86 кГц при VCO = 0 В и 34 кГц при VCO = 6 В. Это две точки характеристики при 25 °C.</p>
+<p>Для IR2153 при RT = 22 кОм и CT = 1 нФ расчётная частота составляет около 32 кГц. Значение получено по формуле f = 1 / (1,4 · (RT + 75 Ом) · CT).</p>
+<table><thead><tr><th scope="col">Типовые пороги VCC</th><th scope="col">IR2520D</th><th scope="col">IR2153</th></tr></thead><tbody>
+<tr><th scope="row">Включение</th><td>12,6 В</td><td>9,0 В</td></tr>
+<tr><th scope="row">Отключение</th><td>10,0 В</td><td>8,0 В</td></tr>
+</tbody></table>
+<a class="back" href="#contents">↑ К началу</a></section>
+<section id="sources"><h2>Документация</h2>
+<ul>
+<li><a href="IR2520D_Fix001.html">Электронный балласт на IR2520D</a> · <a href="https://www.infineon.com/assets/row/public/documents/24/49/ir2520d.pdf">Паспорт IR2520D, Infineon</a></li>
+<li><a href="Ballast_IR2153_Fix002.html">Электронный балласт на IR2153</a> · <a href="https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2153-datasheet-en.pdf">Паспорт IR2153, Infineon</a></li>
+<li><a href="Ballast_Repair_Fix009.html">Ремонт балластов 115, 125 и 130</a></li>
+</ul>
+<a class="back" href="#contents">↑ К началу</a></section>
+</main>
+<script src="../Site.js"></script>
+</body></html>
